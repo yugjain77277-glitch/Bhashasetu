@@ -1,0 +1,2312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#7c2d12">
+<script>(function(){try{var s=localStorage.getItem("bhashasetu-theme");var d=s?s==="dark":(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light")}catch(e){}})()</script>
+<title>BhashaSetu — Discover India's Languages</title>
+<style>
+:root{--ink:#2f241e;--muted:#76665b;--cream:#fff9ef;--paper:#fffdf8;--saffron:#e87935;--terracotta:#9b3f25;--green:#426b50;--gold:#d6a84b;--line:#eadcc9;--shadow:0 12px 35px #5c321414}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;transition:transform .12s ease,background .15s ease,border-color .15s ease}button:active{transform:scale(.97)}.topbar{background:#fffdf8ef;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}.nav{max-width:1160px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.5px;font-size:1.2rem}.brandmark{width:40px;height:40px;border-radius:14px;background:linear-gradient(145deg,#f6b45d,#b84e2c);display:grid;place-items:center;color:white;font-size:1.35rem;box-shadow:0 5px 14px #a84d3030}.navlinks{display:flex;gap:4px;flex-wrap:wrap}.navlinks button{border:0;background:transparent;color:var(--muted);padding:8px 10px;border-radius:10px;font-weight:650;font-size:.9rem}.navlinks button.active,.navlinks button:hover{background:#f7ead9;color:var(--terracotta)}.controls-group{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.voice-pill{display:flex;align-items:center;gap:6px;background:#fff4e4;border:1px solid var(--line);padding:5px 10px;border-radius:99px;font-size:.78rem;font-weight:700;color:var(--terracotta)}.voice-pill select{border:0;background:transparent;font-weight:750;color:var(--terracotta);padding:0;cursor:pointer}.container{max-width:1160px;margin:auto;padding:24px 22px 70px}.hero{position:relative;overflow:hidden;border-radius:28px;padding:44px;background:linear-gradient(120deg,#6e2e20,#a64c2d 58%,#cf7b3c);color:#fff;box-shadow:var(--shadow)}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff2a;border-radius:50%;width:340px;height:340px;right:-70px;top:-180px}.hero:after{width:240px;height:240px;right:120px;top:170px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.73rem;font-weight:800;color:#f9d9a8}.hero h1{font-family:Georgia,serif;font-size:clamp(2.2rem,5vw,4.1rem);line-height:1.05;max-width:660px;margin:14px 0}.hero p{max-width:580px;color:#ffecdb;line-height:1.7;font-size:1.02rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:750;background:var(--terracotta);color:white}.btn.light{background:#fff5e7;color:#74351f}.btn.outline{background:transparent;border:1px solid #ffffff80;color:white}.btn.outline-dark{background:#fffaf2;border:1px solid var(--line);color:var(--ink)}.hero .rangoli{position:absolute;right:7%;top:22%;font-size:clamp(5rem,13vw,10rem);opacity:.22;transform:rotate(-12deg)}
+.wotd-banner{margin-top:20px;background:linear-gradient(90deg,#fffdf8,#fff3e0);border:1px solid var(--line);border-left:5px solid var(--saffron);border-radius:18px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;box-shadow:var(--shadow)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:34px 0 16px}.section-head h2{font:700 1.7rem Georgia,serif;margin:0}.section-head p{color:var(--muted);margin:6px 0 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.stat,.panel,.language-card,.word-card,.phrase-card,.quiz-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.stat{padding:17px 20px}.stat strong{display:block;font-size:1.55rem;color:var(--terracotta)}.stat span{color:var(--muted);font-size:.88rem}.language-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.language-card{padding:18px;text-align:left;transition:.2s;border-top:4px solid var(--gold)}.language-card:hover{transform:translateY(-4px);box-shadow:0 15px 30px #5c32141e;border-top-color:var(--saffron)}.lang-script{font-size:1.65rem;font-weight:750;margin:10px 0 4px}.lang-name{font-weight:800}.lang-native{color:var(--muted);font-size:.88rem}.lang-symbol{font-size:1.35rem}.workspace{display:grid;grid-template-columns:240px 1fr;gap:18px;margin-top:24px}.sidebar{padding:16px;height:max-content;position:sticky;top:86px}.sidebar h3{font:700 1.15rem Georgia,serif;margin:5px 8px 13px}.sidebtn{display:flex;width:100%;gap:10px;align-items:center;border:0;background:transparent;text-align:left;padding:12px;border-radius:11px;color:var(--muted);font-weight:700}.sidebtn.active,.sidebtn:hover{background:#f8ecdc;color:var(--terracotta)}.content{min-width:0}.panel{padding:24px}.panel h2{font:700 1.6rem Georgia,serif;margin:0 0 6px}.muted{color:var(--muted)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0;align-items:center}.toolbar select,.toolbar input{background:white;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink)}.alphabet-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(95px,1fr));gap:10px;margin-top:18px}
+.letter{background:#fff8ed;border:1px solid #efdfc9;border-radius:13px;padding:13px 8px;text-align:center;cursor:pointer;transition:.15s;position:relative}
+.letter:hover{transform:translateY(-3px);border-color:var(--saffron);background:#fff1dc;box-shadow:0 6px 16px #5c321414}
+.letter.speaking{border-color:var(--green);background:#ebf7ee;transform:scale(1.04)}
+.letter b{display:block;font-size:2rem;font-weight:650;color:var(--terracotta)}.letter small{color:var(--muted);font-weight:700}
+.letter .tiny-spk{position:absolute;top:6px;right:7px;font-size:.72rem;opacity:.6}
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.word-card,.phrase-card{padding:17px;display:flex;flex-direction:column;justify-content:space-between}.word-card .native,.phrase-card .native{font-size:1.45rem;font-weight:750;color:var(--terracotta)}.word-card .trans,.phrase-card .trans{color:var(--muted);font-size:.88rem;margin:4px 0}.word-card p,.phrase-card p{margin:8px 0 0}
+.action-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.sound,.mini-btn{border:1px solid var(--line);background:#fffaf2;border-radius:9px;padding:7px 10px;color:var(--green);font-weight:700;font-size:.86rem}
+.mini-btn{color:var(--terracotta)}
+.sound:hover,.mini-btn:hover{background:#f7ead9}
+.quiz-card{padding:22px;max-width:720px}.progress{height:8px;border-radius:20px;background:#f0e5d8;overflow:hidden;margin:16px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--saffron),var(--green));width:0;transition:.25s}.options{display:grid;gap:10px;margin:18px 0}.option{border:1px solid var(--line);background:#fffaf2;text-align:left;padding:13px 15px;border-radius:12px;font-weight:650;color:var(--ink)}.option:hover{border-color:var(--saffron);background:#fff2df}.option.correct{border-color:#4d8a5d;background:#edf8ef}.option.wrong{border-color:#bd5544;background:#fff0ed}.feedback{font-weight:750;min-height:24px}.footer{margin-top:38px;text-align:center;color:var(--muted);font-size:.88rem}.pill{display:inline-block;border-radius:99px;background:#f7ead9;color:#854126;padding:5px 11px;font-size:.78rem;font-weight:800}.empty{padding:25px;text-align:center;color:var(--muted)}.hide{display:none!important}
+.toast{position:fixed;bottom:22px;right:22px;background:#2f241e;color:#fff9ef;padding:12px 18px;border-radius:14px;font-size:.9rem;font-weight:650;box-shadow:0 12px 30px #00000033;z-index:99;max-width:340px;opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s}
+.toast.show{opacity:1;transform:translateY(0)}
+.match-header-bar{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin-top:16px;background:#fff8ed;border:1px solid var(--line);padding:12px 14px;border-radius:14px}
+.match-side-select{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.match-side-select label{font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);white-space:nowrap}
+.match-side-select select{background:white;border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--ink);font-weight:700;width:100%}
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.match-col{display:grid;gap:10px}
+.match-tile{border:2px solid var(--line);background:#fffaf2;padding:14px;border-radius:14px;font-weight:750;text-align:center;font-size:1.05rem;display:flex;flex-direction:column;align-items:center;gap:2px}
+.match-tile small{font-size:.78rem;font-weight:600;color:var(--muted)}
+.match-tile:hover{border-color:var(--saffron);background:#fff2df}
+.match-tile.selected{border-color:var(--terracotta);background:#fce7d2;transform:scale(1.02)}
+.match-tile.matched{border-color:var(--green);background:#e7f6eb;color:var(--green);opacity:.65;pointer-events:none}
+.match-tile.shake{border-color:#bd5544;background:#ffe9e5}
+.scramble-box{background:#fff8ed;border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;margin-top:16px}
+.tile-bank{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.char-tile{background:white;border:2px solid var(--line);border-radius:12px;padding:10px 15px;font-size:1.35rem;font-weight:800;color:var(--terracotta)}
+.char-tile:hover{border-color:var(--saffron)}
+.char-tile.used{opacity:.3;pointer-events:none}
+.answer-slot{min-height:54px;border:2px dashed #d8c2a8;border-radius:14px;padding:10px;display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;background:#fffdf8}
+.flashcard{max-width:620px;margin:22px auto;min-height:260px;perspective:1000px;cursor:pointer}
+.flashInner{position:relative;min-height:260px;transform-style:preserve-3d;transition:transform .55s}
+.flashcard.flipped .flashInner{transform:rotateY(180deg)}
+.flashFace{position:absolute;inset:0;backface-visibility:hidden;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#fffdf8,#fff0d9);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:25px;text-align:center;box-shadow:var(--shadow)}
+.flashBack{transform:rotateY(180deg);background:linear-gradient(145deg,#eff6eb,#fffdf8)}
+.flashBig{font-size:clamp(2.2rem,6.5vw,3.8rem);font-weight:800;color:var(--terracotta);margin:12px 0}
+.flashActions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
+.quiz-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:12px 0}
+.timer-track{height:9px;background:#f0e5d8;border-radius:20px;overflow:hidden;flex:1;min-width:130px}
+.timer-track span{display:block;height:100%;width:100%;background:var(--green);transition:width .2s linear}
+.timer-track span.urgent{background:#bd5544}
+.dashboard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.badge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px}
+.achievement{padding:12px;border:1px solid var(--line);border-radius:13px;background:#fffaf2}
+.achievement.locked{opacity:.48;filter:grayscale(1)}
+.achievement b{display:block;margin:3px 0}
+.leader-row{display:flex;justify-content:space-between;gap:10px;padding:10px 2px;border-bottom:1px solid var(--line)}
+.practice-card{max-width:760px;margin:auto}
+.practice-model{background:#fff8ed;border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;margin:18px 0}
+.practice-model .native{font-size:2.3rem;font-weight:800;color:var(--terracotta)}
+.practice-model p{margin:6px 0;color:var(--muted)}
+@media(max-width:900px){.language-grid{grid-template-columns:repeat(3,1fr)}.cards-grid{grid-template-columns:repeat(2,1fr)}.workspace{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto;gap:5px}.sidebar h3{display:none}.sidebtn{white-space:nowrap;width:auto}.hero{padding:34px}.hero .rangoli{right:-10px}}
+@media(max-width:600px){.nav{align-items:flex-start;flex-direction:column}.navlinks{width:100%;overflow:auto;flex-wrap:nowrap}.navlinks button{white-space:nowrap}.container{padding:18px 14px 50px}.hero{padding:28px 22px}.hero .rangoli{display:none}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.language-grid{grid-template-columns:repeat(2,1fr)}.cards-grid,.match-grid,.dashboard-grid{grid-template-columns:1fr}.match-header-bar{grid-template-columns:1fr}.panel{padding:18px}.section-head{align-items:start;flex-direction:column}}
+
+/* ===== BhashaSetu+ : dark mode, splash greeting, translator, extras ===== */
+html{font-size:16px}
+button.voice-pill{cursor:pointer;font:inherit;font-size:.78rem;font-weight:700}
+button.voice-pill:hover{background:#f7ead9}
+.fs-pill{gap:2px;padding:3px 6px}
+.fs-pill button{border:0;background:transparent;color:var(--terracotta);font-weight:800;padding:3px 7px;border-radius:8px;font-size:.8rem}
+.fs-pill button:hover{background:#f7ead9}
+
+/* Greeting card + hello strip */
+.greet-card{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px;padding:16px 20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(90deg,var(--paper),#fff1dc);box-shadow:var(--shadow)}
+.greet-emoji{font-size:2.2rem;line-height:1}
+.greet-main{flex:1;min-width:200px}
+.greet-title{font:700 1.45rem Georgia,serif;color:var(--terracotta)}
+.hello-strip{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 10px;margin-top:6px;scroll-snap-type:x proximity}
+.hello-chip{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:10px 14px;text-align:left;min-width:120px;color:var(--ink)}
+.hello-chip b{display:block;font-size:1.2rem;color:var(--terracotta)}
+.hello-chip small{color:var(--muted);font-weight:650}
+.hello-chip:hover,.hello-chip.playing{border-color:var(--saffron);background:#fff1dc}
+
+/* Goal + fact cards */
+.home-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.goal-card,.fact-card{padding:18px 20px}
+.goal-card{display:flex;gap:16px;align-items:center}
+.ring{position:relative;width:72px;height:72px;flex:0 0 72px}
+.ring svg{transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:7}
+.ring .bg{stroke:#f0e5d8}
+.ring .fg{stroke:var(--saffron);stroke-linecap:round;transition:stroke-dashoffset .5s ease}
+.ring.done .fg{stroke:var(--green)}
+.ring span{position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.goal-card h3,.fact-card h3{margin:0 0 4px;font:700 1.1rem Georgia,serif}
+.goal-card select{background:white;border:1px solid var(--line);border-radius:9px;padding:5px 8px;color:var(--ink);margin-top:6px}
+.fact-card p{margin:6px 0 10px;line-height:1.6}
+
+/* Translator */
+.tr-bar{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:14px 0}
+.tr-bar select{background:white;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);font-weight:700;width:100%}
+.tr-bar .mini-btn{font-size:1.1rem;padding:8px 14px}
+.tr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tr-box{border:1px solid var(--line);border-radius:16px;background:#fffaf2;padding:14px;display:flex;flex-direction:column;gap:8px;min-height:210px}
+.tr-box textarea{flex:1;min-height:130px;resize:vertical;border:0;background:transparent;color:var(--ink);font:inherit;font-size:1.1rem;line-height:1.5;outline:0}
+.tr-box.out{background:#fff4e4}
+.tr-output{flex:1;font-size:1.5rem;font-weight:700;color:var(--terracotta);line-height:1.4;word-break:break-word;min-height:100px}
+.tr-output.placeholder{color:var(--muted);font-weight:500;font-size:1.05rem}
+.tr-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.chip-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);background:#fffaf2;border-radius:99px;padding:7px 13px;font-weight:650;font-size:.88rem;color:var(--ink)}
+.chip:hover{border-color:var(--saffron);background:#fff1dc}
+.hist-row{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;padding:11px 2px;color:var(--ink)}
+.hist-row:hover{background:#fff4e4}
+.hist-row small{color:var(--muted);font-weight:700;white-space:nowrap}
+.hist-row span{overflow:hidden;text-overflow:ellipsis}
+
+/* Splash greeting */
+#splash{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;text-align:center;padding:24px;color:#fff;background:radial-gradient(circle at 25% 15%,#cf7b3c88,transparent 55%),radial-gradient(circle at 85% 90%,#d6a84b44,transparent 50%),linear-gradient(135deg,#43190f,#8c3a22 55%,#c46a32);transition:opacity .6s ease,transform .6s ease}
+#splash.out{opacity:0;transform:scale(1.04);pointer-events:none}
+.splash-inner{max-width:680px}
+.splash-om{font-size:3rem;animation:floaty 3.2s ease-in-out infinite}
+.splash-sub{color:#f9d9a8;font-weight:700;letter-spacing:.5px}
+#splashWord{font-family:Georgia,serif;font-size:clamp(2.8rem,11vw,5.8rem);line-height:1.15;margin:.18em 0 0;min-height:1.2em;opacity:0}
+#splashWord.in{animation:greetIn .9s ease forwards}
+#splashRoman{font-size:1.15rem;color:#ffecdb;font-weight:650;margin-top:2px}
+#splashLang{font-size:.78rem;text-transform:uppercase;letter-spacing:2px;color:#f9d9a8;font-weight:800;min-height:1.2em}
+.splash-brand{margin:22px 0 6px;font:700 1.3rem Georgia,serif}
+.splash-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.splash-actions .btn.skip{background:transparent;border:1px solid #ffffff66;color:#fff}
+@keyframes greetIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* Confetti */
+.confetti{position:fixed;top:-30px;z-index:900;font-size:1.5rem;pointer-events:none;animation:fall 2.4s ease-in forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
+
+@media(max-width:900px){.home-row{grid-template-columns:1fr}}
+@media(max-width:700px){.tr-grid{grid-template-columns:1fr}.tr-bar{grid-template-columns:1fr auto 1fr}.greet-title{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}#splashWord{opacity:1}}
+
+/* ===== Dark theme ===== */
+html[data-theme=dark]{color-scheme:dark;--ink:#f4eadf;--muted:#b9a999;--cream:#171210;--paper:#211a16;--line:#3b2f26;--terracotta:#ee8d62;--green:#86c297;--shadow:0 12px 35px #00000066}
+[data-theme=dark] .topbar{background:#1b1512ee}
+[data-theme=dark] .navlinks button.active,[data-theme=dark] .navlinks button:hover,[data-theme=dark] .sidebtn.active,[data-theme=dark] .sidebtn:hover,[data-theme=dark] button.voice-pill:hover,[data-theme=dark] .fs-pill button:hover,[data-theme=dark] .sound:hover,[data-theme=dark] .mini-btn:hover{background:#3a2a20}
+[data-theme=dark] .voice-pill{background:#2a201a}
+[data-theme=dark] .letter,[data-theme=dark] .sound,[data-theme=dark] .mini-btn,[data-theme=dark] .option,[data-theme=dark] .match-tile,[data-theme=dark] .achievement,[data-theme=dark] .scramble-box,[data-theme=dark] .match-header-bar,[data-theme=dark] .practice-model,[data-theme=dark] .tr-box,[data-theme=dark] .chip,[data-theme=dark] .hello-chip{background:#2a201a}
+[data-theme=dark] .tr-box.out{background:#30231b}
+[data-theme=dark] .letter,[data-theme=dark] .match-tile,[data-theme=dark] .option,[data-theme=dark] .achievement{border-color:var(--line)}
+[data-theme=dark] .letter:hover,[data-theme=dark] .option:hover,[data-theme=dark] .match-tile:hover,[data-theme=dark] .chip:hover,[data-theme=dark] .hello-chip:hover,[data-theme=dark] .hello-chip.playing,[data-theme=dark] .hist-row:hover{background:#3a2a20}
+[data-theme=dark] .letter.speaking,[data-theme=dark] .option.correct,[data-theme=dark] .match-tile.matched{background:#1f3a2a;border-color:#4d8a5d}
+[data-theme=dark] .option.wrong,[data-theme=dark] .match-tile.shake{background:#4a2420;border-color:#bd5544}
+[data-theme=dark] .match-tile.selected{background:#4a3020}
+[data-theme=dark] .char-tile,[data-theme=dark] .toolbar select,[data-theme=dark] .toolbar input,[data-theme=dark] .match-side-select select,[data-theme=dark] .tr-bar select,[data-theme=dark] .goal-card select{background:#2a201a;color:var(--ink)}
+[data-theme=dark] .answer-slot{background:#1b1512;border-color:#5a4535}
+[data-theme=dark] .progress,[data-theme=dark] .timer-track,[data-theme=dark] .ring .bg{background:#3b2f26;stroke:#3b2f26}
+[data-theme=dark] .wotd-banner,[data-theme=dark] .greet-card{background:linear-gradient(90deg,#211a16,#2d2119)}
+[data-theme=dark] .flashFace{background:linear-gradient(145deg,#211a16,#2d2119)}
+[data-theme=dark] .flashBack{background:linear-gradient(145deg,#1f2a22,#211a16)}
+[data-theme=dark] .pill{background:#3a2a20;color:#f6b98a}
+[data-theme=dark] .btn{background:#b4502c}
+[data-theme=dark] .btn.light{background:#3a2a20;color:#f6c9a8}
+[data-theme=dark] .btn.outline-dark{background:#2a201a;color:var(--ink);border-color:var(--line)}
+[data-theme=dark] .hero .btn.light{background:#fff5e7;color:#74351f}
+[data-theme=dark] .hero .btn.outline{background:transparent;color:#fff}
+[data-theme=dark] .language-card:hover{box-shadow:0 15px 30px #00000055}
+[data-theme=dark] .toast{background:#f4eadf;color:#2f241e}
+[data-theme=dark] ::placeholder{color:#8f7f70}
+[data-theme=dark] .fs-pill button{color:var(--terracotta)}
+</style>
+</head>
+<body>
+<header class="topbar"><nav class="nav">
+  <div class="brand"><span class="brandmark">भा</span><span>BhashaSetu</span></div>
+  <div class="navlinks">
+    <button class="active" data-page="home" data-i18n="nav_home">Home</button>
+    <button data-page="learn" data-i18n="nav_learn">Learn</button>
+    <button data-page="games" data-i18n="nav_games">Games</button>
+    <button data-page="quiz" data-i18n="nav_quiz">Quiz</button>
+    <button data-page="practice" data-i18n="nav_speak">Speak</button>
+    <button data-page="translate" data-i18n="nav_translate">Translate</button>
+    <button data-page="flashcards" data-i18n="nav_flash">Flashcards</button>
+    <button data-page="saved" data-i18n="nav_saved">Saved</button>
+    <button data-page="progress" data-i18n="nav_progress">Progress</button>
+  </div>
+  <div class="controls-group">
+    <button class="voice-pill" id="themeToggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode">🌙</button>
+    <div class="voice-pill fs-pill" title="Text size" role="group" aria-label="Text size">
+      <button type="button" id="fsDown" aria-label="Smaller text">A−</button>
+      <button type="button" id="fsUp" aria-label="Larger text">A+</button>
+    </div>
+    <div class="voice-pill" title="Interface Language / ऐप की भाषा">
+      <span>🌐</span>
+      <select id="uiLangSelect" aria-label="Interface Language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+        <option value="mr">मराठी (Marathi)</option>
+        <option value="gu">ગુજરાતી (Gujarati)</option>
+        <option value="bn">বাংলা (Bengali)</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+        <option value="te">తెలుగు (Telugu)</option>
+        <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+        <option value="kn">ಕನ್ನಡ (Kannada)</option>
+        <option value="ml">മലയാളം (Malayalam)</option>
+        <option value="or">ଓଡ଼ିଆ (Odia)</option>
+      </select>
+    </div>
+    <div class="voice-pill" title="Adjust speech speed">
+      <span>🔊</span>
+      <select id="speechRate" aria-label="Speech speed">
+        <option value="0.75">0.75x</option>
+        <option value="0.95" selected>1.0x</option>
+        <option value="1.2">1.2x</option>
+      </select>
+    </div>
+  </div>
+</nav></header>
+
+<main class="container">
+<section id="homePage">
+  <div class="greet-card" id="greetCard"></div>
+  <div class="hero">
+    <div class="rangoli">✺</div><div class="eyebrow">एक भारत · अनेक भाषाएँ</div>
+    <h1 data-i18n="hero_title">Every language opens a new world.</h1>
+    <p data-i18n="hero_desc">Explore the sounds, scripts, and everyday expressions of 10 Indian languages. Listen to native pronunciation, play interactive word games, and track your daily streak.</p>
+    <div class="hero-actions">
+      <button class="btn light" onclick="showPage('learn')" data-i18n="btn_start">Start learning →</button>
+      <button class="btn outline" onclick="showPage('games')" data-i18n="btn_games">Play word games 🎮</button>
+      <button class="btn outline" onclick="showPage('quiz')" data-i18n="btn_quiz">Take a quiz</button>
+    </div>
+  </div>
+
+  <div class="section-head" style="margin-bottom:6px">
+    <div>
+      <h2 data-i18n="hello_title">Say hello across India</h2>
+      <p data-i18n="hello_sub">Tap a greeting to hear it.</p>
+    </div>
+  </div>
+  <div class="hello-strip" id="helloStrip"></div>
+
+  <div class="wotd-banner" id="wotdBanner"></div>
+
+  <div class="home-row">
+    <div class="stat goal-card" id="goalCard">
+      <div class="ring" id="goalRing">
+        <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle class="bg" cx="36" cy="36" r="29"></circle><circle class="fg" id="goalFg" cx="36" cy="36" r="29"></circle></svg>
+        <span id="goalPct">0%</span>
+      </div>
+      <div>
+        <h3 data-i18n="goal_title">Daily goal</h3>
+        <strong id="goalXP" style="font-size:1.2rem;color:var(--terracotta)">0 / 30 XP</strong>
+        <div class="muted" style="font-size:.84rem" data-i18n="goal_hint">Earn XP from quizzes, games, speaking and translating.</div>
+        <select id="goalSelect" aria-label="Daily XP goal"><option value="20">20 XP</option><option value="30">30 XP</option><option value="50">50 XP</option><option value="100">100 XP</option></select>
+      </div>
+    </div>
+    <div class="stat fact-card">
+      <h3 data-i18n="fact_title">Did you know?</h3>
+      <p id="factText"></p>
+      <button class="mini-btn" id="factNext" data-i18n="fact_next">Another fact</button>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><strong>10</strong><span data-i18n="stat_langs">Indian languages</span></div>
+    <div class="stat"><strong id="homeLessons">0</strong><span data-i18n="stat_qs">Quiz questions answered</span></div>
+    <div class="stat"><strong id="homeScore">0%</strong><span data-i18n="stat_acc">Overall accuracy</span></div>
+  </div>
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="choose_lang_title">Choose a language</h2>
+      <p data-i18n="choose_lang_sub">Pick a language to explore its interactive alphabet, words and phrases.</p>
+    </div>
+    <span class="pill" data-i18n="pill_click">Click any card</span>
+  </div>
+  <div class="language-grid" id="languageGrid"></div>
+  <div class="footer" data-i18n="footer_text">Made with respect for India's linguistic diversity · BhashaSetu</div>
+</section>
+
+<section id="learnPage" class="hide">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="learn_title">Your learning space</h2>
+      <p data-i18n="learn_sub">Tap any letter, word, or phrase to hear how it sounds.</p>
+    </div>
+    <span class="pill" id="voiceStatusPill">Checking voices…</span>
+  </div>
+  <div class="workspace">
+    <aside class="sidebar panel">
+      <h3 data-i18n="menu_title">Learning menu</h3>
+      <button class="sidebtn active" data-tab="alphabet" data-i18n="tab_alpha">🔤 Alphabet</button>
+      <button class="sidebtn" data-tab="vocabulary" data-i18n="tab_vocab">📚 Vocabulary</button>
+      <button class="sidebtn" data-tab="phrases" data-i18n="tab_phrases">💬 Phrases</button>
+    </aside>
+    <div class="content panel">
+      <div class="toolbar">
+        <select id="languageSelect" aria-label="Choose language"></select>
+        <button class="mini-btn" id="testVoiceBtn" data-i18n="btn_test_voice">🔊 Test voice</button>
+      </div>
+      <div id="alphabetTab">
+        <h2 data-i18n="alpha_head">Interactive Alphabet</h2><p class="muted" data-i18n="alpha_sub">Click any character card to hear its sound and see its transliteration.</p>
+        <div id="alphabetGrid" class="alphabet-grid"></div>
+      </div>
+      <div id="vocabularyTab" class="hide">
+        <h2 data-i18n="vocab_head">Everyday vocabulary</h2><p class="muted" data-i18n="vocab_sub">Useful beginner words with audio playback and personal bookmarking.</p>
+        <div class="toolbar">
+          <input id="wordSearch" data-i18n-ph="search_ph" placeholder="Search words or meanings…" aria-label="Search vocabulary">
+          <select id="wordCategory">
+            <option value="all" data-i18n="cat_all">All categories</option>
+            <option value="greetings" data-i18n="cat_greet">Greetings</option>
+            <option value="people" data-i18n="cat_people">People</option>
+            <option value="numbers" data-i18n="cat_num">Numbers</option>
+            <option value="daily" data-i18n="cat_daily">Everyday</option>
+          </select>
+        </div>
+        <div id="vocabGrid" class="cards-grid"></div>
+      </div>
+      <div id="phrasesTab" class="hide">
+        <h2 data-i18n="phrases_head">Speak in everyday situations</h2><p class="muted" data-i18n="phrases_sub">Practical conversation starters with native pronunciation.</p>
+        <div id="phrasesGrid" class="cards-grid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gamesPage" class="hide">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="games_title">Interactive Language Games</h2>
+      <p data-i18n="games_sub">Reinforce script recognition and vocabulary through active play.</p>
+    </div>
+    <span class="pill">+15 XP</span>
+  </div>
+  <div class="panel">
+    <div class="toolbar">
+      <button class="btn" id="tabMatchBtn" data-i18n="game_match">🧩 Match Pairs</button>
+      <button class="btn outline-dark" id="tabScrambleBtn" data-i18n="game_scramble">🔠 Word Builder</button>
+    </div>
+
+    <div id="matchGameArea">
+      <h3 data-i18n="match_head">Match the Script to its Meaning</h3>
+      <p class="muted" data-i18n="match_sub">Tap a word on the left, then tap its matching word on the right.</p>
+
+      <div class="match-header-bar">
+        <div class="match-side-select">
+          <label for="gameLanguage" data-i18n="left_lang">Left:</label>
+          <select id="gameLanguage" aria-label="Left column language"></select>
+        </div>
+        <button class="mini-btn" id="swapMatchLangs" title="Swap Left & Right languages" style="padding:8px 12px">⇄</button>
+        <div class="match-side-select">
+          <label for="gameRightLanguage" data-i18n="right_lang">Right:</label>
+          <select id="gameRightLanguage" aria-label="Right column language"></select>
+        </div>
+      </div>
+
+      <div class="match-grid" id="matchGrid"></div>
+      <div class="action-row" style="margin-top:16px">
+        <button class="btn" id="newMatchBtn" data-i18n="btn_new_round">New Match Round</button>
+        <span class="feedback" id="matchFeedback"></span>
+      </div>
+    </div>
+
+    <div id="scrambleGameArea" class="hide">
+      <div class="toolbar" style="margin-top:0">
+        <select id="scrambleLanguage" aria-label="Word builder language"></select>
+      </div>
+      <h3 data-i18n="scram_head">Unscramble the Romanized Word</h3>
+      <p class="muted" data-i18n="scram_sub">Build the correct pronunciation for the native word shown below.</p>
+      <div class="scramble-box">
+        <div class="pill" id="scrambleMeaning">Meaning: Hello</div>
+        <div style="font-size:2.5rem;font-weight:800;color:var(--terracotta);margin:10px 0" id="scrambleNative">नमस्ते</div>
+        <button class="sound" id="scrambleListen" data-i18n="btn_hint">🔊 Hear Hint</button>
+        <div class="answer-slot" id="answerSlot" style="margin-top:16px"></div>
+        <div class="tile-bank" id="tileBank"></div>
+        <div class="action-row" style="justify-content:center">
+          <button class="mini-btn" id="clearScrambleBtn" data-i18n="btn_clear">Clear</button>
+          <button class="btn" id="checkScrambleBtn" data-i18n="btn_check">Check Answer</button>
+          <button class="btn light" id="nextScrambleBtn" data-i18n="btn_skip">Skip →</button>
+        </div>
+        <div class="feedback" id="scrambleFeedback" style="margin-top:12px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quizPage" class="hide">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="quiz_title">Timed knowledge challenge</h2>
+      <p data-i18n="quiz_sub">Choose your language, round length, and mode (Reading or Audio Listening).</p>
+    </div>
+    <span class="pill">4-option MCQ</span>
+  </div>
+  <div class="panel">
+    <div class="toolbar">
+      <select id="quizLanguage" aria-label="Quiz language"></select>
+      <select id="quizMode" aria-label="Quiz mode">
+        <option value="mixed" data-i18n="qmode_mixed">Mixed (Text + Audio)</option>
+        <option value="text" data-i18n="qmode_text">Reading Only</option>
+        <option value="audio" data-i18n="qmode_audio">Listening Challenge 🔊</option>
+      </select>
+      <select id="quizCount" aria-label="Number of questions">
+        <option value="5">5 Qs · Quick</option>
+        <option value="10" selected>10 Qs · Standard</option>
+        <option value="15">15 Qs · Challenge</option>
+      </select>
+      <select id="quizTimer" aria-label="Time per question">
+        <option value="10">10 sec</option>
+        <option value="15" selected>15 sec</option>
+        <option value="20">20 sec</option>
+        <option value="0">No timer</option>
+      </select>
+      <button class="btn" id="startQuiz" data-i18n="btn_start_quiz">Start quiz</button>
+    </div>
+    <div id="quizArea" class="quiz-card">
+      <h2 data-i18n="quiz_ready">Ready to practise?</h2>
+      <p class="muted" data-i18n="quiz_ready_sub">Questions cover vocabulary, phrases, and listening comprehension. Your score, streak, and badges are saved locally.</p>
+    </div>
+  </div>
+</section>
+
+<section id="practicePage" class="hide">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="speak_title">Conversation practice</h2>
+      <p data-i18n="speak_sub">Listen to the model phrase, practise speaking aloud, and test with speech recognition.</p>
+    </div>
+    <span class="pill">Speaking studio</span>
+  </div>
+  <div class="panel">
+    <div class="toolbar">
+      <select id="practiceLanguage" aria-label="Practice language"></select>
+      <select id="practiceScenario" aria-label="Conversation scenario">
+        <option value="greeting" data-i18n="scen_greet">Meeting someone</option>
+        <option value="shop" data-i18n="scen_shop">At a shop</option>
+        <option value="help" data-i18n="scen_help">Asking for help</option>
+        <option value="water" data-i18n="scen_water">At a café</option>
+      </select>
+    </div>
+    <div class="practice-card">
+      <div class="eyebrow" style="color:var(--terracotta)" data-i18n="your_sit">Your situation</div>
+      <h2 id="practicePrompt">You meet someone for the first time. Greet them.</h2>
+      <p class="muted" id="practiceHint">Try saying a greeting in the selected language.</p>
+      <div class="practice-model">
+        <div class="native" id="practiceNative">नमस्ते</div>
+        <p id="practiceRoman">namaste</p>
+        <p id="practiceMeaning">Hello</p>
+        <button class="sound" id="practiceListen" data-i18n="btn_listen_model">🔊 Listen to model</button>
+      </div>
+      <div class="toolbar">
+        <button class="btn" id="startSpeech" data-i18n="btn_start_speak">🎙 Start speaking</button>
+        <button class="btn light" id="nextPrompt" data-i18n="btn_next_prompt">Next prompt</button>
+      </div>
+      <p class="muted" id="speechStatus">Click "Start speaking" and allow microphone access to test your pronunciation.</p>
+      <div id="speechResult" class="feedback"></div>
+    </div>
+  </div>
+</section>
+
+<section id="translatePage" class="hide">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="tr_title">Translator</h2>
+      <p data-i18n="tr_sub">Translate between English and 10 Indian languages. Listen, copy and revisit your history.</p>
+    </div>
+    <span class="pill" id="trNet">🌐 Online · full translation</span>
+  </div>
+  <div class="panel">
+    <div class="tr-bar">
+      <select id="trFrom" aria-label="Translate from"></select>
+      <button class="mini-btn" id="trSwap" type="button" title="Swap languages" aria-label="Swap languages">⇄</button>
+      <select id="trTo" aria-label="Translate to"></select>
+    </div>
+    <div class="tr-grid">
+      <div class="tr-box">
+        <textarea id="trInput" maxlength="500" rows="6" data-i18n-ph="tr_ph" placeholder="Type or speak something…" aria-label="Text to translate"></textarea>
+        <div class="tr-foot">
+          <span class="muted" id="trCount">0 / 500</span>
+          <div class="action-row" style="margin:0">
+            <button class="mini-btn" id="trMic" type="button" title="Speak" aria-label="Speak">🎙</button>
+            <button class="mini-btn" id="trClear" type="button" data-i18n="btn_clear">Clear</button>
+          </div>
+        </div>
+      </div>
+      <div class="tr-box out">
+        <div id="trOutput" class="tr-output placeholder" aria-live="polite"></div>
+        <div id="trRoman" class="muted"></div>
+        <div class="tr-foot">
+          <span class="pill" id="trSource" style="min-height:1px"></span>
+          <div class="action-row" style="margin:0">
+            <button class="sound" id="trListen" type="button" data-i18n="btn_listen">🔊 Listen</button>
+            <button class="mini-btn" id="trCopy" type="button" data-i18n="tr_copy">⧉ Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="toolbar">
+      <button class="btn" id="trGo" type="button" data-i18n="tr_btn">Translate →</button>
+      <button class="btn light" id="trAll" type="button" data-i18n="tr_all">🌍 All languages</button>
+      <select id="trEngine" aria-label="Translation engine" title="Translation engine"><option value="auto">⚙️ Engine: Auto</option><option value="google">Google</option><option value="google2">Google (alt)</option><option value="lingva">Lingva</option><option value="mymemory">MyMemory</option></select>
+      <button class="mini-btn" id="trRetry" type="button" title="Not correct? Try another engine">🔁 Try another engine</button>
+      <span class="muted" style="font-size:.84rem">Ctrl + Enter</span>
+      <span class="pill" id="trDetected" style="background:transparent"></span>
+    </div>
+    <div class="muted" style="font-size:.84rem;margin-top:6px" data-i18n="tr_quick">Quick phrases</div>
+    <div class="chip-row" id="trChips"></div>
+  </div>
+  <div class="panel hide" id="trAllBox" style="margin-top:18px"></div>
+  <div class="panel" style="margin-top:18px">
+    <h2 style="font-size:1.25rem;margin:0" data-i18n="nm_title">Name &amp; word transliterator</h2>
+    <p class="muted" data-i18n="nm_sub">Type a name to see it written in every Indian script. Works offline. Spelling is approximate: double a long vowel (Raahul, Meenaakshi) for a better result.</p>
+    <div class="toolbar"><input id="nmInput" maxlength="40" data-i18n-ph="nm_ph" placeholder="Type a name, e.g. Yug" style="min-width:240px" aria-label="Name to transliterate"></div>
+    <div class="cards-grid" id="nmOut"></div>
+  </div>
+  <div class="panel" style="margin-top:18px">
+    <div class="tr-foot">
+      <h2 style="font-size:1.25rem;margin:0" data-i18n="tr_hist">Recent translations</h2>
+      <button class="mini-btn hide" id="trHistClear" type="button" data-i18n="tr_hist_clear">Clear history</button>
+    </div>
+    <div id="trHistory"></div>
+  </div>
+</section>
+
+<section id="flashcardsPage" class="hide">
+ <div class="section-head">
+   <div>
+     <h2 data-i18n="flash_title">Flashcard studio</h2>
+     <p data-i18n="flash_sub">Flip, listen, shuffle, and master your vocabulary.</p>
+   </div>
+   <span class="pill" id="flashPosition">Card 1</span>
+ </div>
+ <div class="panel">
+  <div class="toolbar">
+    <select id="flashLang"></select>
+    <select id="flashCat">
+      <option value="all" data-i18n="cat_all">All categories</option>
+      <option value="greetings" data-i18n="cat_greet">Greetings</option>
+      <option value="people" data-i18n="cat_people">People</option>
+      <option value="numbers" data-i18n="cat_num">Numbers</option>
+      <option value="daily" data-i18n="cat_daily">Everyday</option>
+    </select>
+  </div>
+  <div class="flashcard" id="flashCard" tabindex="0">
+    <div class="flashInner">
+      <div class="flashFace">
+        <span class="pill">WORD</span>
+        <div class="flashBig" id="flashWord">नमस्ते</div>
+        <button class="sound" id="flashSpeakFront" style="margin-bottom:8px" data-i18n="btn_listen">🔊 Listen</button>
+        <p class="muted" data-i18n="tap_reveal">Tap card to reveal meaning</p>
+      </div>
+      <div class="flashFace flashBack">
+        <span class="pill">MEANING</span>
+        <div class="flashBig" id="flashMeaning">Hello</div>
+        <p id="flashRoman" style="font-weight:700;font-size:1.1rem">namaste</p>
+        <button class="sound" id="flashSpeakBack" data-i18n="btn_listen">🔊 Listen</button>
+      </div>
+    </div>
+  </div>
+  <div class="flashActions">
+    <button class="btn outline-dark" id="flashPrev" data-i18n="btn_prev">← Previous</button>
+    <button class="btn" id="flashFlip" data-i18n="btn_flip">Flip card</button>
+    <button class="btn outline-dark" id="flashSave">♡ Save word</button>
+    <button class="btn" style="background:var(--green)" id="flashNext" data-i18n="btn_next">Next →</button>
+    <button class="mini-btn" id="flashShuffle" data-i18n="btn_shuffle">🔀 Shuffle</button>
+  </div>
+ </div>
+</section>
+
+<section id="savedPage" class="hide">
+ <div class="section-head">
+   <div>
+     <h2 data-i18n="saved_title">Saved vocabulary</h2>
+     <p data-i18n="saved_sub">Your personal revision list, stored on this device.</p>
+   </div>
+   <span class="pill" id="savedTotal">0 saved</span>
+ </div>
+ <div class="panel">
+   <div class="toolbar">
+     <select id="savedLang"><option value="all" data-i18n="all_langs">All languages</option></select>
+     <input id="savedQuery" data-i18n-ph="search_saved_ph" placeholder="Search saved words…">
+   </div>
+   <div id="savedCards" class="cards-grid"></div>
+ </div>
+</section>
+
+<section id="progressPage" class="hide">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="prog_title">Your learning dashboard</h2>
+      <p data-i18n="prog_sub">Your profile, streak, XP and achievements are stored in this browser.</p>
+    </div>
+    <span class="pill" id="levelPill">Level 1 · Beginner</span>
+  </div>
+  <div class="stats">
+    <div class="stat"><strong id="totalAnswered">0</strong><span data-i18n="stat_qs">Questions answered</span></div>
+    <div class="stat"><strong id="totalCorrect">0</strong><span data-i18n="stat_correct">Correct answers</span></div>
+    <div class="stat"><strong id="accuracy">0%</strong><span data-i18n="stat_acc">Accuracy</span></div>
+    <div class="stat"><strong id="streakCount">0 days</strong><span data-i18n="stat_streak">Current streak 🔥</span></div>
+    <div class="stat"><strong id="xpCount">0 XP</strong><span data-i18n="stat_xp">Total experience</span></div>
+    <div class="stat"><strong id="savedCount">0</strong><span data-i18n="stat_saved">Saved words</span></div>
+  </div>
+  <div class="dashboard-grid">
+    <div class="panel"><h2 data-i18n="prof_title">Profile</h2><p class="muted" data-i18n="prof_sub">Choose a display name for your local learning profile.</p><div class="toolbar"><input id="profileName" maxlength="22" placeholder="Your display name"><button class="btn" id="saveProfile" data-i18n="btn_save_prof">Save profile</button></div><p class="muted" id="profileMessage">This profile stays on this device.</p></div>
+    <div class="panel"><h2 data-i18n="ach_title">Achievements</h2><div id="badgeGrid" class="badge-grid"></div></div>
+    <div class="panel"><h2 data-i18n="lead_title">Leaderboard</h2><p class="muted" data-i18n="lead_sub">Local leaderboard for profiles saved in this browser.</p><div id="leaderboard"></div></div>
+    <div class="panel"><h2 data-i18n="back_title">Backup your progress</h2><p class="muted" data-i18n="back_sub">Export a backup or restore it on another browser.</p><div class="toolbar"><button class="btn" id="exportProgress" data-i18n="btn_export">Export backup</button><label class="btn light" for="importProgress" data-i18n="btn_import">Import backup</label><input id="importProgress" type="file" accept="application/json" class="hide"></div></div>
+  </div>
+  <div class="panel" style="margin-top:18px"><h2 data-i18n="tip_title">Learning tip</h2><p class="muted" data-i18n="tip_sub">Practise for 5–10 minutes each day. Say new words aloud, revisit difficult letters and try using one phrase in a real conversation.</p><button class="btn" onclick="showPage('learn')" data-i18n="btn_cont">Continue learning</button> <button class="btn" style="background:var(--green)" onclick="resetProgress()" data-i18n="btn_reset">Reset quiz progress</button></div>
+</section>
+</main>
+
+<div id="splash" role="dialog" aria-label="Welcome">
+  <div class="splash-inner">
+    <div class="splash-om" aria-hidden="true">🙏</div>
+    <div class="splash-sub" id="splashSub"></div>
+    <div id="splashWord" lang="hi"></div>
+    <div id="splashRoman"></div>
+    <div id="splashLang"></div>
+    <div class="splash-brand">भा BhashaSetu</div>
+    <div class="splash-sub" data-i18n="splash_tag">The bridge of languages</div>
+    <div class="splash-actions">
+      <button class="btn light" id="splashEnter" type="button" data-i18n="splash_enter">Enter BhashaSetu →</button>
+      <button class="btn skip" id="splashSkip" type="button" data-i18n="splash_skip">Skip</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* --- UI Localization Dictionary (All 11 Interface Languages) --- */
+const uiTranslations = {
+  en: {
+    nav_home:"Home",nav_learn:"Learn",nav_games:"Games",nav_quiz:"Quiz",nav_speak:"Speak",nav_flash:"Flashcards",nav_saved:"Saved",nav_progress:"Progress",
+    hero_title:"Every language opens a new world.",
+    hero_desc:"Explore the sounds, scripts, and everyday expressions of 10 Indian languages. Listen to native pronunciation, play interactive word games, and track your daily streak.",
+    btn_start:"Start learning →",btn_games:"Play word games 🎮",btn_quiz:"Take a quiz",
+    stat_langs:"Indian languages",stat_qs:"Quiz questions answered",stat_acc:"Overall accuracy",stat_correct:"Correct answers",stat_streak:"Current streak 🔥",stat_xp:"Total experience",stat_saved:"Saved words",
+    choose_lang_title:"Choose a language",choose_lang_sub:"Pick a language to explore its interactive alphabet, words and phrases.",pill_click:"Click any card",
+    footer_text:"Made with respect for India's linguistic diversity · BhashaSetu",
+    learn_title:"Your learning space",learn_sub:"Tap any letter, word, or phrase to hear how it sounds.",
+    menu_title:"Learning menu",tab_alpha:"🔤 Alphabet",tab_vocab:"📚 Vocabulary",tab_phrases:"💬 Phrases",btn_test_voice:"🔊 Test voice",
+    alpha_head:"Interactive Alphabet",alpha_sub:"Click any character card to hear its sound and see its transliteration.",
+    vocab_head:"Everyday vocabulary",vocab_sub:"Useful beginner words with audio playback and personal bookmarking.",
+    phrases_head:"Speak in everyday situations",phrases_sub:"Practical conversation starters with native pronunciation.",
+    cat_all:"All categories",cat_greet:"Greetings",cat_people:"People",cat_num:"Numbers",cat_daily:"Everyday",
+    btn_listen:"🔊 Listen",btn_save:"♡ Save",btn_saved:"♥ Saved",btn_remove:"Remove",
+    games_title:"Interactive Language Games",games_sub:"Reinforce script recognition and vocabulary through active play.",
+    game_match:"🧩 Match Pairs",game_scramble:"🔠 Word Builder",
+    match_head:"Match the Script to its Meaning",match_sub:"Tap a word on the left, then tap its matching word on the right.",btn_new_round:"New Match Round",
+    left_lang:"Left:",right_lang:"Right:",
+    scram_head:"Unscramble the Romanized Word",scram_sub:"Build the correct pronunciation for the native word shown below.",
+    btn_hint:"🔊 Hear Hint",btn_clear:"Clear",btn_check:"Check Answer",btn_skip:"Skip →",
+    quiz_title:"Timed knowledge challenge",quiz_sub:"Choose your language, round length, and mode (Reading or Audio Listening).",
+    qmode_mixed:"Mixed (Text + Audio)",qmode_text:"Reading Only",qmode_audio:"Listening Challenge 🔊",
+    btn_start_quiz:"Start quiz",quiz_ready:"Ready to practise?",quiz_ready_sub:"Questions cover vocabulary, phrases, and listening comprehension. Your score, streak, and badges are saved locally.",
+    speak_title:"Conversation practice",speak_sub:"Listen to the model phrase, practise speaking aloud, and test with speech recognition.",
+    scen_greet:"Meeting someone",scen_shop:"At a shop",scen_help:"Asking for help",scen_water:"At a café",
+    your_sit:"Your situation",btn_listen_model:"🔊 Listen to model",btn_start_speak:"🎙 Start speaking",btn_next_prompt:"Next prompt",
+    flash_title:"Flashcard studio",flash_sub:"Flip, listen, shuffle, and master your vocabulary.",tap_reveal:"Tap card to reveal meaning",
+    btn_prev:"← Previous",btn_flip:"Flip card",btn_next:"Next →",btn_shuffle:"🔀 Shuffle",
+    saved_title:"Saved vocabulary",saved_sub:"Your personal revision list, stored on this device.",all_langs:"All languages",
+    prog_title:"Your learning dashboard",prog_sub:"Your profile, streak, XP and achievements are stored in this browser.",
+    prof_title:"Profile",prof_sub:"Choose a display name for your local learning profile.",btn_save_prof:"Save profile",
+    ach_title:"Achievements",lead_title:"Leaderboard",lead_sub:"Local leaderboard for profiles saved in this browser.",
+    back_title:"Backup your progress",back_sub:"Export a backup or restore it on another browser.",btn_export:"Export backup",btn_import:"Import backup",
+    tip_title:"Learning tip",tip_sub:"Practise for 5–10 minutes each day. Say new words aloud, revisit difficult letters and try using one phrase in a real conversation.",
+    btn_cont:"Continue learning",btn_reset:"Reset quiz progress",
+    wotd_badge:"✨ Word of the Day",explore_btn:"Explore",search_ph:"Search words or meanings…",search_saved_ph:"Search saved words…"
+  },
+  hi: {
+    nav_home:"होम",nav_learn:"सीखें",nav_games:"खेल",nav_quiz:"क्विज़",nav_speak:"बोलें",nav_flash:"फ़्लैशकार्ड",nav_saved:"सहेजे गए",nav_progress:"प्रगति",
+    hero_title:"हर भाषा एक नई दुनिया खोलती है।",
+    hero_desc:"10 भारतीय भाषाओं की ध्वनियों, लिपियों और रोज़मर्रा के वाक्यों को जानें। सही उच्चारण सुनें, शब्द खेल खेलें और अपनी दैनिक प्रगति देखें।",
+    btn_start:"सीखना शुरू करें →",btn_games:"शब्द खेल खेलें 🎮",btn_quiz:"क्विज़ लें",
+    stat_langs:"भारतीय भाषाएँ",stat_qs:"हल किए गए प्रश्न",stat_acc:"कुल सटीकता",stat_correct:"सही उत्तर",stat_streak:"लगातार दिन 🔥",stat_xp:"कुल अनुभव (XP)",stat_saved:"सहेजे गए शब्द",
+    choose_lang_title:"एक भाषा चुनें",choose_lang_sub:"वर्णमाला, शब्द और वाक्य सीखने के लिए किसी भी भाषा पर क्लिक करें।",pill_click:"कार्ड चुनें",
+    footer_text:"भारत की भाषाई विविधता के सम्मान में निर्मित · भाषासेतु",
+    learn_title:"आपका अध्ययन कक्ष",learn_sub:"उच्चारण सुनने के लिए किसी भी अक्षर, शब्द या वाक्य पर टैप करें।",
+    menu_title:"अध्ययन मेनू",tab_alpha:"🔤 वर्णमाला",tab_vocab:"📚 शब्दावली",tab_phrases:"💬 वाक्यांश",btn_test_voice:"🔊 आवाज़ जांचें",
+    alpha_head:"इंटरैक्टिव वर्णमाला",alpha_sub:"ध्वनि सुनने और लिप्यंतरण देखने के लिए किसी भी अक्षर पर क्लिक करें।",
+    vocab_head:"रोज़मर्रा की शब्दावली",vocab_sub:"ऑडियो उच्चारण के साथ उपयोगी शुरुआती शब्द।",
+    phrases_head:"रोज़मर्रा की बातचीत",phrases_sub:"बातचीत शुरू करने के लिए उपयोगी वाक्य।",
+    cat_all:"सभी श्रेणियाँ",cat_greet:"अभिवादन",cat_people:"लोग",cat_num:"संख्याएँ",cat_daily:"दैनिक जीवन",
+    btn_listen:"🔊 सुनें",btn_save:"♡ सहेजें",btn_saved:"♥ सहेजा गया",btn_remove:"हटाएँ",
+    games_title:"इंटरैक्टिव भाषा खेल",games_sub:"खेल-खेल में लिपि और शब्दों की पहचान मज़बूत करें।",
+    game_match:"🧩 जोड़ी मिलाएँ",game_scramble:"🔠 शब्द बनाएँ",
+    match_head:"लिपि को उसके अर्थ से मिलाएँ",match_sub:"बाईं ओर के शब्द पर टैप करें, फिर दाईं ओर उसका सही मिलान चुनें।",btn_new_round:"नया राउंड",
+    left_lang:"बायाँ:",right_lang:"दायाँ:",
+    scram_head:"अक्षरों को जोड़कर शब्द बनाएँ",scram_sub:"नीचे दिए गए शब्द का सही उच्चारण बनाएँ।",
+    btn_hint:"🔊 संकेत सुनें",btn_clear:"साफ़ करें",btn_check:"उत्तर जांचें",btn_skip:"आगे बढ़ें →",
+    quiz_title:"ज्ञान चुनौती (क्विज़)",quiz_sub:"अपनी भाषा, प्रश्नों की संख्या और मोड चुनें।",
+    qmode_mixed:"मिश्रित (पढ़ना + सुनना)",qmode_text:"केवल पढ़ना",qmode_audio:"श्रवण चुनौती (Audio) 🔊",
+    btn_start_quiz:"क्विज़ शुरू करें",quiz_ready:"अभ्यास के लिए तैयार हैं?",quiz_ready_sub:"इसमें शब्दावली और सुनने की समझ के प्रश्न शामिल हैं।",
+    speak_title:"बातचीत का अभ्यास",speak_sub:"मॉडल वाक्य सुनें और बोलकर अभ्यास करें।",
+    scen_greet:"किसी से मिलना",scen_shop:"दुकान पर",scen_help:"मदद माँगना",scen_water:"कैफ़े में",
+    your_sit:"आपकी स्थिति",btn_listen_model:"🔊 मॉडल सुनें",btn_start_speak:"🎙 बोलना शुरू करें",btn_next_prompt:"अगला वाक्य",
+    flash_title:"फ़्लैशकार्ड स्टूडियो",flash_sub:"कार्ड पलटें, सुनें और शब्दों को याद करें।",tap_reveal:"अर्थ देखने के लिए कार्ड टैप करें",
+    btn_prev:"← पिछला",btn_flip:"कार्ड पलटें",btn_next:"अगला →",btn_shuffle:"🔀 फेरबदल",
+    saved_title:"सहेजी गई शब्दावली",saved_sub:"आपकी व्यक्तिगत दोहराव सूची।",all_langs:"सभी भाषाएँ",
+    prog_title:"आपका प्रगति डैशबोर्ड",prog_sub:"आपकी प्रोफ़ाइल, स्ट्रीक और बैज इस ब्राउज़र में सुरक्षित हैं।",
+    prof_title:"प्रोफ़ाइल",prof_sub:"अपना नाम दर्ज करें।",btn_save_prof:"प्रोफ़ाइल सहेजें",
+    ach_title:"उपलब्धियाँ",lead_title:"लीडरबोर्ड",lead_sub:"इस ब्राउज़र की स्थानीय रैंकिंग।",
+    back_title:"प्रगति का बैकअप",back_sub:"अपना डेटा एक्सपोर्ट या इम्पोर्ट करें।",btn_export:"बैकअप डाउनलोड करें",btn_import:"बैकअप अपलोड करें",
+    tip_title:"सीखने की सलाह",tip_sub:"हर दिन 5–10 मिनट अभ्यास करें और नए शब्दों को ज़ोर से बोलें।",
+    btn_cont:"सीखना जारी रखें",btn_reset:"प्रगति रीसेट करें",
+    wotd_badge:"✨ आज का शब्द",explore_btn:"सीखें",search_ph:"शब्द या अर्थ खोजें…",search_saved_ph:"सहेजे गए शब्द खोजें…"
+  },
+  mr: {
+    nav_home:"मुख्यपृष्ठ",nav_learn:"शिका",nav_games:"खेळ",nav_quiz:"प्रश्नमंजुषा",nav_speak:"बोला",nav_flash:"फ्लॅशकार्ड्स",nav_saved:"जतन केलेले",nav_progress:"प्रगती",
+    hero_title:"प्रत्येक भाषा एक नवे जग उघडते.",
+    hero_desc:"१० भारतीय भाषांचे ध्वनी, लिपी आणि दैनंदिन वाक्ये शिका. उच्चार ऐका, खेळ खेळा आणि तुमची प्रगती पहा.",
+    btn_start:"शिकायला सुरुवात करा →",btn_games:"शब्द खेळ खेळा 🎮",btn_quiz:"क्विझ घ्या",
+    stat_langs:"भारतीय भाषा",stat_qs:"सोडवलेले प्रश्न",stat_acc:"अचूकता",stat_correct:"बरोबर उत्तरे",stat_streak:"सलग दिवस 🔥",stat_xp:"एकूण XP",stat_saved:"जतन केलेले शब्द",
+    choose_lang_title:"भाषा निवडा",choose_lang_sub:"मुळाक्षरे, शब्द आणि वाक्ये शिकण्यासाठी भाषा निवडा.",pill_click:"कार्ड निवडा",
+    footer_text:"भारताच्या भाषिक विविधतेच्या सन्मानार्थ · भाषासेतु",
+    learn_title:"तुमचे अध्ययन केंद्र",learn_sub:"उच्चार ऐकण्यासाठी कोणत्याही अक्षरावर किंवा शब्दावर टॅप करा.",
+    menu_title:"अभ्यास मेनू",tab_alpha:"🔤 मुळाक्षरे",tab_vocab:"📚 शब्दसंग्रह",tab_phrases:"💬 वाक्यप्रचार",btn_test_voice:"🔊 आवाज तपासा",
+    alpha_head:"संवादी मुळाक्षरे",alpha_sub:"ध्वनी ऐकण्यासाठी अक्षरावर क्लिक करा.",
+    vocab_head:"दैनंदिन शब्दसंग्रह",vocab_sub:"ऑडिओ उच्चारासह उपयुक्त शब्द.",
+    phrases_head:"दैनंदिन संभाषण",phrases_sub:"संवाद सुरू करण्यासाठी उपयुक्त वाक्ये.",
+    cat_all:"सर्व श्रेणी",cat_greet:"अभिवादन",cat_people:"लोक",cat_num:"संख्या",cat_daily:"दैनंदिन",
+    btn_listen:"🔊 ऐका",btn_save:"♡ जतन करा",btn_saved:"♥ जतन केले",btn_remove:"काढा",
+    games_title:"भाषिक खेळ",games_sub:"खेळातून शब्द आणि लिपी लक्षात ठेवा.",
+    game_match:"🧩 जोड्या जुळवा",game_scramble:"🔠 शब्द बनवा",
+    match_head:"शब्दाचा योग्य अर्थ जुळवा",match_sub:"डावीकडील शब्द निवडा आणि उजवीकडे त्याचा अर्थ निवडा.",btn_new_round:"नवीन फेरी",
+    left_lang:"डावी बाजू:",right_lang:"उजवी बाजू:",
+    scram_head:"अक्षरे जुळवून शब्द तयार करा",scram_sub:"दिलेल्या शब्दाचा योग्य उच्चार तयार करा.",
+    btn_hint:"🔊 संकेत ऐका",btn_clear:"पुसा",btn_check:"तपासा",btn_skip:"पुढे →",
+    quiz_title:"ज्ञान चाचणी",quiz_sub:"भाषा आणि प्रश्न प्रकार निवडा.",
+    qmode_mixed:"मिश्र (वाचन + श्रवण)",qmode_text:"फक्त वाचन",qmode_audio:"ऐकण्याची चाचणी 🔊",
+    btn_start_quiz:"क्विझ सुरू करा",quiz_ready:"सरावासाठी तयार आहात?",quiz_ready_sub:"शब्दसंग्रह आणि ऐकण्याच्या कौशल्यावर आधारित प्रश्न.",
+    speak_title:"संभाषण सराव",speak_sub:"वाक्य ऐका आणि बोलण्याचा सराव करा.",
+    scen_greet:"भेटल्यावर",scen_shop:"दुकानात",scen_help:"मदत मागताना",scen_water:"कॅफेमध्ये",
+    your_sit:"तुमची परिस्थिती",btn_listen_model:"🔊 नमुना ऐका",btn_start_speak:"🎙 बोलायला सुरुवात करा",btn_next_prompt:"पुढील वाक्य",
+    flash_title:"फ्लॅशकार्ड स्टुडिओ",flash_sub:"कार्ड उलटा, ऐका आणि शब्द लक्षात ठेवा.",tap_reveal:"अर्थ पाहण्यासाठी कार्डवर टॅप करा",
+    btn_prev:"← मागील",btn_flip:"कार्ड उलटा",btn_next:"पुढील →",btn_shuffle:"🔀 मिसळा",
+    saved_title:"जतन केलेले शब्द",saved_sub:"तुमची वैयक्तिक उजळणी यादी.",all_langs:"सर्व भाषा",
+    prog_title:"तुमचा प्रगती डॅशबोर्ड",prog_sub:"तुमची प्रगती या ब्राउझरमध्ये जतन केली आहे.",
+    prof_title:"प्रोफाइल",prof_sub:"तुमचे नाव निवडा.",btn_save_prof:"जतन करा",
+    ach_title:"यश",lead_title:"लीडरबोर्ड",lead_sub:"स्थानिक क्रमवारी.",
+    back_title:"बॅकअप",back_sub:"तुमची प्रगती एक्सपोर्ट किंवा इम्पोर्ट करा.",btn_export:"बॅकअप घ्या",btn_import:"बॅकअप भरा",
+    tip_title:"शिकण्याची टीप",tip_sub:"दररोज ५-१० मिनिटे सराव करा.",
+    btn_cont:"शिकणे सुरू ठेवा",btn_reset:"प्रगती रीसेट करा",
+    wotd_badge:"✨ आजचा शब्द",explore_btn:"पहा",search_ph:"शब्द शोधा…",search_saved_ph:"जतन केलेले शब्द शोधा…"
+  },
+  gu: {
+    nav_home:"હોમ",nav_learn:"શીખો",nav_games:"રમતો",nav_quiz:"ક્વિઝ",nav_speak:"બોલો",nav_flash:"ફ્લેશકાર્ડ્સ",nav_saved:"સાચવેલા",nav_progress:"પ્રગતિ",
+    hero_title:"દરેક ભાષા એક નવી દુનિયા ખોલે છે.",
+    hero_desc:"૧૦ ભારતીય ભાષાઓના અવાજો, લિપિ અને રોજિંદા વાક્યો શીખો. ઉચ્ચાર સાંભળો અને રમતો રમો.",
+    btn_start:"શીખવાનું શરૂ કરો →",btn_games:"શબ્દ રમતો રમો 🎮",btn_quiz:"ક્વિઝ લો",
+    stat_langs:"ભારતીય ભાષાઓ",stat_qs:"જવાબ આપેલા પ્રશ્નો",stat_acc:"ચોકસાઈ",stat_correct:"સાચા જવાબો",stat_streak:"સળંગ દિવસો 🔥",stat_xp:"કુલ XP",stat_saved:"સાચવેલા શબ્દો",
+    choose_lang_title:"ભાષા પસંદ કરો",choose_lang_sub:"મૂળાક્ષરો, શબ્દો અને વાક્યો શીખવા માટે ભાષા પસંદ કરો.",pill_click:"કાર્ડ પસંદ કરો",
+    footer_text:"ભારતની ભાષાકીય વિવિધતાના સન્માનમાં · ભાષાસેતુ",
+    learn_title:"તમારું શિક્ષણ કેન્દ્ર",learn_sub:"ઉચ્ચાર સાંભળવા માટે કોઈપણ અક્ષર કે શબ્દ પર ટેપ કરો.",
+    menu_title:"અભ્યાસ મેનુ",tab_alpha:"🔤 મૂળાક્ષરો",tab_vocab:"📚 શબ્દભંડોળ",tab_phrases:"💬 વાક્યો",btn_test_voice:"🔊 અવાજ તપાસો",
+    alpha_head:"ઇન્ટરેક્ટિવ મૂળાક્ષરો",alpha_sub:"અવાજ સાંભળવા અક્ષર પર ક્લિક કરો.",
+    vocab_head:"રોજિંદા શબ્દો",vocab_sub:"ઓડિયો ઉચ્ચાર સાથે ઉપયોગી શબ્દો.",
+    phrases_head:"રોજિંદી વાતચીત",phrases_sub:"વાતચીત શરૂ કરવા માટે ઉપયોગી વાક્યો.",
+    cat_all:"બધી શ્રેણીઓ",cat_greet:"અભિવાદન",cat_people:"લોકો",cat_num:"સંખ્યાઓ",cat_daily:"રોજિંદા",
+    btn_listen:"🔊 સાંભળો",btn_save:"♡ સાચવો",btn_saved:"♥ સાચવેલું",btn_remove:"દૂર કરો",
+    games_title:"ભાષાની રમતો",games_sub:"રમત દ્વારા શબ્દો અને લિપિ યાદ રાખો.",
+    game_match:"🧩 જોડી બનાવો",game_scramble:"🔠 શબ્દ બનાવો",
+    match_head:"શબ્દનો સાચો અર્થ જોડો",match_sub:"ડાબી બાજુનો શબ્દ પસંદ કરો અને જમણી બાજુ તેનો અર્થ પસંદ કરો.",btn_new_round:"નવો રાઉન્ડ",
+    left_lang:"ડાબી બાજુ:",right_lang:"જમણી બાજુ:",
+    scram_head:"અક્ષરો ગોઠવીને શબ્દ બનાવો",scram_sub:"આપેલા શબ્દનો સાચો ઉચ્ચાર બનાવો.",
+    btn_hint:"🔊 સંકેત સાંભળો",btn_clear:"સાફ કરો",btn_check:"જવાબ તપાસો",btn_skip:"આગળ →",
+    quiz_title:"જ્ઞાન કસોટી",quiz_sub:"ભાષા અને પ્રશ્ન પ્રકાર પસંદ કરો.",
+    qmode_mixed:"મિશ્ર (વાંચન + શ્રવણ)",qmode_text:"ફક્ત વાંચન",qmode_audio:"સાંભળવાની કસોટી 🔊",
+    btn_start_quiz:"ક્વિઝ શરૂ કરો",quiz_ready:"અભ્યાસ માટે તૈયાર છો?",quiz_ready_sub:"શબ્દભંડોળ અને સાંભળવાની સમજ પર આધારિત પ્રશ્નો.",
+    speak_title:"વાતચીતનો અભ્યાસ",speak_sub:"વાક્ય સાંભળો અને બોલવાનો અભ્યાસ કરો.",
+    scen_greet:"કોઈને મળતી વખતે",scen_shop:"દુકાનમાં",scen_help:"મદદ માંગતી વખતે",scen_water:"કાફેમાં",
+    your_sit:"તમારી પરિસ્થિતિ",btn_listen_model:"🔊 નમૂનો સાંભળો",btn_start_speak:"🎙 બોલવાનું શરૂ કરો",btn_next_prompt:"આગળનું વાક્ય",
+    flash_title:"ફ્લેશકાર્ડ સ્ટુડિયો",flash_sub:"કાર્ડ ફેરવો, સાંભળો અને શબ્દો યાદ રાખો.",tap_reveal:"અર્થ જોવા માટે કાર્ડ પર ટેપ કરો",
+    btn_prev:"← પાછળ",btn_flip:"કાર્ડ ફેરવો",btn_next:"આગળ →",btn_shuffle:"🔀 ફેરબદલ",
+    saved_title:"સાચવેલા શબ્દો",saved_sub:"તમારી વ્યક્તિગત યાદી.",all_langs:"બધી ભાષાઓ",
+    prog_title:"તમારો પ્રગતિ ડેશબોર્ડ",prog_sub:"તમારી પ્રગતિ આ બ્રાઉઝરમાં સાચવેલી છે.",
+    prof_title:"પ્રોફાઇલ",prof_sub:"તમારું નામ લખો.",btn_save_prof:"સાચવો",
+    ach_title:"સિદ્ધિઓ",lead_title:"લીડરબોર્ડ",lead_sub:"સ્થાનિક ક્રમાંક.",
+    back_title:"બેકઅપ",back_sub:"તમારી પ્રગતિ એક્સપોર્ટ અથવા ઇમ્પોર્ટ કરો.",btn_export:"બેકઅપ લો",btn_import:"બેકઅપ અપલોડ કરો",
+    tip_title:"શીખવાની ટિપ",tip_sub:"દરરોજ ૫-૧૦ મિનિટ અભ્યાસ કરો.",
+    btn_cont:"શીખવાનું ચાલુ રાખો",btn_reset:"પ્રગતિ રીસેટ કરો",
+    wotd_badge:"✨ આજનો શબ્દ",explore_btn:"જુઓ",search_ph:"શબ્દો શોધો…",search_saved_ph:"સાચવેલા શબ્દો શોધો…"
+  },
+  bn: {
+    nav_home:"হোম",nav_learn:"শিখুন",nav_games:"খেলা",nav_quiz:"কুইজ",nav_speak:"বলুন",nav_flash:"ফ্ল্যাশকার্ড",nav_saved:"সংরক্ষিত",nav_progress:"অগ্রগতি",
+    hero_title:"প্রতিটি ভাষা একটি নতুন জগৎ খুলে দেয়।",
+    hero_desc:"১০টি ভারতীয় ভাষার ধ্বনি, লিপি এবং দৈনন্দিন বাক্য শিখুন। উচ্চারণ শুনুন এবং মজার খেলা খেলুন।",
+    btn_start:"শেখা শুরু করুন →",btn_games:"শব্দের খেলা খেলুন 🎮",btn_quiz:"কুইজ দিন",
+    stat_langs:"ভারতীয় ভাষা",stat_qs:"উত্তর দেওয়া প্রশ্ন",stat_acc:"সঠিকতার হার",stat_correct:"সঠিক উত্তর",stat_streak:"টানা দিন 🔥",stat_xp:"মোট XP",stat_saved:"সংরক্ষিত শব্দ",
+    choose_lang_title:"একটি ভাষা বেছে নিন",choose_lang_sub:"বর্ণমালা, শব্দ এবং বাক্য শিখতে ভাষা নির্বাচন করুন।",pill_click:"কার্ড বেছে নিন",
+    footer_text:"ভারতের ভাষাগত বৈচিত্র্যের প্রতি শ্রদ্ধায় নির্মিত · ভাষাসেতু",
+    learn_title:"আপনার শেখার স্থান",learn_sub:"উচ্চারণ শুনতে যেকোনো অক্ষর বা শব্দে ট্যাপ করুন।",
+    menu_title:"শেখার মেনু",tab_alpha:"🔤 বর্ণমালা",tab_vocab:"📚 শব্দভাণ্ডার",tab_phrases:"💬 বাক্যাংশ",btn_test_voice:"🔊 কণ্ঠ পরীক্ষা",
+    alpha_head:"ইন্টারেক্টিভ বর্ণমালা",alpha_sub:"শব্দ শুনতে অক্ষরে ক্লিক করুন।",
+    vocab_head:"দৈনন্দিন শব্দভাণ্ডার",vocab_sub:"অডিও উচ্চারণসহ প্রয়োজনীয় শব্দ।",
+    phrases_head:"দৈনন্দিন কথোপকথন",phrases_sub:"কথা শুরু করার জন্য প্রয়োজনীয় বাক্য।",
+    cat_all:"সব বিভাগ",cat_greet:"অভিবাদন",cat_people:"মানুষ",cat_num:"সংখ্যা",cat_daily:"দৈনন্দিন",
+    btn_listen:"🔊 শুনুন",btn_save:"♡ সংরক্ষণ",btn_saved:"♥ সংরক্ষিত",btn_remove:"মুছুন",
+    games_title:"ভাষার খেলা",games_sub:"খেলার মাধ্যমে শব্দ ও লিপি মনে রাখুন।",
+    game_match:"🧩 জোড়া মেলান",game_scramble:"🔠 শব্দ তৈরি করুন",
+    match_head:"শব্দের সঠিক অর্থ মেলান",match_sub:"বাম দিকের শব্দে ট্যাপ করুন, তারপর ডান দিকে তার অর্থ বেছে নিন।",btn_new_round:"নতুন রাউন্ড",
+    left_lang:"বাম:",right_lang:"ডান:",
+    scram_head:"অক্ষর সাজিয়ে শব্দ তৈরি করুন",scram_sub:"নিচের শব্দটির সঠিক উচ্চারণ তৈরি করুন।",
+    btn_hint:"🔊 ইঙ্গিত শুনুন",btn_clear:"মুছুন",btn_check:"যাচাই করুন",btn_skip:"এড়িয়ে যান →",
+    quiz_title:"জ্ঞান পরীক্ষা",quiz_sub:"ভাষা এবং প্রশ্নের ধরন বেছে নিন।",
+    qmode_mixed:"মিশ্র (পড়া + শোনা)",qmode_text:"শুধুমাত্র পড়া",qmode_audio:"শ্রবণ পরীক্ষা 🔊",
+    btn_start_quiz:"কুইজ শুরু করুন",quiz_ready:"অনুশীলনের জন্য প্রস্তুত?",quiz_ready_sub:"শব্দভাণ্ডার এবং শোনার দক্ষতার ওপর প্রশ্ন।",
+    speak_title:"কথোপকথন অনুশীলন",speak_sub:"বাক্য শুনুন এবং বলার অভ্যাস করুন।",
+    scen_greet:"কারো সাথে দেখা হলে",scen_shop:"দোকানে",scen_help:"সাহায্য চাইলে",scen_water:"ক্যাফেতে",
+    your_sit:"আপনার পরিস্থিতি",btn_listen_model:"🔊 নমুনা শুনুন",btn_start_speak:"🎙 কথা বলা শুরু করুন",btn_next_prompt:"পরবর্তী বাক্য",
+    flash_title:"ফ্ল্যাশকার্ড স্টুডিও",flash_sub:"কার্ড উল্টান, শুনুন এবং শব্দ শিখুন।",tap_reveal:"অর্থ দেখতে কার্ডে ট্যাপ করুন",
+    btn_prev:"← পূর্ববর্তী",btn_flip:"কার্ড উল্টান",btn_next:"পরবর্তী →",btn_shuffle:"🔀 এলোমেলো",
+    saved_title:"সংরক্ষিত শব্দ",saved_sub:"আপনার ব্যক্তিগত তালিকা।",all_langs:"সব ভাষা",
+    prog_title:"আপনার অগ্রগতি ড্যাশবোর্ড",prog_sub:"আপনার অগ্রগতি এই ব্রাউজারে সংরক্ষিত আছে।",
+    prof_title:"প্রোফাইল",prof_sub:"আপনার নাম লিখুন।",btn_save_prof:"সংরক্ষণ করুন",
+    ach_title:"অর্জন",lead_title:"লিডারবোর্ড",lead_sub:"স্থানীয় তালিকা।",
+    back_title:"ব্যাকআপ",back_sub:"আপনার অগ্রগতি এক্সপোর্ট বা ইম্পোর্ট করুন।",btn_export:"ব্যাকআপ নিন",btn_import:"ব্যাকআপ আপলোড",
+    tip_title:"শেখার পরামর্শ",tip_sub:"প্রতিদিন ৫-১০ মিনিট অনুশীলন করুন।",
+    btn_cont:"শেখা চালিয়ে যান",btn_reset:"অগ্রগতি রিসেট করুন",
+    wotd_badge:"✨ আজকের শব্দ",explore_btn:"দেখুন",search_ph:"শব্দ খুঁজুন…",search_saved_ph:"সংরক্ষিত শব্দ খুঁজুন…"
+  },
+  ta: {
+    nav_home:"முகப்பு",nav_learn:"கற்க",nav_games:"விளையாட்டு",nav_quiz:"வினாடி வினா",nav_speak:"பேசு",nav_flash:"அட்டைகள்",nav_saved:"சேமித்தவை",nav_progress:"முன்னேற்றம்",
+    hero_title:"ஒவ்வொரு மொழியும் ஒரு புதிய உலகத்தைத் திறக்கிறது.",
+    hero_desc:"10 இந்திய மொழிகளின் ஒலிகள், எழுத்துக்கள் மற்றும் அன்றாட வாக்கியங்களைக் கற்றுக்கொள்ளுங்கள்.",
+    btn_start:"கற்கத் தொடங்குங்கள் →",btn_games:"விளையாடுங்கள் 🎮",btn_quiz:"வினாடி வினா",
+    stat_langs:"இந்திய மொழிகள்",stat_qs:"பதிலளித்த கேள்விகள்",stat_acc:"துல்லியம்",stat_correct:"சரியான பதில்கள்",stat_streak:"தொடர் நாட்கள் 🔥",stat_xp:"மொத்த XP",stat_saved:"சேமித்த சொற்கள்",
+    choose_lang_title:"ஒரு மொழியைத் தேர்ந்தெடுக்கவும்",choose_lang_sub:"எழுத்துக்கள் மற்றும் சொற்களைக் கற்க மொழியைத் தேர்ந்தெடுக்கவும்.",pill_click:"தேர்ந்தெடுக்கவும்",
+    footer_text:"இந்தியாவின் மொழி பன்முகத்தன்மைக்கான மரியாதையுடன் · பாஷாசேது",
+    learn_title:"உங்கள் கற்றல் இடம்",learn_sub:"உச்சரிப்பைக் கேட்க எந்த எழுத்து அல்லது சொல்லையும் தட்டவும்.",
+    menu_title:"கற்றல் பட்டியல்",tab_alpha:"🔤 எழுத்துக்கள்",tab_vocab:"📚 சொற்களஞ்சியம்",tab_phrases:"💬 வாக்கியங்கள்",btn_test_voice:"🔊 குரலைச் சோதி",
+    alpha_head:"எழுத்துக்கள்",alpha_sub:"ஒலியைக் கேட்க எழுத்தைத் தட்டவும்.",
+    vocab_head:"அன்றாடச் சொற்கள்",vocab_sub:"ஒலி உச்சரிப்புடன் பயனுள்ள சொற்கள்.",
+    phrases_head:"அன்றாட உரையாடல்",phrases_sub:"உரையாடலைத் தொடங்க பயனுள்ள வாக்கியங்கள்.",
+    cat_all:"அனைத்து பிரிவுகள்",cat_greet:"வாழ்த்துக்கள்",cat_people:"மக்கள்",cat_num:"எண்கள்",cat_daily:"அன்றாடம்",
+    btn_listen:"🔊 கேள்",btn_save:"♡ சேமி",btn_saved:"♥ சேமிக்கப்பட்டது",btn_remove:"நீக்கு",
+    games_title:"மொழி விளையாட்டுகள்",games_sub:"விளையாட்டு மூலம் சொற்களை நினைவில் கொள்ளுங்கள்.",
+    game_match:"🧩 பொருத்துக",game_scramble:"🔠 சொல் உருவாக்கு",
+    match_head:"சொல்லையும் பொருளையும் பொருத்துக",match_sub:"இடதுபுறம் உள்ள சொல்லைத் தட்டி, வலதுபுறம் அதன் பொருளைத் தேர்ந்தெடுக்கவும்.",btn_new_round:"புதிய சுற்று",
+    left_lang:"இடது:",right_lang:"வலது:",
+    scram_head:"எழுத்துக்களை வரிசைப்படுத்துக",scram_sub:"கொடுக்கப்பட்ட சொல்லின் சரியான உச்சரிப்பை உருவாக்குங்கள்.",
+    btn_hint:"🔊 குறிப்பு கேள்",btn_clear:"அழி",btn_check:"சரிபார்",btn_skip:"தவிர் →",
+    quiz_title:"அறிவுத் தேர்வு",quiz_sub:"மொழி மற்றும் தேர்வு வகையைத் தேர்ந்தெடுக்கவும்.",
+    qmode_mixed:"கலவை (படித்தல் + கேட்டல்)",qmode_text:"படித்தல் மட்டும்",qmode_audio:"கேட்டல் தேர்வு 🔊",
+    btn_start_quiz:"தொடங்கு",quiz_ready:"பயிற்சிக்குத் தயாரா?",quiz_ready_sub:"சொற்கள் மற்றும் கேட்டல் திறன் சார்ந்த கேள்விகள்.",
+    speak_title:"உரையாடல் பயிற்சி",speak_sub:"வாக்கியத்தைக் கேட்டுப் பேசப் பழகுங்கள்.",
+    scen_greet:"ஒருவரைச் சந்திக்கும்போது",scen_shop:"கடையில்",scen_help:"உதவி கேட்கும்போது",scen_water:"உணவகத்தில்",
+    your_sit:"உங்கள் சூழல்",btn_listen_model:"🔊 மாதிரியைக் கேள்",btn_start_speak:"🎙 பேசத் தொடங்கு",btn_next_prompt:"அடுத்த வாக்கியம்",
+    flash_title:"ஃபிளாஷ் கார்டுகள்",flash_sub:"அட்டையைத் திருப்பிச் சொற்களைக் கற்றுக்கொள்ளுங்கள்.",tap_reveal:"பொருளைக் காண அட்டையைத் தட்டவும்",
+    btn_prev:"← முந்தைய",btn_flip:"திருப்பு",btn_next:"அடுத்தது →",btn_shuffle:"🔀 கலைத்துப் போடு",
+    saved_title:"சேமித்த சொற்கள்",saved_sub:"உங்கள் தனிப்பட்ட பட்டியல்.",all_langs:"அனைத்து மொழிகள்",
+    prog_title:"உங்கள் முன்னேற்றம்",prog_sub:"உங்கள் தரவு இந்த உலாவியில் சேமிக்கப்பட்டுள்ளது.",
+    prof_title:"சுயவிவரம்",prof_sub:"உங்கள் பெயரை உள்ளிடவும்.",btn_save_prof:"சேமி",
+    ach_title:"சாதனைகள்",lead_title:"தரவரிசை",lead_sub:"உள்ளூர் தரவரிசை.",
+    back_title:"காப்புப்பிரதி",back_sub:"தரவை ஏற்றுமதி அல்லது இறக்குமதி செய்யவும்.",btn_export:"ஏற்றுமதி",btn_import:"இறக்குமதி",
+    tip_title:"கற்றல் குறிப்பு",tip_sub:"தினமும் 5-10 நிமிடங்கள் பயிற்சி செய்யுங்கள்.",
+    btn_cont:"தொடர்ந்து கற்கவும்",btn_reset:"மீட்டமை",
+    wotd_badge:"✨ இன்றைய சொல்",explore_btn:"பார்",search_ph:"சொற்களைத் தேடு…",search_saved_ph:"சேமித்த சொற்களைத் தேடு…"
+  },
+  te: {
+    nav_home:"హోమ్",nav_learn:"నేర్చుకోండి",nav_games:"ఆటలు",nav_quiz:"క్విజ్",nav_speak:"మాట్లాడండి",nav_flash:"ఫ్లాష్‌కార్డ్స్",nav_saved:"సేవ్ చేసినవి",nav_progress:"పురోగతి",
+    hero_title:"ప్రతి భాష ఒక కొత్త ప్రపంచాన్ని తెరుస్తుంది.",
+    hero_desc:"10 భారతీయ భాషల శబ్దాలు, లిపి మరియు రోజువారీ వాక్యాలను నేర్చుకోండి.",
+    btn_start:"నేర్చుకోవడం ప్రారంభించండి →",btn_games:"ఆటలు ఆడండి 🎮",btn_quiz:"క్విజ్ ఆడండి",
+    stat_langs:"భారతీయ భాషలు",stat_qs:"సమాధానమిచ్చిన ప్రశ్నలు",stat_acc:"ఖచ్చితత్వం",stat_correct:"సరైన సమాధానాలు",stat_streak:"వరుస రోజులు 🔥",stat_xp:"మొత్తం XP",stat_saved:"సేవ్ చేసిన పదాలు",
+    choose_lang_title:"భాషను ఎంచుకోండి",choose_lang_sub:"అక్షరాలు మరియు పదాలను నేర్చుకోవడానికి భాషను ఎంచుకోండి.",pill_click:"ఎంచుకోండి",
+    footer_text:"భారతదేశ భాషా వైవిధ్యానికి గౌరవంతో · భాషాసేతు",
+    learn_title:"మీ అభ్యాస కేంద్రం",learn_sub:"ఉచ్చారణ వినడానికి ఏదైనా అక్షరం లేదా పదంపై నొక్కండి.",
+    menu_title:"అభ్యాస మెనూ",tab_alpha:"🔤 అక్షరమాల",tab_vocab:"📚 పదజాలం",tab_phrases:"💬 వాక్యాలు",btn_test_voice:"🔊 వాయిస్ పరీక్ష",
+    alpha_head:"అక్షరమాల",alpha_sub:"శబ్దం వినడానికి అక్షరంపై క్లిక్ చేయండి.",
+    vocab_head:"రోజువారీ పదాలు",vocab_sub:"ఆడియో ఉచ్చారణతో ఉపయోగకరమైన పదాలు.",
+    phrases_head:"రోజువారీ సంభాషణ",phrases_sub:"సంభాషణ ప్రారంభించడానికి ఉపయోగకరమైన వాక్యాలు.",
+    cat_all:"అన్ని విభాగాలు",cat_greet:"అభివాదాలు",cat_people:"వ్యక్తులు",cat_num:"సంఖ్యలు",cat_daily:"రోజువారీ",
+    btn_listen:"🔊 వినండి",btn_save:"♡ సేవ్",btn_saved:"♥ సేవ్ చేయబడింది",btn_remove:"తొలగించు",
+    games_title:"భాషా ఆటలు",games_sub:"ఆటల ద్వారా పదాలను గుర్తుంచుకోండి.",
+    game_match:"🧩 జతపరచండి",game_scramble:"🔠 పదం నిర్మించండి",
+    match_head:"పదాన్ని దాని అర్థంతో జతపరచండి",match_sub:"ఎడమవైపు పదాన్ని ఎంచుకుని, కుడివైపు దాని అర్థాన్ని నొక్కండి.",btn_new_round:"కొత్త రౌండ్",
+    left_lang:"ఎడమ:",right_lang:"కుడి:",
+    scram_head:"అక్షరాలను కలిపి పదం చేయండి",scram_sub:"ఇచ్చిన పదం యొక్క సరైన ఉచ్చారణను నిర్మించండి.",
+    btn_hint:"🔊 సూచన వినండి",btn_clear:"క్లియర్",btn_check:"తనిఖీ చేయండి",btn_skip:"దాటవేయి →",
+    quiz_title:"జ్ఞాన పరీక్ష",quiz_sub:"భాష మరియు ప్రశ్న రకాన్ని ఎంచుకోండి.",
+    qmode_mixed:"మిశ్రమ (చదవడం + వినడం)",qmode_text:"చదవడం మాత్రమే",qmode_audio:"వినే పరీక్ష 🔊",
+    btn_start_quiz:"ప్రారంభించండి",quiz_ready:"అభ్యాసానికి సిద్ధంగా ఉన్నారా?",quiz_ready_sub:"పదజాలం మరియు వినే నైపుణ్యంపై ప్రశ్నలు.",
+    speak_title:"సంభాషణ అభ్యాసం",speak_sub:"వాక్యాన్ని విని మాట్లాడటం సాధన చేయండి.",
+    scen_greet:"ఎవరినైనా కలిసినప్పుడు",scen_shop:"దుకాణంలో",scen_help:"సహాయం అడిగినప్పుడు",scen_water:"కేఫ్‌లో",
+    your_sit:"మీ పరిస్థితి",btn_listen_model:"🔊 నమూనా వినండి",btn_start_speak:"🎙 మాట్లాడటం ప్రారంభించండి",btn_next_prompt:"తదుపరి వాక్యం",
+    flash_title:"ఫ్లాష్‌కార్డ్ స్టూడియో",flash_sub:"కార్డును తిప్పి పదాలను నేర్చుకోండి.",tap_reveal:"అర్థం చూడటానికి కార్డుపై నొక్కండి",
+    btn_prev:"← మునుపటి",btn_flip:"కార్డ్ తిప్పండి",btn_next:"తదుపరి →",btn_shuffle:"🔀 కలపండి",
+    saved_title:"సేవ్ చేసిన పదాలు",saved_sub:"మీ వ్యక్తిగత జాబితా.",all_langs:"అన్ని భాషలు",
+    prog_title:"మీ పురోగతి డాష్‌బోర్డ్",prog_sub:"మీ పురోగతి ఈ బ్రౌజర్‌లో సేవ్ చేయబడింది.",
+    prof_title:"ప్రొఫైల్",prof_sub:"మీ పేరు నమోదు చేయండి.",btn_save_prof:"సేవ్ చేయండి",
+    ach_title:"విజయాలు",lead_title:"లీడర్‌బోర్డ్",lead_sub:"స్థానిక ర్యాంకింగ్.",
+    back_title:"బ్యాకప్",back_sub:"మీ డేటాను ఎగుమతి లేదా దిగుమతి చేయండి.",btn_export:"బ్యాకప్ తీసుకోండి",btn_import:"బ్యాకప్ అప్‌లోడ్",
+    tip_title:"నేర్చుకునే చిట్కా",tip_sub:"ప్రతిరోజూ 5-10 నిమిషాలు సాధన చేయండి.",
+    btn_cont:"నేర్చుకోవడం కొనసాగించండి",btn_reset:"రీసెట్ చేయండి",
+    wotd_badge:"✨ నేటి పదం",explore_btn:"చూడండి",search_ph:"పదాలను వెతకండి…",search_saved_ph:"సేవ్ చేసిన పదాలను వెతకండి…"
+  },
+  pa: {
+    nav_home:"ਹੋਮ",nav_learn:"ਸਿੱਖੋ",nav_games:"ਖੇਡਾਂ",nav_quiz:"ਕੁਇਜ਼",nav_speak:"ਬੋਲੋ",nav_flash:"ਫਲੈਸ਼ਕਾਰਡ",nav_saved:"ਸੰਭਾਲੇ",nav_progress:"ਤਰੱਕੀ",
+    hero_title:"ਹਰ ਭਾਸ਼ਾ ਇੱਕ ਨਵੀਂ ਦੁਨੀਆ ਖੋਲ੍ਹਦੀ ਹੈ।",
+    hero_desc:"10 ਭਾਰਤੀ ਭਾਸ਼ਾਵਾਂ ਦੀਆਂ ਆਵਾਜ਼ਾਂ, ਲਿਪੀ ਅਤੇ ਰੋਜ਼ਾਨਾ ਵਾਕ ਸਿੱਖੋ। ਸਹੀ ਉਚਾਰਨ ਸੁਣੋ ਅਤੇ ਖੇਡਾਂ ਖੇਡੋ।",
+    btn_start:"ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰੋ →",btn_games:"ਸ਼ਬਦ ਖੇਡਾਂ ਖੇਡੋ 🎮",btn_quiz:"ਕੁਇਜ਼ ਲਓ",
+    stat_langs:"ਭਾਰਤੀ ਭਾਸ਼ਾਵਾਂ",stat_qs:"ਹੱਲ ਕੀਤੇ ਸਵਾਲ",stat_acc:"ਸ਼ੁੱਧਤਾ",stat_correct:"ਸਹੀ ਜਵਾਬ",stat_streak:"ਲਗਾਤਾਰ ਦਿਨ 🔥",stat_xp:"ਕੁੱਲ XP",stat_saved:"ਸੰਭਾਲੇ ਸ਼ਬਦ",
+    choose_lang_title:"ਭਾਸ਼ਾ ਚੁਣੋ",choose_lang_sub:"ਵਰਣਮਾਲਾ, ਸ਼ਬਦ ਅਤੇ ਵਾਕ ਸਿੱਖਣ ਲਈ ਭਾਸ਼ਾ ਚੁਣੋ।",pill_click:"ਕਾਰਡ ਚੁਣੋ",
+    footer_text:"ਭਾਰਤ ਦੀ ਭਾਸ਼ਾਈ ਵਿਭਿੰਨਤਾ ਦੇ ਸਤਿਕਾਰ ਵਿੱਚ · ਭਾਸ਼ਾਸੇਤੂ",
+    learn_title:"ਤੁਹਾਡਾ ਸਿੱਖਣ ਸਥਾਨ",learn_sub:"ਉਚਾਰਨ ਸੁਣਨ ਲਈ ਕਿਸੇ ਵੀ ਅੱਖਰ ਜਾਂ ਸ਼ਬਦ 'ਤੇ ਟੈਪ ਕਰੋ।",
+    menu_title:"ਸਿੱਖਣ ਮੀਨੂ",tab_alpha:"🔤 ਵਰਣਮਾਲਾ",tab_vocab:"📚 ਸ਼ਬਦਾਵਲੀ",tab_phrases:"💬 ਵਾਕ",btn_test_voice:"🔊 ਆਵਾਜ਼ ਜਾਂਚੋ",
+    alpha_head:"ਇੰਟਰਐਕਟਿਵ ਵਰਣਮਾਲਾ",alpha_sub:"ਆਵਾਜ਼ ਸੁਣਨ ਲਈ ਅੱਖਰ 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+    vocab_head:"ਰੋਜ਼ਾਨਾ ਸ਼ਬਦਾਵਲੀ",vocab_sub:"ਆਡੀਓ ਉਚਾਰਨ ਦੇ ਨਾਲ ਉਪਯੋਗੀ ਸ਼ਬਦ।",
+    phrases_head:"ਰੋਜ਼ਾਨਾ ਗੱਲਬਾਤ",phrases_sub:"ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਉਪਯੋਗੀ ਵਾਕ।",
+    cat_all:"ਸਾਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ",cat_greet:"ਸਤਿਕਾਰ",cat_people:"ਲੋਕ",cat_num:"ਗਿਣਤੀ",cat_daily:"ਰੋਜ਼ਾਨਾ",
+    btn_listen:"🔊 ਸੁਣੋ",btn_save:"♡ ਸੰਭਾਲੋ",btn_saved:"♥ ਸੰਭਾਲਿਆ",btn_remove:"ਹਟਾਓ",
+    games_title:"ਭਾਸ਼ਾ ਖੇਡਾਂ",games_sub:"ਖੇਡ ਰਾਹੀਂ ਸ਼ਬਦ ਅਤੇ ਲਿਪੀ ਯਾਦ ਰੱਖੋ।",
+    game_match:"🧩 ਜੋੜੇ ਮਿਲਾਓ",game_scramble:"🔠 ਸ਼ਬਦ ਬਣਾਓ",
+    match_head:"ਸ਼ਬਦ ਦਾ ਸਹੀ ਅਰਥ ਮਿਲਾਓ",match_sub:"ਖੱਬੇ ਪਾਸੇ ਸ਼ਬਦ ਚੁਣੋ ਅਤੇ ਸੱਜੇ ਪਾਸੇ ਉਸਦਾ ਅਰਥ ਚੁਣੋ।",btn_new_round:"ਨਵਾਂ ਦੌਰ",
+    left_lang:"ਖੱਬਾ:",right_lang:"ਸੱਜਾ:",
+    scram_head:"ਅੱਖਰ ਜੋੜ ਕੇ ਸ਼ਬਦ ਬਣਾਓ",scram_sub:"ਦਿੱਤੇ ਸ਼ਬਦ ਦਾ ਸਹੀ ਉਚਾਰਨ ਬਣਾਓ।",
+    btn_hint:"🔊 ਸੰਕੇਤ ਸੁਣੋ",btn_clear:"ਸਾਫ਼ ਕਰੋ",btn_check:"ਜਾਂਚ ਕਰੋ",btn_skip:"ਅੱਗੇ →",
+    quiz_title:"ਗਿਆਨ ਚੁਣੌਤੀ",quiz_sub:"ਭਾਸ਼ਾ ਅਤੇ ਸਵਾਲਾਂ ਦੀ ਕਿਸਮ ਚੁਣੋ।",
+    qmode_mixed:"ਮਿਸ਼ਰਤ (ਪੜ੍ਹਨਾ + ਸੁਣਨਾ)",qmode_text:"ਸਿਰਫ਼ ਪੜ੍ਹਨਾ",qmode_audio:"ਸੁਣਨ ਦੀ ਚੁਣੌਤੀ 🔊",
+    btn_start_quiz:"ਸ਼ੁਰੂ ਕਰੋ",quiz_ready:"ਅਭਿਆਸ ਲਈ ਤਿਆਰ ਹੋ?",quiz_ready_sub:"ਸ਼ਬਦਾਵਲੀ ਅਤੇ ਸੁਣਨ ਦੀ ਸਮਝ 'ਤੇ ਆਧਾਰਿਤ ਸਵਾਲ।",
+    speak_title:"ਗੱਲਬਾਤ ਅਭਿਆਸ",speak_sub:"ਵਾਕ ਸੁਣੋ ਅਤੇ ਬੋਲਣ ਦਾ ਅਭਿਆਸ ਕਰੋ।",
+    scen_greet:"ਕਿਸੇ ਨੂੰ ਮਿਲਣ ਵੇਲੇ",scen_shop:"ਦੁਕਾਨ 'ਤੇ",scen_help:"ਮਦਦ ਮੰਗਣ ਵੇਲੇ",scen_water:"ਕੈਫੇ ਵਿੱਚ",
+    your_sit:"ਤੁਹਾਡੀ ਸਥਿਤੀ",btn_listen_model:"🔊 ਨਮੂਨਾ ਸੁਣੋ",btn_start_speak:"🎙 ਬੋਲਣਾ ਸ਼ੁਰੂ ਕਰੋ",btn_next_prompt:"ਅਗਲਾ ਵਾਕ",
+    flash_title:"ਫਲੈਸ਼ਕਾਰਡ ਸਟੂਡੀਓ",flash_sub:"ਕਾਰਡ ਪਲਟੋ, ਸੁਣੋ ਅਤੇ ਸ਼ਬਦ ਯਾਦ ਕਰੋ।",tap_reveal:"ਅਰਥ ਦੇਖਣ ਲਈ ਕਾਰਡ 'ਤੇ ਟੈਪ ਕਰੋ",
+    btn_prev:"← ਪਿਛਲਾ",btn_flip:"ਕਾਰਡ ਪਲਟੋ",btn_next:"ਅਗਲਾ →",btn_shuffle:"🔀 ਫੇਰਬਦਲ",
+    saved_title:"ਸੰਭਾਲੇ ਸ਼ਬਦ",saved_sub:"ਤੁਹਾਡੀ ਨਿੱਜੀ ਸੂਚੀ।",all_langs:"ਸਾਰੀਆਂ ਭਾਸ਼ਾਵਾਂ",
+    prog_title:"ਤੁਹਾਡਾ ਤਰੱਕੀ ਡੈਸ਼ਬੋਰਡ",prog_sub:"ਤੁਹਾਡੀ ਤਰੱਕੀ ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਹੈ।",
+    prof_title:"ਪ੍ਰੋਫਾਈਲ",prof_sub:"ਆਪਣਾ ਨਾਮ ਦਰਜ ਕਰੋ।",btn_save_prof:"ਸੰਭਾਲੋ",
+    ach_title:"ਪ੍ਰਾਪਤੀਆਂ",lead_title:"ਲੀਡਰਬੋਰਡ",lead_sub:"ਸਥਾਨਕ ਦਰਜਾਬੰਦੀ।",
+    back_title:"ਬੈਕਅੱਪ",back_sub:"ਆਪਣਾ ਡੇਟਾ ਐਕਸਪੋਰਟ ਜਾਂ ਇੰਪੋਰਟ ਕਰੋ।",btn_export:"ਬੈਕਅੱਪ ਲਓ",btn_import:"ਬੈਕਅੱਪ ਅਪਲੋਡ",
+    tip_title:"ਸਿੱਖਣ ਦੀ ਸਲਾਹ",tip_sub:"ਹਰ ਰੋਜ਼ 5-10 ਮਿੰਟ ਅਭਿਆਸ ਕਰੋ।",
+    btn_cont:"ਸਿੱਖਣਾ ਜਾਰੀ ਰੱਖੋ",btn_reset:"ਰੀਸੈਟ ਕਰੋ",
+    wotd_badge:"✨ ਅੱਜ ਦਾ ਸ਼ਬਦ",explore_btn:"ਦੇਖੋ",search_ph:"ਸ਼ਬਦ ਖੋਜੋ…",search_saved_ph:"ਸੰਭਾਲੇ ਸ਼ਬਦ ਖੋਜੋ…"
+  },
+  kn: {
+    nav_home:"ಮುಖಪುಟ",nav_learn:"ಕಲಿಯಿರಿ",nav_games:"ಆಟಗಳು",nav_quiz:"ರಸಪ್ರಶ್ನೆ",nav_speak:"ಮಾತನಾಡಿ",nav_flash:"ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್",nav_saved:"ಉಳಿಸಿದವು",nav_progress:"ಪ್ರಗತಿ",
+    hero_title:"ಪ್ರತಿಯೊಂದು ಭಾಷೆಯೂ ಹೊಸ ಪ್ರಪಂಚವನ್ನು ತೆರೆಯುತ್ತದೆ.",
+    hero_desc:"10 ಭಾರತೀಯ ಭಾಷೆಗಳ ಧ್ವನಿ, ಲಿಪಿ ಮತ್ತು ದೈನಂದಿನ ವಾಕ್ಯಗಳನ್ನು ಕಲಿಯಿರಿ.",
+    btn_start:"ಕಲಿಯಲು ಪ್ರಾರಂಭಿಸಿ →",btn_games:"ಆಟಗಳನ್ನು ಆಡಿ 🎮",btn_quiz:"ರಸಪ್ರಶ್ನೆ",
+    stat_langs:"ಭಾರತೀಯ ಭಾಷೆಗಳು",stat_qs:"ಉತ್ತರಿಸಿದ ಪ್ರಶ್ನೆಗಳು",stat_acc:"ನಿಖರತೆ",stat_correct:"ಸರಿಯಾದ ಉತ್ತರಗಳು",stat_streak:"ನಿರಂತರ ದಿನಗಳು 🔥",stat_xp:"ಒಟ್ಟು XP",stat_saved:"ಉಳಿಸಿದ ಪದಗಳು",
+    choose_lang_title:"ಭಾಷೆಯನ್ನು ಆರಿಸಿ",choose_lang_sub:"ಅಕ್ಷರಗಳು ಮತ್ತು ಪದಗಳನ್ನು ಕಲಿಯಲು ಭಾಷೆಯನ್ನು ಆರಿಸಿ.",pill_click:"ಆಯ್ಕೆಮಾಡಿ",
+    footer_text:"ಭಾರತದ ಭಾಷಾ ವೈವಿಧ್ಯತೆಯ ಗೌರವಾರ್ಥವಾಗಿ · ಭಾಷಾಸೇತು",
+    learn_title:"ನಿಮ್ಮ ಕಲಿಕೆಯ ಸ್ಥಳ",learn_sub:"ಉಚ್ಚಾರಣೆ ಕೇಳಲು ಯಾವುದೇ ಅಕ್ಷರ ಅಥವಾ ಪದವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.",
+    menu_title:"ಕಲಿಕೆಯ ಮೆನು",tab_alpha:"🔤 ವರ್ಣಮಾಲೆ",tab_vocab:"📚 ಪದಕೋಶ",tab_phrases:"💬 ವಾಕ್ಯಗಳು",btn_test_voice:"🔊 ಧ್ವನಿ ಪರೀಕ್ಷಿಸಿ",
+    alpha_head:"ವರ್ಣಮಾಲೆ",alpha_sub:"ಧ್ವನಿ ಕೇಳಲು ಅಕ್ಷರದ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+    vocab_head:"ದೈನಂದಿನ ಪದಗಳು",vocab_sub:"ಆಡಿಯೋ ಉಚ್ಚಾರಣೆಯೊಂದಿಗೆ ಉಪಯುಕ್ತ ಪದಗಳು.",
+    phrases_head:"ದೈನಂದಿನ ಸಂಭಾಷಣೆ",phrases_sub:"ಸಂಭಾಷಣೆ ಪ್ರಾರಂಭಿಸಲು ಉಪಯುಕ್ತ ವಾಕ್ಯಗಳು.",
+    cat_all:"ಎಲ್ಲಾ ವಿಭಾಗಗಳು",cat_greet:"ಶುಭಾಶಯಗಳು",cat_people:"ಜನರು",cat_num:"ಸಂಖ್ಯೆಗಳು",cat_daily:"ದೈನಂದಿನ",
+    btn_listen:"🔊 ಕೇಳಿ",btn_save:"♡ ಉಳಿಸಿ",btn_saved:"♥ ಉಳಿಸಲಾಗಿದೆ",btn_remove:"ತೆಗೆದುಹಾಕಿ",
+    games_title:"ಭಾಷಾ ಆಟಗಳು",games_sub:"ಆಟದ ಮೂಲಕ ಪದಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಿ.",
+    game_match:"🧩 ಹೊಂದಿಸಿ",game_scramble:"🔠 ಪದ ರಚಿಸಿ",
+    match_head:"ಪದವನ್ನು ಅದರ ಅರ್ಥದೊಂದಿಗೆ ಹೊಂದಿಸಿ",match_sub:"ಎಡಭಾಗದ ಪದವನ್ನು ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಬಲಭಾಗದಲ್ಲಿ ಅದರ ಅರ್ಥವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.",btn_new_round:"ಹೊಸ ಸುತ್ತು",
+    left_lang:"ಎಡ:",right_lang:"ಬಲ:",
+    scram_head:"ಅಕ್ಷರಗಳನ್ನು ಜೋಡಿಸಿ ಪದ ಮಾಡಿ",scram_sub:"ಕೊಟ್ಟಿರುವ ಪದದ ಸರಿಯಾದ ಉಚ್ಚಾರಣೆಯನ್ನು ರಚಿಸಿ.",
+    btn_hint:"🔊 ಸುಳಿವು ಕೇಳಿ",btn_clear:"ಅಳಿಸಿ",btn_check:"ಪರಿಶೀಲಿಸಿ",btn_skip:"ಮುಂದೆ →",
+    quiz_title:"ಜ್ಞಾನ ಪರೀಕ್ಷೆ",quiz_sub:"ಭಾಷೆ ಮತ್ತು ಪ್ರಶ್ನೆಯ ಪ್ರಕಾರವನ್ನು ಆರಿಸಿ.",
+    qmode_mixed:"ಮಿಶ್ರ (ಓದುವುದು + ಕೇಳುವುದು)",qmode_text:"ಓದುವುದು ಮಾತ್ರ",qmode_audio:"ಕೇಳುವ ಪರೀಕ್ಷೆ 🔊",
+    btn_start_quiz:"ಪ್ರಾರಂಭಿಸಿ",quiz_ready:"ಅಭ್ಯಾಸಕ್ಕೆ ಸಿದ್ಧರಿದ್ದೀರಾ?",quiz_ready_sub:"ಪದಕೋಶ ಮತ್ತು ಕೇಳುವ ಕೌಶಲ್ಯದ ಪ್ರಶ್ನೆಗಳು.",
+    speak_title:"ಸಂಭಾಷಣೆ ಅಭ್ಯಾಸ",speak_sub:"ವಾಕ್ಯವನ್ನು ಕೇಳಿ ಮಾತನಾಡುವುದನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ.",
+    scen_greet:"ಯಾರನ್ನಾದರೂ ಭೇಟಿಯಾದಾಗ",scen_shop:"ಅಂಗಡಿಯಲ್ಲಿ",scen_help:"ಸಹಾಯ ಕೇಳುವಾಗ",scen_water:"ಕೆಫೆಯಲ್ಲಿ",
+    your_sit:"ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿ",btn_listen_model:"🔊 ಮಾದರಿ ಕೇಳಿ",btn_start_speak:"🎙 ಮಾತನಾಡಲು ಪ್ರಾರಂಭಿಸಿ",btn_next_prompt:"ಮುಂದಿನ ವಾಕ್ಯ",
+    flash_title:"ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್ ಸ್ಟುಡಿಯೋ",flash_sub:"ಕಾರ್ಡ್ ತಿರುಗಿಸಿ ಪದಗಳನ್ನು ಕಲಿಯಿರಿ.",tap_reveal:"ಅರ್ಥ ನೋಡಲು ಕಾರ್ಡ್ ಟ್ಯಾಪ್ ಮಾಡಿ",
+    btn_prev:"← ಹಿಂದಿನ",btn_flip:"ಕಾರ್ಡ್ ತಿರುಗಿಸಿ",btn_next:"ಮುಂದಿನ →",btn_shuffle:"🔀 ಕಲಸಿ",
+    saved_title:"ಉಳಿಸಿದ ಪದಗಳು",saved_sub:"ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಪಟ್ಟಿ.",all_langs:"ಎಲ್ಲಾ ಭಾಷೆಗಳು",
+    prog_title:"ನಿಮ್ಮ ಪ್ರಗತಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",prog_sub:"ನಿಮ್ಮ ಪ್ರಗತಿ ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.",
+    prof_title:"ಪ್ರೊಫೈಲ್",prof_sub:"ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ.",btn_save_prof:"ಉಳಿಸಿ",
+    ach_title:"ಸಾಧನೆಗಳು",lead_title:"ಲೀಡರ್‌ಬೋರ್ಡ್",lead_sub:"ಸ್ಥಳೀಯ ಶ್ರೇಯಾಂಕ.",
+    back_title:"ಬ್ಯಾಕಪ್",back_sub:"ನಿಮ್ಮ ಡೇಟಾವನ್ನು ರಫ್ತು ಅಥವಾ ಆಮದು ಮಾಡಿ.",btn_export:"ಬ್ಯಾಕಪ್ ತೆಗೆದುಕೊಳ್ಳಿ",btn_import:"ಬ್ಯಾಕಪ್ ಅಪ್‌ಲೋಡ್",
+    tip_title:"ಕಲಿಕೆಯ ಸಲಹೆ",tip_sub:"ಪ್ರತಿದಿನ 5-10 ನಿಮಿಷ ಅಭ್ಯಾಸ ಮಾಡಿ.",
+    btn_cont:"ಕಲಿಕೆಯನ್ನು ಮುಂದುವರಿಸಿ",btn_reset:"ಮರುಹೊಂದಿಸಿ",
+    wotd_badge:"✨ ಇಂದಿನ ಪದ",explore_btn:"ನೋಡಿ",search_ph:"ಪದಗಳನ್ನು ಹುಡುಕಿ…",search_saved_ph:"ಉಳಿಸಿದ ಪದಗಳನ್ನು ಹುಡುಕಿ…"
+  },
+  ml: {
+    nav_home:"ഹോം",nav_learn:"പഠിക്കുക",nav_games:"കളികൾ",nav_quiz:"ക്വിസ്",nav_speak:"സംസാരിക്കുക",nav_flash:"ഫ്ലാഷ്കാർഡ്",nav_saved:"സേവ് ചെയ്തവ",nav_progress:"പുരോഗതി",
+    hero_title:"ഓരോ ഭാഷയും ഒരു പുതിയ ലോകം തുറക്കുന്നു.",
+    hero_desc:"10 ഇന്ത്യൻ ഭാഷകളിലെ ശബ്ദങ്ങളും ലിപികളും ദൈനംദിന വാക്യങ്ങളും പഠിക്കുക.",
+    btn_start:"പഠനം തുടങ്ങുക →",btn_games:"കളികൾ കളിക്കുക 🎮",btn_quiz:"ക്വിസ് എടുക്കുക",
+    stat_langs:"ഇന്ത്യൻ ഭാഷകൾ",stat_qs:"ഉത്തരം നൽകിയ ചോദ്യങ്ങൾ",stat_acc:"കൃത്യത",stat_correct:"ശരിയുത്തരങ്ങൾ",stat_streak:"തുടർച്ചയായ ദിവസങ്ങൾ 🔥",stat_xp:"ആകെ XP",stat_saved:"സേവ് ചെയ്ത വാക്കുകൾ",
+    choose_lang_title:"ഒരു ഭാഷ തിരഞ്ഞെടുക്കുക",choose_lang_sub:"അക്ഷരങ്ങളും വാക്കുകളും പഠിക്കാൻ ഭാഷ തിരഞ്ഞെടുക്കുക.",pill_click:"തിരഞ്ഞെടുക്കുക",
+    footer_text:"ഇന്ത്യയുടെ ഭാഷാ വൈവിധ്യത്തോടുള്ള ആദരവോടെ · ഭാഷാസേതു",
+    learn_title:"നിങ്ങളുടെ പഠന ഇടം",learn_sub:"ഉച്ചാരണം കേൾക്കാൻ ഏതെങ്കിലും അക്ഷരത്തിലോ വാക്കിലോ ടാപ്പ് ചെയ്യുക.",
+    menu_title:"പഠന മെനു",tab_alpha:"🔤 അക്ഷരമാല",tab_vocab:"📚 പദാവലി",tab_phrases:"💬 വാക്യങ്ങൾ",btn_test_voice:"🔊 ശബ്ദം പരിശോധിക്കുക",
+    alpha_head:"അക്ഷരമാല",alpha_sub:"ശബ്ദം കേൾക്കാൻ അക്ഷരത്തിൽ ക്ലിക്ക് ചെയ്യുക.",
+    vocab_head:"ദൈനംദിന വാക്കുകൾ",vocab_sub:"ഓഡിയോ ഉച്ചാരണത്തോടുകൂടിയ വാക്കുകൾ.",
+    phrases_head:"ദൈനംദിന സംഭാഷണം",phrases_sub:"സംഭാഷണം തുടങ്ങാൻ സഹായിക്കുന്ന വാക്യങ്ങൾ.",
+    cat_all:"എല്ലാ വിഭാഗങ്ങളും",cat_greet:"അഭിവാദ്യങ്ങൾ",cat_people:"ആളുകൾ",cat_num:"സംഖ്യകൾ",cat_daily:"ദൈനംദിനം",
+    btn_listen:"🔊 കേൾക്കുക",btn_save:"♡ സേവ്",btn_saved:"♥ സേവ് ചെയ്തു",btn_remove:"നീക്കം ചെയ്യുക",
+    games_title:"ഭാഷാ കളികൾ",games_sub:"കളികളിലൂടെ വാക്കുകളും ലിപിയും ഓർത്തുവെക്കുക.",
+    game_match:"🧩 യോജിപ്പിക്കുക",game_scramble:"🔠 വാക്ക് നിർമ്മിക്കുക",
+    match_head:"വാക്കും അർത്ഥവും യോജിപ്പിക്കുക",match_sub:"ഇടതുവശത്തുള്ള വാക്ക് തിരഞ്ഞെടുത്ത് വലതുവശത്ത് അർത്ഥം ടാപ്പ് ചെയ്യുക.",btn_new_round:"പുതിയ റൗണ്ട്",
+    left_lang:"ഇടത്:",right_lang:"വലത്:",
+    scram_head:"അക്ഷരങ്ങൾ ക്രമീകരിച്ച് വാക്ക് ഉണ്ടാക്കുക",scram_sub:"നൽകിയിരിക്കുന്ന വാക്കിന്റെ ശരിയായ ഉച്ചാരണം നിർമ്മിക്കുക.",
+    btn_hint:"🔊 സൂചന കേൾക്കുക",btn_clear:"മായ്ക്കുക",btn_check:"പരിശോധിക്കുക",btn_skip:"അടുത്തത് →",
+    quiz_title:"അറിവ് പരീക്ഷ",quiz_sub:"ഭാഷയും ചോദ്യരീതിയും തിരഞ്ഞെടുക്കുക.",
+    qmode_mixed:"മിശ്രിതം (വായന + കേൾവി)",qmode_text:"വായന മാത്രം",qmode_audio:"കേൾവി പരീക്ഷ 🔊",
+    btn_start_quiz:"തുടങ്ങുക",quiz_ready:"പരിശീലനത്തിന് തയ്യാറാണോ?",quiz_ready_sub:"പദാവലിയും കേൾവി ശേഷിയും പരിശോധിക്കുന്ന ചോദ്യങ്ങൾ.",
+    speak_title:"സംഭാഷണ പരിശീലനം",speak_sub:"വാക്യം കേട്ട് സംസാരിക്കാൻ പരിശീലിക്കുക.",
+    scen_greet:"ഒരാളെ കാണുമ്പോൾ",scen_shop:"കടയിൽ",scen_help:"സഹായം ചോദിക്കുമ്പോൾ",scen_water:"കഫേയിൽ",
+    your_sit:"നിങ്ങളുടെ സാഹചര്യം",btn_listen_model:"🔊 മാതൃക കേൾക്കുക",btn_start_speak:"🎙 സംസാരിച്ചു തുടങ്ങുക",btn_next_prompt:"അടുത്ത വാക്യം",
+    flash_title:"ഫ്ലാഷ്കാർഡ് സ്റ്റുഡിയോ",flash_sub:"കാർഡ് മറിച്ച് വാക്കുകൾ പഠിക്കുക.",tap_reveal:"അർത്ഥം കാണാൻ കാർഡിൽ ടാപ്പ് ചെയ്യുക",
+    btn_prev:"← മുമ്പത്തേത്",btn_flip:"കാർഡ് മറിക്കുക",btn_next:"അടുത്തത് →",btn_shuffle:"🔀 കലർത്തുക",
+    saved_title:"സേവ് ചെയ്ത വാക്കുകൾ",saved_sub:"നിങ്ങളുടെ സ്വകാര്യ പട്ടിക.",all_langs:"എല്ലാ ഭാഷകളും",
+    prog_title:"നിങ്ങളുടെ പുരോഗതി ഡാഷ്‌ബോർഡ്",prog_sub:"നിങ്ങളുടെ വിവരങ്ങൾ ഈ ബ്രൗസറിൽ സൂക്ഷിച്ചിരിക്കുന്നു.",
+    prof_title:"പ്രൊഫൈൽ",prof_sub:"നിങ്ങളുടെ പേര് നൽകുക.",btn_save_prof:"സേവ് ചെയ്യുക",
+    ach_title:"നേട്ടങ്ങൾ",lead_title:"ലീഡർബോർഡ്",lead_sub:"പ്രാദേശിക റാങ്കിംഗ്.",
+    back_title:"ബാക്കപ്പ്",back_sub:"നിങ്ങളുടെ ഡാറ്റ എക്സ്പോർട്ട് അല്ലെങ്കിൽ ഇംപോർട്ട് ചെയ്യുക.",btn_export:"ബാക്കപ്പ് എടുക്കുക",btn_import:"ബാക്കപ്പ് അപ്‌ലോഡ്",
+    tip_title:"പഠന നിർദ്ദേശം",tip_sub:"ദിവസവും 5-10 മിനിറ്റ് പരിശീലിക്കുക.",
+    btn_cont:"പഠനം തുടരുക",btn_reset:"റീസെറ്റ് ചെയ്യുക",
+    wotd_badge:"✨ ഇന്നത്തെ വാക്ക്",explore_btn:"കാണുക",search_ph:"വാക്കുകൾ തിരയുക…",search_saved_ph:"സേവ് ചെയ്ത വാക്കുകൾ തിരയുക…"
+  },
+  or: {
+    nav_home:"ହୋମ୍",nav_learn:"ଶିଖନ୍ତୁ",nav_games:"ଖେଳ",nav_quiz:"କ୍ୱିଜ୍",nav_speak:"କୁହନ୍ତୁ",nav_flash:"ଫ୍ଲାସକାର୍ଡ",nav_saved:"ସଂରକ୍ଷିତ",nav_progress:"ପ୍ରଗତି",
+    hero_title:"ପ୍ରତ୍ୟେକ ଭାଷା ଏକ ନୂଆ ଦୁନିଆ ଖୋଲିଥାଏ।",
+    hero_desc:"୧୦ଟି ଭାରତୀୟ ଭାଷାର ଧ୍ୱନି, ଲିପି ଏବଂ ଦୈନନ୍ଦିନ ବାକ୍ୟ ଶିଖନ୍ତୁ। ଉଚ୍ଚାରଣ ଶୁଣନ୍ତୁ ଏବଂ ଖେଳ ଖେଳନ୍ତୁ।",
+    btn_start:"ଶିଖିବା ଆରମ୍ଭ କରନ୍ତୁ →",btn_games:"ଶବ୍ଦ ଖେଳ ଖେଳନ୍ତୁ 🎮",btn_quiz:"କ୍ୱିଜ୍ ଦିଅନ୍ତୁ",
+    stat_langs:"ଭାରତୀୟ ଭାଷା",stat_qs:"ଉତ୍ତର ଦିଆଯାଇଥିବା ପ୍ରଶ୍ନ",stat_acc:"ସଠିକତା",stat_correct:"ସଠିକ୍ ଉତ୍ତର",stat_streak:"କ୍ରମାଗତ ଦିନ 🔥",stat_xp:"ମୋଟ XP",stat_saved:"ସଂରକ୍ଷିତ ଶବ୍ଦ",
+    choose_lang_title:"ଭାଷା ବାଛନ୍ତୁ",choose_lang_sub:"ବର୍ଣ୍ଣମାଳା ଏବଂ ଶବ୍ଦ ଶିଖିବା ପାଇଁ ଭାଷା ବାଛନ୍ତୁ।",pill_click:"କାର୍ଡ ବାଛନ୍ତୁ",
+    footer_text:"ଭାରତର ଭାଷାଗତ ବିବିଧତାକୁ ସମ୍ମାନ ଜଣାଇ ନିର୍ମିତ · ଭାଷାସେତୁ",
+    learn_title:"ଆପଣଙ୍କ ଶିକ୍ଷଣ କେନ୍ଦ୍ର",learn_sub:"ଉଚ୍ଚାରଣ ଶୁଣିବା ପାଇଁ ଯେକୌଣସି ଅକ୍ଷର ବା ଶବ୍ଦରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।",
+    menu_title:"ଶିକ୍ଷଣ ମେନୁ",tab_alpha:"🔤 ବର୍ଣ୍ଣମାଳା",tab_vocab:"📚 ଶବ୍ଦକୋଷ",tab_phrases:"💬 ବାକ୍ୟାଂଶ",btn_test_voice:"🔊 ସ୍ୱର ପରୀକ୍ଷା",
+    alpha_head:"ବର୍ଣ୍ଣମାଳା",alpha_sub:"ଧ୍ୱନି ଶୁଣିବା ପାଇଁ ଅକ୍ଷର ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ।",
+    vocab_head:"ଦୈନନ୍ଦିନ ଶବ୍ଦକୋଷ",vocab_sub:"ଅଡିଓ ଉଚ୍ଚାରଣ ସହିତ ଉପଯୋଗୀ ଶବ୍ଦ।",
+    phrases_head:"ଦୈନନ୍ଦିନ କଥାବାର୍ତ୍ତା",phrases_sub:"କଥାବାର୍ତ୍ତା ଆରମ୍ଭ କରିବା ପାଇଁ ଉପଯୋଗୀ ବାକ୍ୟ।",
+    cat_all:"ସବୁ ବିଭାଗ",cat_greet:"ଅଭିବାଦନ",cat_people:"ଲୋକମାନେ",cat_num:"ସଂଖ୍ୟା",cat_daily:"ଦୈନନ୍ଦିନ",
+    btn_listen:"🔊 ଶୁଣନ୍ତୁ",btn_save:"♡ ସଂରକ୍ଷଣ",btn_saved:"♥ ସଂରକ୍ଷିତ",btn_remove:"ହଟାନ୍ତୁ",
+    games_title:"ଭାଷା ଖେଳ",games_sub:"ଖେଳ ମାଧ୍ୟମରେ ଶବ୍ଦ ଓ ଲିପି ମନେରଖନ୍ତୁ।",
+    game_match:"🧩 ଯୋଡ଼ି ମିଳାନ୍ତୁ",game_scramble:"🔠 ଶବ୍ଦ ଗଢ଼ନ୍ତୁ",
+    match_head:"ଶବ୍ଦ ସହିତ ତାହାର ଅର୍ଥ ମିଳାନ୍ତୁ",match_sub:"ବାମ ପାର୍ଶ୍ୱର ଶବ୍ଦ ବାଛନ୍ତୁ ଏବଂ ଡାହାଣ ପାର୍ଶ୍ୱରେ ଅର୍ଥ ଟ୍ୟାପ୍ କରନ୍ତୁ।",btn_new_round:"ନୂଆ ରାଉଣ୍ଡ",
+    left_lang:"ବାମ:",right_lang:"ଡାହାଣ:",
+    scram_head:"ଅକ୍ଷର ସଜାଇ ଶବ୍ଦ ଗଢ଼ନ୍ତୁ",scram_sub:"ଦିଆଯାଇଥିବା ଶବ୍ଦର ସଠିକ୍ ଉଚ୍ଚାରଣ ତିଆରି କରନ୍ତୁ।",
+    btn_hint:"🔊 ସଙ୍କେତ ଶୁଣନ୍ତୁ",btn_clear:"ସଫା କରନ୍ତୁ",btn_check:"ଯାଞ୍ଚ କରନ୍ତୁ",btn_skip:"ଆଗକୁ →",
+    quiz_title:"ଜ୍ଞାନ ପରୀକ୍ଷା",quiz_sub:"ଭାଷା ଏବଂ ପ୍ରଶ୍ନର ପ୍ରକାର ବାଛନ୍ତୁ।",
+    qmode_mixed:"ମିଶ୍ରିତ (ପଢ଼ିବା + ଶୁଣିବା)",qmode_text:"କେବଳ ପଢ଼ିବା",qmode_audio:"ଶ୍ରବଣ ପରୀକ୍ଷା 🔊",
+    btn_start_quiz:"ଆରମ୍ଭ କରନ୍ତୁ",quiz_ready:"ଅଭ୍ୟାସ ପାଇଁ ପ୍ରସ୍ତୁତ କି?",quiz_ready_sub:"ଶବ୍ଦକୋଷ ଏବଂ ଶୁଣିବା ଦକ୍ଷତା ଉପରେ ପ୍ରଶ୍ନ।",
+    speak_title:"କଥାବାର୍ତ୍ତା ଅଭ୍ୟାସ",speak_sub:"ବାକ୍ୟ ଶୁଣନ୍ତୁ ଏବଂ କହିବା ଅଭ୍ୟାସ କରନ୍ତୁ।",
+    scen_greet:"କାହାକୁ ଭେଟିବା ସମୟରେ",scen_shop:"ଦୋକାନରେ",scen_help:"ସାହାଯ୍ୟ ମାଗିବା ସମୟରେ",scen_water:"କାଫେରେ",
+    your_sit:"ଆପଣଙ୍କ ପରିସ୍ଥିତି",btn_listen_model:"🔊 ନମୁନା ଶୁଣନ୍ତୁ",btn_start_speak:"🎙 କହିବା ଆରମ୍ଭ କରନ୍ତୁ",btn_next_prompt:"ପରବର୍ତ୍ତୀ ବାକ୍ୟ",
+    flash_title:"ଫ୍ଲାସକାର୍ଡ ଷ୍ଟୁଡିଓ",flash_sub:"କାର୍ଡ ଓଲଟାନ୍ତୁ, ଶୁଣନ୍ତୁ ଏବଂ ଶବ୍ଦ ଶିଖନ୍ତୁ।",tap_reveal:"ଅର୍ଥ ଦେଖିବା ପାଇଁ କାର୍ଡ ଟ୍ୟାପ୍ କରନ୍ତୁ",
+    btn_prev:"← ପୂର୍ବବର୍ତ୍ତୀ",btn_flip:"କାର୍ଡ ଓଲଟାନ୍ତୁ",btn_next:"ପରବର୍ତ୍ତୀ →",btn_shuffle:"🔀 ଅଦଳବଦଳ",
+    saved_title:"ସଂରକ୍ଷିତ ଶବ୍ଦ",saved_sub:"ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ତାଲିକା।",all_langs:"ସବୁ ଭାଷା",
+    prog_title:"ଆପଣଙ୍କ ପ୍ରଗତି ଡ୍ୟାସବୋର୍ଡ",prog_sub:"ଆପଣଙ୍କ ପ୍ରଗତି ଏହି ବ୍ରାଉଜରରେ ସୁରକ୍ଷିତ ଅଛି।",
+    prof_title:"ପ୍ରୋଫାଇଲ୍",prof_sub:"ଆପଣଙ୍କ ନାମ ଦିଅନ୍ତୁ।",btn_save_prof:"ସଂରକ୍ଷଣ କରନ୍ତୁ",
+    ach_title:"ସଫଳତା",lead_title:"ଲିଡରବୋର୍ଡ",lead_sub:"ସ୍ଥାନୀୟ ତାଲିକା।",
+    back_title:"ବ୍ୟାକଅପ୍",back_sub:"ଆପଣଙ୍କ ତଥ୍ୟ ଏକ୍ସପୋର୍ଟ ବା ଇମ୍ପୋର୍ଟ କରନ୍ତୁ।",btn_export:"ବ୍ୟାକଅପ୍ ନିଅନ୍ତୁ",btn_import:"ବ୍ୟାକଅପ୍ ଅପଲୋଡ୍",
+    tip_title:"ଶିଖିବା ପରାମର୍ଶ",tip_sub:"ପ୍ରତିଦିନ ୫-୧୦ ମିନିଟ୍ ଅଭ୍ୟାସ କରନ୍ତୁ।",
+    btn_cont:"ଶିଖିବା ଜାରି ରଖନ୍ତୁ",btn_reset:"ରିସେଟ୍ କରନ୍ତୁ",
+    wotd_badge:"✨ ଆଜିର ଶବ୍ଦ",explore_btn:"ଦେଖନ୍ତୁ",search_ph:"ଶବ୍ଦ ଖୋଜନ୍ତୁ…",search_saved_ph:"ସଂରକ୍ଷିତ ଶବ୍ଦ ଖୋଜନ୍ତୁ…"
+  }
+};
+
+let uiLang = localStorage.getItem("bhashasetu-uilang") || "en";
+function t(key){
+  return (uiTranslations[uiLang] && uiTranslations[uiLang][key]) || uiTranslations.en[key] || key;
+}
+
+function applyUILanguage(){
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const key = el.getAttribute("data-i18n");
+    if(t(key)) el.textContent = t(key);
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{
+    const key = el.getAttribute("data-i18n-ph");
+    if(t(key)) el.placeholder = t(key);
+  });
+  renderWOTD();
+  renderLearn();
+  renderSaved();
+  drawFlash();
+  if(typeof renderPlus==="function")renderPlus();
+}
+
+const languages = {
+hi:{name:"Hindi",native:"हिन्दी",script:"अ आ इ",alphabet:[["अ","a"],["आ","aa"],["इ","i"],["ई","ee"],["उ","u"],["ऊ","oo"],["ए","e"],["ऐ","ai"],["ओ","o"],["औ","au"],["क","ka"],["ख","kha"],["ग","ga"],["घ","gha"],["च","cha"],["छ","chha"],["ज","ja"],["ट","ṭa"],["ड","ḍa"],["त","ta"],["द","da"],["न","na"],["प","pa"],["फ","pha"],["ब","ba"],["म","ma"],["य","ya"],["र","ra"],["ल","la"],["व","va"],["स","sa"],["ह","ha"]],words:[["नमस्ते","namaste","hello","greetings"],["धन्यवाद","dhanyavaad","thank you","greetings"],["पानी","paani","water","daily"],["घर","ghar","home","daily"],["माँ","maa","mother","people"],["पिता","pita","father","people"],["एक","ek","one","numbers"],["दो","do","two","numbers"],["तीन","teen","three","numbers"],["किताब","kitaab","book","daily"]],phrases:[["आप कैसे हैं?","aap kaise hain?","How are you?"],["मेरा नाम ___ है।","mera naam ___ hai.","My name is ___."],["कृपया मदद कीजिए।","kripya madad kijiye.","Please help me."],["यह कितने का है?","yah kitne ka hai?","How much is this?"],["मुझे पानी चाहिए।","mujhe paani chahiye.","I would like water."]]},
+mr:{name:"Marathi",native:"मराठी",script:"अ आ इ",alphabet:[["अ","a"],["आ","aa"],["इ","i"],["ई","ee"],["उ","u"],["ऊ","oo"],["ए","e"],["ऐ","ai"],["ओ","o"],["औ","au"],["क","ka"],["ख","kha"],["ग","ga"],["घ","gha"],["च","cha"],["ज","ja"],["ट","ṭa"],["ड","ḍa"],["त","ta"],["द","da"],["न","na"],["प","pa"],["ब","ba"],["म","ma"],["य","ya"],["र","ra"],["ल","la"],["व","va"],["स","sa"],["ह","ha"]],words:[["नमस्कार","namaskaar","hello","greetings"],["धन्यवाद","dhanyavaad","thank you","greetings"],["पाणी","paani","water","daily"],["घर","ghar","home","daily"],["आई","aai","mother","people"],["वडील","vadeel","father","people"],["एक","ek","one","numbers"],["दोन","don","two","numbers"],["तीन","teen","three","numbers"],["पुस्तक","pustak","book","daily"]],phrases:[["तुम्ही कसे आहात?","tumhi kase aahat?","How are you?"],["माझे नाव ___ आहे.","maajhe naav ___ aahe.","My name is ___."],["कृपया मदत करा.","krupaya madat kara.","Please help me."],["हे कितीला आहे?","he kitila aahe?","How much is this?"],["मला पाणी हवे आहे.","mala paani have aahe.","I would like water."]]},
+gu:{name:"Gujarati",native:"ગુજરાતી",script:"અ આ ઇ",alphabet:[["અ","a"],["આ","aa"],["ઇ","i"],["ઈ","ee"],["ઉ","u"],["ઊ","oo"],["એ","e"],["ઐ","ai"],["ઓ","o"],["ઔ","au"],["ક","ka"],["ખ","kha"],["ગ","ga"],["ઘ","gha"],["ચ","cha"],["જ","ja"],["ટ","ṭa"],["ડ","ḍa"],["ત","ta"],["દ","da"],["ન","na"],["પ","pa"],["બ","ba"],["મ","ma"],["ય","ya"],["ર","ra"],["લ","la"],["વ","va"],["સ","sa"],["હ","ha"]],words:[["નમસ્તે","namaste","hello","greetings"],["આભાર","aabhar","thank you","greetings"],["પાણી","paani","water","daily"],["ઘર","ghar","home","daily"],["માતા","maata","mother","people"],["પિતા","pita","father","people"],["એક","ek","one","numbers"],["બે","be","two","numbers"],["ત્રણ","tran","three","numbers"],["પુસ્તક","pustak","book","daily"]],phrases:[["તમે કેમ છો?","tame kem chho?","How are you?"],["મારું નામ ___ છે.","maaru naam ___ chhe.","My name is ___."],["કૃપા કરીને મદદ કરો.","krupa karine madad karo.","Please help me."],["આ કેટલાનું છે?","aa ketlaanu chhe?","How much is this?"],["મને પાણી જોઈએ છે.","mane paani joie chhe.","I would like water."]]},
+bn:{name:"Bengali",native:"বাংলা",script:"অ আ ই",alphabet:[["অ","ô"],["আ","a"],["ই","i"],["ঈ","i"],["উ","u"],["ঊ","u"],["এ","e"],["ঐ","oi"],["ও","o"],["ঔ","ou"],["ক","ko"],["খ","kho"],["গ","go"],["ঘ","gho"],["চ","cho"],["জ","jo"],["ট","ṭo"],["ড","ḍo"],["ত","to"],["দ","do"],["ন","no"],["প","po"],["ব","bo"],["ম","mo"],["য","jo"],["র","ro"],["ল","lo"],["শ","sho"],["স","sho"],["হ","ho"]],words:[["নমস্কার","nomoshkar","hello","greetings"],["ধন্যবাদ","dhonnobad","thank you","greetings"],["জল","jol","water","daily"],["বাড়ি","bari","home","daily"],["মা","ma","mother","people"],["বাবা","baba","father","people"],["এক","ek","one","numbers"],["দুই","dui","two","numbers"],["তিন","tin","three","numbers"],["বই","boi","book","daily"]],phrases:[["আপনি কেমন আছেন?","apni kemon achhen?","How are you?"],["আমার নাম ___।","amar nam ___.","My name is ___."],["দয়া করে সাহায্য করুন।","doya kore shahajjo korun.","Please help me."],["এটার দাম কত?","etar dam koto?","How much is this?"],["আমার জল চাই।","amar jol chai.","I would like water."]]},
+ta:{name:"Tamil",native:"தமிழ்",script:"அ ஆ இ",alphabet:[["அ","a"],["ஆ","aa"],["இ","i"],["ஈ","ii"],["உ","u"],["ஊ","uu"],["எ","e"],["ஏ","ē"],["ஐ","ai"],["ஒ","o"],["ஓ","ō"],["ஔ","au"],["க்","k"],["ங்","ṅ"],["ச்","c"],["ஞ்","ñ"],["ட்","ṭ"],["ண்","ṇ"],["த்","t"],["ந்","n"],["ப்","p"],["ம்","m"],["ய்","y"],["ர்","r"],["ல்","l"],["வ்","v"],["ழ்","ḻ"],["ள்","ḷ"],["ற்","ṟ"],["ன்","ṉ"]],words:[["வணக்கம்","vanakkam","hello","greetings"],["நன்றி","nandri","thank you","greetings"],["தண்ணீர்","thanneer","water","daily"],["வீடு","veedu","home","daily"],["அம்மா","amma","mother","people"],["அப்பா","appa","father","people"],["ஒன்று","ondru","one","numbers"],["இரண்டு","irandu","two","numbers"],["மூன்று","moondru","three","numbers"],["புத்தகம்","puthagam","book","daily"]],phrases:[["நீங்கள் எப்படி இருக்கிறீர்கள்?","neengal eppadi irukkireergal?","How are you?"],["என் பெயர் ___।","en peyar ___.","My name is ___."],["தயவுசெய்து உதவுங்கள்.","dayavuseithu udhavungal.","Please help me."],["இது எவ்வளவு?","idhu evvalavu?","How much is this?"],["எனக்குத் தண்ணீர் வேண்டும்.","enakku thanneer vendum.","I would like water."]]},
+te:{name:"Telugu",native:"తెలుగు",script:"అ ఆ ఇ",alphabet:[["అ","a"],["ఆ","aa"],["ఇ","i"],["ఈ","ii"],["ఉ","u"],["ఊ","uu"],["ఎ","e"],["ఏ","ē"],["ఐ","ai"],["ఒ","o"],["ఓ","ō"],["ఔ","au"],["క","ka"],["ఖ","kha"],["గ","ga"],["ఘ","gha"],["చ","cha"],["జ","ja"],["ట","ṭa"],["డ","ḍa"],["త","ta"],["ద","da"],["న","na"],["ప","pa"],["బ","ba"],["మ","ma"],["య","ya"],["ర","ra"],["ల","la"],["వ","va"],["స","sa"],["హ","ha"]],words:[["నమస్కారం","namaskaaram","hello","greetings"],["ధన్యవాదాలు","dhanyavaadaalu","thank you","greetings"],["నీరు","neeru","water","daily"],["ఇల్లు","illu","home","daily"],["అమ్మ","amma","mother","people"],["నాన్న","naanna","father","people"],["ఒకటి","okati","one","numbers"],["రెండు","rendu","two","numbers"],["మూడు","moodu","three","numbers"],["పుస్తకం","pustakam","book","daily"]],phrases:[["మీరు ఎలా ఉన్నారు?","meeru ela unnaru?","How are you?"],["నా పేరు ___।","naa peru ___.","My name is ___."],["దయచేసి సహాయం చేయండి.","dayachesi sahaayam cheyandi.","Please help me."],["ఇది ఎంత?","idi entha?","How much is this?"],["నాకు నీళ్లు కావాలి.","naaku neellu kaavaali.","I would like water."]]},
+pa:{name:"Punjabi",native:"ਪੰਜਾਬੀ",script:"ਅ ਆ ਇ",alphabet:[["ਅ","a"],["ਆ","aa"],["ਇ","i"],["ਈ","ee"],["ਉ","u"],["ਊ","oo"],["ਏ","e"],["ਐ","ai"],["ਓ","o"],["ਔ","au"],["ਸ","sa"],["ਹ","ha"],["ਕ","ka"],["ਖ","kha"],["ਗ","ga"],["ਘ","gha"],["ਚ","cha"],["ਜ","ja"],["ਟ","ṭa"],["ਡ","ḍa"],["ਤ","ta"],["ਦ","da"],["ਨ","na"],["ਪ","pa"],["ਬ","ba"],["ਮ","ma"],["ਯ","ya"],["ਰ","ra"],["ਲ","la"],["ਵ","va"]],words:[["ਸਤ ਸ੍ਰੀ ਅਕਾਲ","sat sri akaal","hello","greetings"],["ਧੰਨਵਾਦ","dhanvaad","thank you","greetings"],["ਪਾਣੀ","paani","water","daily"],["ਘਰ","ghar","home","daily"],["ਮਾਂ","maan","mother","people"],["ਪਿਤਾ","pita","father","people"],["ਇੱਕ","ikk","one","numbers"],["ਦੋ","do","two","numbers"],["ਤਿੰਨ","tinn","three","numbers"],["ਕਿਤਾਬ","kitaab","book","daily"]],phrases:[["ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?","tusi kiven ho?","How are you?"],["ਮੇਰਾ ਨਾਮ ___ ਹੈ।","mera naam ___ hai.","My name is ___."],["ਕਿਰਪਾ ਕਰਕੇ ਮਦਦ ਕਰੋ।","kirpa karke madad karo.","Please help me."],["ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?","eh kinne da hai?","How much is this?"],["ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ।","mainu paani chaahida hai.","I would like water."]]},
+kn:{name:"Kannada",native:"ಕನ್ನಡ",script:"ಅ ಆ ಇ",alphabet:[["ಅ","a"],["ಆ","aa"],["ಇ","i"],["ಈ","ii"],["ಉ","u"],["ಊ","uu"],["ಋ","ru"],["ಎ","e"],["ಏ","ē"],["ಐ","ai"],["ಒ","o"],["ಓ","ō"],["ಔ","au"],["ಕ","ka"],["ಖ","kha"],["ಗ","ga"],["ಘ","gha"],["ಚ","cha"],["ಜ","ja"],["ಟ","ṭa"],["ಡ","ḍa"],["ತ","ta"],["ದ","da"],["ನ","na"],["ಪ","pa"],["ಬ","ba"],["ಮ","ma"],["ಯ","ya"],["ರ","ra"],["ಲ","la"],["ವ","va"],["ಸ","sa"],["ಹ","ha"]],words:[["ನಮಸ್ಕಾರ","namaskaara","hello","greetings"],["ಧನ್ಯವಾದಗಳು","dhanyavaadagalu","thank you","greetings"],["ನೀರು","neeru","water","daily"],["ಮನೆ","mane","home","daily"],["ಅಮ್ಮ","amma","mother","people"],["ಅಪ್ಪ","appa","father","people"],["ಒಂದು","ondu","one","numbers"],["ಎರಡು","eradu","two","numbers"],["ಮೂರು","mooru","three","numbers"],["ಪುಸ್ತಕ","pustaka","book","daily"]],phrases:[["ನೀವು ಹೇಗಿದ್ದೀರಿ?","neevu hegiddiri?","How are you?"],["ನನ್ನ ಹೆಸರು ___।","nanna hesaru ___.","My name is ___."],["ದಯವಿಟ್ಟು ಸಹಾಯ ಮಾಡಿ.","dayavittu sahaaya maadi.","Please help me."],["ಇದರ ಬೆಲೆ ಎಷ್ಟು?","idara bele eshtu?","How much is this?"],["ನನಗೆ ನೀರು ಬೇಕು.","nanage neeru beku.","I would like water."]]},
+ml:{name:"Malayalam",native:"മലയാളം",script:"അ ആ ഇ",alphabet:[["അ","a"],["ആ","aa"],["ഇ","i"],["ഈ","ii"],["ഉ","u"],["ഊ","uu"],["ഋ","ru"],["എ","e"],["ഏ","ē"],["ഐ","ai"],["ഒ","o"],["ഓ","ō"],["ഔ","au"],["ക","ka"],["ഖ","kha"],["ഗ","ga"],["ഘ","gha"],["ച","cha"],["ജ","ja"],["ട","ṭa"],["ഡ","ḍa"],["ത","tha"],["ദ","da"],["ന","na"],["പ","pa"],["ബ","ba"],["മ","ma"],["യ","ya"],["ര","ra"],["ല","la"],["വ","va"],["സ","sa"],["ഹ","ha"]],words:[["നമസ്കാരം","namaskaaram","hello","greetings"],["നന്ദി","nandi","thank you","greetings"],["വെള്ളം","vellam","water","daily"],["വീട്","veedu","home","daily"],["അമ്മ","amma","mother","people"],["അച്ഛൻ","achan","father","people"],["ഒന്ന്","onnu","one","numbers"],["രണ്ട്","randu","two","numbers"],["മൂന്ന്","moonnu","three","numbers"],["പുസ്തകം","pusthakam","book","daily"]],phrases:[["സുഖമാണോ?","sukhamaano?","How are you?"],["എന്റെ പേര് ___ ആണ്.","ente peru ___ aanu.","My name is ___."],["ദയവായി സഹായിക്കൂ.","dayavaayi sahaayikku.","Please help me."],["ഇതിന് എത്രയാണ്?","ithinu ethraayaanu?","How much is this?"],["എനിക്ക് വെള്ളം വേണം.","enikku vellam venam.","I would like water."]]},
+or:{name:"Odia",native:"ଓଡ଼ିଆ",script:"ଅ ଆ ଇ",alphabet:[["ଅ","a"],["ଆ","aa"],["ଇ","i"],["ଈ","ii"],["ଉ","u"],["ଊ","uu"],["ଏ","e"],["ଐ","ai"],["ଓ","o"],["ଔ","au"],["କ","ka"],["ଖ","kha"],["ଗ","ga"],["ଘ","gha"],["ଚ","cha"],["ଜ","ja"],["ଟ","ṭa"],["ଡ","ḍa"],["ତ","ta"],["ଦ","da"],["ନ","na"],["ପ","pa"],["ବ","ba"],["ମ","ma"],["ଯ","ya"],["ର","ra"],["ଲ","la"],["ୱ","wa"],["ସ","sa"],["ହ","ha"]],words:[["ନମସ୍କାର","namaskaar","hello","greetings"],["ଧନ୍ୟବାଦ","dhanyabaad","thank you","greetings"],["ପାଣି","paani","water","daily"],["ଘର","ghara","home","daily"],["ମା","maa","mother","people"],["ବାପା","baapaa","father","people"],["ଏକ","eka","one","numbers"],["ଦୁଇ","dui","two","numbers"],["ତିନି","tini","three","numbers"],["ବହି","bahi","book","daily"]],phrases:[["ଆପଣ କେମିତି ଅଛନ୍ତି?","aapana kemiti achhanti?","How are you?"],["ମୋ ନାମ ___।","mo naama ___.","My name is ___."],["ଦୟାକରି ସାହାଯ୍ୟ କରନ୍ତୁ।","dayakari sahaajya karantu.","Please help me."],["ଏହାର ଦାମ କେତେ?","ehara daama kete?","How much is this?"],["ମୋତେ ପାଣି ଦରକାର।","mote paani darkaar.","I would like water."]]}
+};
+
+const ids=Object.keys(languages);
+let current="hi",tab="alphabet",quiz=[],qIndex=0,roundCorrect=0,answered=false;
+const $=id=>document.getElementById(id);
+
+/* --- Toast & Sound Effects --- */
+let toastTimer=null;
+function showToast(msg){
+  const tEl=$("toast");
+  tEl.textContent=msg;
+  tEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>tEl.classList.remove("show"),3200);
+}
+function playTone(freq=520,dur=0.12){
+  try{
+    const ctx=new (window.AudioContext||window.webkitAudioContext)();
+    const osc=ctx.createOscillator(),gain=ctx.createGain();
+    osc.type="sine";osc.frequency.value=freq;
+    gain.gain.setValueAtTime(0.08,ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+dur);
+    osc.connect(gain);gain.connect(ctx.destination);
+    osc.start();osc.stop(ctx.currentTime+dur);
+  }catch(e){}
+}
+
+/* --- Multi-Tier Resilient Speech Engine --- */
+let cachedVoices=[];
+const localeMap={en:"en-IN",hi:"hi-IN",mr:"mr-IN",gu:"gu-IN",bn:"bn-IN",ta:"ta-IN",te:"te-IN",pa:"pa-IN",kn:"kn-IN",ml:"ml-IN",or:"or-IN"};
+
+function refreshVoices(){
+  if(!("speechSynthesis" in window))return;
+  cachedVoices=speechSynthesis.getVoices();
+  updateVoiceStatusPill();
+}
+if("speechSynthesis" in window){
+  refreshVoices();
+  speechSynthesis.onvoiceschanged=refreshVoices;
+}
+
+function findBestVoice(langCode){
+  if(!cachedVoices.length)cachedVoices=speechSynthesis.getVoices();
+  const targetLocale=localeMap[langCode]||"hi-IN";
+  const prefix=langCode.toLowerCase();
+  let v=cachedVoices.find(x=>x.lang.toLowerCase()===targetLocale.toLowerCase());
+  if(v)return {voice:v,mode:"native"};
+  v=cachedVoices.find(x=>x.lang.toLowerCase().startsWith(prefix));
+  if(v)return {voice:v,mode:"native"};
+  v=cachedVoices.find(x=>x.lang==="hi-IN"||x.lang==="en-IN");
+  if(v)return {voice:v,mode:"phonetic"};
+  v=cachedVoices.find(x=>x.lang.startsWith("en"))||cachedVoices[0];
+  return v?{voice:v,mode:"phonetic"}:null;
+}
+
+function updateVoiceStatusPill(){
+  const pill=$("voiceStatusPill");
+  if(!pill)return;
+  const match=findBestVoice(current);
+  if(!match)pill.textContent="🔇 No OS TTS voices";
+  else if(match.mode==="native")pill.textContent=`✅ Native ${languages[current].native} voice`;
+  else pill.textContent=`🔄 Phonetic (${match.voice.lang})`;
+}
+
+function speak(nativeText,langCode,romanHint=""){
+  const cleanNative=nativeText.replace(/___/g," ");
+  if(!("speechSynthesis" in window)){
+    playTone(440,0.15);
+    showToast(`Pronunciation: ${romanHint||cleanNative}`);
+    return;
+  }
+  speechSynthesis.cancel();
+  const match=findBestVoice(langCode);
+  const utter=new SpeechSynthesisUtterance();
+  utter.rate=Number($("speechRate").value)||0.95;
+
+  if(match && match.mode==="native"){
+    utter.voice=match.voice;
+    utter.lang=match.voice.lang;
+    utter.text=cleanNative;
+  } else if(match && romanHint){
+    utter.voice=match.voice;
+    utter.lang=match.voice.lang;
+    utter.text=romanHint.replace(/___/g," ");
+    const langLabel = languages[langCode] ? languages[langCode].native : langCode;
+    showToast(`Phonetic audio (${langLabel}): "${romanHint}"`);
+  } else {
+    utter.lang=localeMap[langCode]||"hi-IN";
+    utter.text=cleanNative;
+  }
+
+  utter.onerror=()=>{
+    if(romanHint && utter.text!==romanHint){
+      const fallback=new SpeechSynthesisUtterance(romanHint.replace(/___/g," "));
+      fallback.rate=utter.rate;
+      speechSynthesis.speak(fallback);
+    }else{
+      playTone(380,0.15);
+      showToast(`Read as: ${romanHint||cleanNative}`);
+    }
+  };
+  speechSynthesis.speak(utter);
+}
+
+/* --- Core Navigation & Storage --- */
+function getProgress(){try{return JSON.parse(localStorage.getItem("bhashasetu-progress"))||{answered:0,correct:0}}catch(e){return {answered:0,correct:0}}}
+function saveProgress(p){localStorage.setItem("bhashasetu-progress",JSON.stringify(p))}
+function showPage(page){
+  ["home","learn","games","quiz","practice","translate","flashcards","saved","progress"].forEach(p=>$(p+"Page").classList.toggle("hide",p!==page));
+  document.querySelectorAll(".navlinks button").forEach(b=>b.classList.toggle("active",b.dataset.page===page));
+  if(page==="progress")stats();
+  if(page==="home")renderPlus();
+  if(page==="practice")updatePractice();
+  if(page==="flashcards")loadFlash();
+  if(page==="saved")renderSaved();
+  if(page==="games")initGamesRound();
+  if(page==="learn")updateVoiceStatusPill();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+document.querySelectorAll(".navlinks button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+
+/* --- Home & Word of the Day --- */
+function renderWOTD(){
+  const daySeed=Math.floor(Date.now()/86400000);
+  const langKey=ids[daySeed%ids.length];
+  const l=languages[langKey];
+  const w=l.words[daySeed%l.words.length];
+  $("wotdBanner").innerHTML=`
+    <div>
+      <span class="pill">${t("wotd_badge")} · ${l.native} (${l.name})</span>
+      <div style="margin-top:6px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap">
+        <strong style="font-size:1.7rem;color:var(--terracotta)">${w[0]}</strong>
+        <span class="muted">(${w[1]})</span>
+        <span>— <b>${w[2]}</b></span>
+      </div>
+    </div>
+    <div class="action-row" style="margin:0">
+      <button class="sound" onclick="speak('${escapeText(w[0])}','${langKey}','${escapeText(w[1])}')">${t("btn_listen")}</button>
+      <button class="mini-btn" onclick="toggleWord('${langKey}','${escapeText(w[0])}')">${t("btn_save")}</button>
+      <button class="btn light" onclick="chooseLanguage('${langKey}')">${t("explore_btn")} ${l.native} →</button>
+    </div>`;
+}
+
+function makeLanguageCards(){
+  $("languageGrid").innerHTML=ids.map(id=>{
+    let l=languages[id];
+    return `<button class="language-card" onclick="chooseLanguage('${id}')"><span class="lang-symbol">✿</span><div class="lang-script">${l.script}</div><div class="lang-name">${l.native}</div><div class="lang-native">${l.name}</div></button>`;
+  }).join("");
+}
+
+function fillSelects(){
+  let opts=ids.map(id=>`<option value="${id}">${languages[id].native} · ${languages[id].name}</option>`).join("");
+  $("languageSelect").innerHTML=opts;
+  $("quizLanguage").innerHTML=opts;
+  $("gameLanguage").innerHTML=opts;
+  $("scrambleLanguage").innerHTML=opts;
+  $("gameRightLanguage").innerHTML=`<option value="en">English · अंग्रेजी</option>`+opts;
+}
+
+function chooseLanguage(id){
+  current=id;
+  $("languageSelect").value=id;
+  updateVoiceStatusPill();
+  showPage("learn");
+  renderLearn();
+}
+
+function setTab(tName){
+  tab=tName;
+  ["alphabet","vocabulary","phrases"].forEach(x=>{$(x+"Tab").classList.toggle("hide",x!==tName)});
+  document.querySelectorAll(".sidebtn").forEach(b=>b.classList.toggle("active",b.dataset.tab===tName));
+  renderLearn();
+}
+document.querySelectorAll(".sidebtn").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
+$("languageSelect").addEventListener("change",e=>{current=e.target.value;updateVoiceStatusPill();renderLearn()});
+$("testVoiceBtn").addEventListener("click",()=>{
+  const w=languages[current].words[0];
+  speak(w[0],current,w[1]);
+});
+
+function renderLearn(){
+  let l=languages[current];
+  if($("flashLang"))$("flashLang").value=current;
+  if(tab==="alphabet"){
+    $("alphabetGrid").innerHTML=l.alphabet.map(([c,r])=>`
+      <div class="letter" onclick="speakLetter(this,'${escapeText(c)}','${current}','${escapeText(r)}')" title="${r}">
+        <span class="tiny-spk">🔊</span>
+        <b lang="${current}">${c}</b>
+        <small>${r}</small>
+      </div>`).join("");
+  }
+  if(tab==="vocabulary")renderWords();
+  if(tab==="phrases"){
+    $("phrasesGrid").innerHTML=l.phrases.map(([n,r,e])=>`
+      <article class="phrase-card">
+        <div>
+          <div class="native" lang="${current}">${n}</div>
+          <div class="trans">${r}</div>
+          <p>${e}</p>
+        </div>
+        <div class="action-row">
+          <button class="sound" onclick="speak('${escapeText(n)}','${current}','${escapeText(r)}')">${t("btn_listen")}</button>
+        </div>
+      </article>`).join("");
+  }
+}
+
+function speakLetter(el,char,lang,roman){
+  document.querySelectorAll(".letter.speaking").forEach(x=>x.classList.remove("speaking"));
+  el.classList.add("speaking");
+  setTimeout(()=>el.classList.remove("speaking"),650);
+  speak(char,lang,roman);
+}
+
+function renderWords(){
+  let q=$("wordSearch").value.toLowerCase(),cat=$("wordCategory").value;
+  let list=languages[current].words.filter(w=>(cat==="all"||w[3]===cat)&&w.join(" ").toLowerCase().includes(q));
+  $("vocabGrid").innerHTML=list.length?list.map(w=>{
+    const isSaved=savedHas(current,w[0]);
+    return `<article class="word-card">
+      <div>
+        <div class="native" lang="${current}">${w[0]}</div>
+        <div class="trans">${w[1]}</div>
+        <p><b>${w[2]}</b></p>
+      </div>
+      <div class="action-row">
+        <button class="sound" onclick="speak('${escapeText(w[0])}','${current}','${escapeText(w[1])}')">${t("btn_listen")}</button>
+        <button class="mini-btn" onclick="toggleWord('${current}','${escapeText(w[0])}')">${isSaved?t("btn_saved"):t("btn_save")}</button>
+      </div>
+    </article>`;
+  }).join(""):'<div class="empty">No matching words found.</div>';
+}
+$("wordSearch").addEventListener("input",renderWords);
+$("wordCategory").addEventListener("change",renderWords);
+function escapeText(s){return s.replace(/\\/g,"\\\\").replace(/'/g,"\\'")}
+
+/* --- Interactive Games (Dual-Language Match Pairs + Word Builder) --- */
+let selectedLeft=null,matchedCount=0,matchTotal=0,scrambleWord=null,scramblePick=[];
+function initGamesRound(){
+  const leftLang=$("gameLanguage").value||current;
+  const rightLang=$("gameRightLanguage").value||"en";
+  setupMatchGame(leftLang,rightLang);
+  setupScrambleGame($("scrambleLanguage").value||leftLang);
+}
+$("gameLanguage").addEventListener("change",()=>setupMatchGame($("gameLanguage").value,$("gameRightLanguage").value));
+$("gameRightLanguage").addEventListener("change",()=>setupMatchGame($("gameLanguage").value,$("gameRightLanguage").value));
+$("scrambleLanguage").addEventListener("change",()=>setupScrambleGame($("scrambleLanguage").value));
+$("swapMatchLangs").addEventListener("click",()=>{
+  const lVal=$("gameLanguage").value;
+  const rVal=$("gameRightLanguage").value;
+  if(rVal==="en"){
+    showToast("Left side supports Indian scripts; pick any Indian language on Right to swap!");
+    return;
+  }
+  $("gameLanguage").value=rVal;
+  $("gameRightLanguage").value=lVal;
+  setupMatchGame(rVal,lVal);
+});
+
+$("tabMatchBtn").addEventListener("click",()=>{
+  $("matchGameArea").classList.remove("hide");
+  $("scrambleGameArea").classList.add("hide");
+  $("tabMatchBtn").className="btn";
+  $("tabScrambleBtn").className="btn outline-dark";
+});
+$("tabScrambleBtn").addEventListener("click",()=>{
+  $("scrambleGameArea").classList.remove("hide");
+  $("matchGameArea").classList.add("hide");
+  $("tabScrambleBtn").className="btn";
+  $("tabMatchBtn").className="btn outline-dark";
+});
+
+function setupMatchGame(leftLang,rightLang="en"){
+  selectedLeft=null;matchedCount=0;
+  $("matchFeedback").textContent="";
+  const leftWords=languages[leftLang].words;
+  const indices=[...Array(leftWords.length).keys()].sort(()=>Math.random()-.5).slice(0,5);
+  matchTotal=indices.length;
+
+  const pairs=indices.map(idx=>{
+    const lw=leftWords[idx];
+    if(rightLang==="en"){
+      return {id:idx,leftText:lw[0],leftRoman:lw[1],rightText:lw[2],rightRoman:lw[2]};
+    }else{
+      const rw=languages[rightLang].words[idx];
+      return {id:idx,leftText:lw[0],leftRoman:lw[1],rightText:rw[0],rightRoman:rw[1]};
+    }
+  });
+
+  const leftItems=[...pairs].sort(()=>Math.random()-.5);
+  const rightItems=[...pairs].sort(()=>Math.random()-.5);
+
+  $("matchGrid").innerHTML=`
+    <div class="match-col">
+      ${leftItems.map(p=>`<button class="match-tile" data-side="L" data-id="${p.id}" data-say="${escapeText(p.leftText)}" data-roman="${escapeText(p.leftRoman)}"><span>${p.leftText}</span></button>`).join("")}
+    </div>
+    <div class="match-col">
+      ${rightItems.map(p=>`<button class="match-tile" data-side="R" data-id="${p.id}" data-say="${escapeText(p.rightText)}" data-roman="${escapeText(p.rightRoman)}"><span>${p.rightText}</span>${rightLang!=="en"?`<small>${p.rightRoman}</small>`:""}</button>`).join("")}
+    </div>`;
+
+  $("matchGrid").querySelectorAll(".match-tile").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      if(btn.dataset.side==="L"){
+        $("matchGrid").querySelectorAll('[data-side="L"]').forEach(x=>x.classList.remove("selected"));
+        btn.classList.add("selected");
+        selectedLeft=btn;
+        speak(btn.dataset.say,leftLang,btn.dataset.roman);
+      } else if(selectedLeft){
+        speak(btn.dataset.say,rightLang,btn.dataset.roman);
+        if(selectedLeft.dataset.id===btn.dataset.id){
+          selectedLeft.classList.remove("selected");
+          selectedLeft.classList.add("matched");
+          btn.classList.add("matched");
+          selectedLeft=null;
+          matchedCount++;
+          playTone(660,0.12);
+          if(matchedCount===matchTotal){
+            $("matchFeedback").textContent="🎉 +15 XP!";
+            $("matchFeedback").style.color="var(--green)";
+            addXP(15);recordDailyActivity();
+          }
+        } else {
+          btn.classList.add("shake");
+          playTone(240,0.16);
+          setTimeout(()=>btn.classList.remove("shake"),350);
+        }
+      } else {
+        speak(btn.dataset.say,rightLang,btn.dataset.roman);
+      }
+    });
+  });
+}
+$("newMatchBtn").addEventListener("click",()=>setupMatchGame($("gameLanguage").value,$("gameRightLanguage").value));
+
+function setupScrambleGame(lang){
+  const pool=languages[lang].words.filter(w=>w[1].length>=3);
+  scrambleWord=pool[Math.floor(Math.random()*pool.length)];
+  scramblePick=[];
+  $("scrambleFeedback").textContent="";
+  $("scrambleMeaning").textContent=scrambleWord[2];
+  $("scrambleNative").textContent=scrambleWord[0];
+  $("scrambleListen").onclick=()=>speak(scrambleWord[0],lang,scrambleWord[1]);
+  const letters=scrambleWord[1].toLowerCase().split("").sort(()=>Math.random()-.5);
+  $("tileBank").innerHTML=letters.map((ch,i)=>`<button class="char-tile" data-idx="${i}" data-ch="${ch}">${ch}</button>`).join("");
+  $("answerSlot").innerHTML='<span class="muted">...</span>';
+  $("tileBank").querySelectorAll(".char-tile").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      btn.classList.add("used");
+      scramblePick.push({idx:btn.dataset.idx,ch:btn.dataset.ch});
+      renderScrambleSlot();
+    });
+  });
+}
+function renderScrambleSlot(){
+  if(!scramblePick.length){
+    $("answerSlot").innerHTML='<span class="muted">...</span>';
+    return;
+  }
+  $("answerSlot").innerHTML=scramblePick.map(x=>`<span class="char-tile" style="pointer-events:none">${x.ch}</span>`).join("");
+}
+$("clearScrambleBtn").addEventListener("click",()=>{
+  scramblePick=[];
+  $("tileBank").querySelectorAll(".char-tile").forEach(b=>b.classList.remove("used"));
+  renderScrambleSlot();
+  $("scrambleFeedback").textContent="";
+});
+$("checkScrambleBtn").addEventListener("click",()=>{
+  const guess=scramblePick.map(x=>x.ch).join("");
+  const target=scrambleWord[1].toLowerCase();
+  if(guess===target){
+    $("scrambleFeedback").textContent=`✓ "${scrambleWord[1]}" · +15 XP`;
+    $("scrambleFeedback").style.color="var(--green)";
+    playTone(680,0.15);
+    speak(scrambleWord[0],$("scrambleLanguage").value,scrambleWord[1]);
+    addXP(15);recordDailyActivity();
+  } else {
+    $("scrambleFeedback").textContent=`❌ (${guess||"?"})`;
+    $("scrambleFeedback").style.color="#a33d2b";
+    playTone(240,0.16);
+  }
+});
+$("nextScrambleBtn").addEventListener("click",()=>setupScrambleGame($("scrambleLanguage").value));
+
+/* --- Quiz --- */
+function makeQuestions(id,count,mode){
+  const l=languages[id], pool=[];
+  l.words.forEach(w=>{
+    if(mode==="audio"){
+      pool.push({type:"audio",speakText:w[0],roman:w[1],question:"🔊 Listen & choose meaning:",answer:w[2]});
+    } else if(mode==="mixed"){
+      pool.push({type:"text",question:`“${w[0]}” (${w[1]}) = ?`,answer:w[2]});
+      pool.push({type:"audio",speakText:w[0],roman:w[1],question:"🔊 Listen & choose meaning:",answer:w[2]});
+    } else {
+      pool.push({type:"text",question:`“${w[0]}” = ?`,answer:w[2]});
+    }
+  });
+  if(mode!=="audio"){
+    l.phrases.forEach(p=>pool.push({type:"text",question:`“${p[2]}” = ?`,answer:p[0]}));
+  }
+  const shuffled=pool.sort(()=>Math.random()-.5).slice(0,Math.min(count,pool.length));
+  return shuffled.map(q=>{
+    const distractors=pool.filter(x=>x.answer!==q.answer).map(x=>x.answer);
+    const unique=[...new Set(distractors)].sort(()=>Math.random()-.5).slice(0,3);
+    const choices=[q.answer,...unique].sort(()=>Math.random()-.5);
+    return {...q,choices};
+  });
+}
+
+let quizTimer=null,timeLeft=0,secondsPerQuestion=15,quizStartedAt=0;
+function stopQuizTimer(){if(quizTimer){clearInterval(quizTimer);quizTimer=null}}
+function startQuestionTimer(){
+  stopQuizTimer();
+  const bar=$("timerBar"),label=$("timerLabel");
+  if(!secondsPerQuestion){label.textContent="∞";bar.style.width="100%";return}
+  timeLeft=secondsPerQuestion;label.textContent=timeLeft+"s";bar.style.width="100%";bar.classList.remove("urgent");
+  quizTimer=setInterval(()=>{
+    timeLeft--;label.textContent=timeLeft+"s";bar.style.width=Math.max(0,timeLeft/secondsPerQuestion*100)+"%";
+    if(timeLeft<=5)bar.classList.add("urgent");
+    if(timeLeft<=0){stopQuizTimer();timeExpired()}
+  },1000);
+}
+$("startQuiz").addEventListener("click",()=>{
+  stopQuizTimer();
+  secondsPerQuestion=Number($("quizTimer").value);
+  const count=Number($("quizCount").value);
+  const mode=$("quizMode").value;
+  quiz=makeQuestions($("quizLanguage").value,count,mode);qIndex=0;roundCorrect=0;answered=false;quizStartedAt=Date.now();renderQuestion();
+});
+function renderQuestion(){
+  let area=$("quizArea");
+  const qLang=$("quizLanguage").value;
+  if(qIndex>=quiz.length){
+    stopQuizTimer();
+    const pct=Math.round(roundCorrect/quiz.length*100);
+    const xp=roundCorrect*10+Math.max(0,Math.round((quiz.length*10-roundCorrect*10)*0.15));
+    addXP(xp);
+    area.innerHTML=`<div class="pill">Done</div><h2 style="margin-top:14px">${roundCorrect} / ${quiz.length} (${pct}%)</h2><p class="muted">+${xp} XP</p><button class="btn" onclick="$('startQuiz').click()">${t("btn_start_quiz")}</button>`;
+    stats();return;
+  }
+  let q=quiz[qIndex];answered=false;
+  const audioBtn=q.type==="audio"?`<button class="sound" id="quizPlayAudio" style="margin-bottom:10px">${t("btn_listen")}</button>`:"";
+  area.innerHTML=`
+    <div class="quiz-meta"><span class="muted">${qIndex+1} / ${quiz.length}</span><span class="pill">${languages[qLang].native}</span></div>
+    <div class="progress"><span style="width:${qIndex/quiz.length*100}%"></span></div>
+    <div class="quiz-meta"><b id="timerLabel">${secondsPerQuestion?secondsPerQuestion+"s":"∞"}</b><div class="timer-track"><span id="timerBar"></span></div></div>
+    <h2>${q.question}</h2>
+    ${audioBtn}
+    <div class="options">${q.choices.map(c=>`<button class="option">${c}</button>`).join("")}</div>
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+    <button class="btn hide" id="nextQuestion">${t("btn_next")}</button>`;
+  if(q.type==="audio"){
+    $("quizPlayAudio").onclick=()=>speak(q.speakText,qLang,q.roman);
+    setTimeout(()=>speak(q.speakText,qLang,q.roman),250);
+  }
+  area.querySelectorAll(".option").forEach(b=>b.addEventListener("click",()=>answer(b.textContent,b)));
+  startQuestionTimer();
+}
+function answer(choice,button){
+  if(answered)return;answered=true;stopQuizTimer();
+  let q=quiz[qIndex],correct=choice===q.answer;
+  let p=getProgress();p.answered++;if(correct){p.correct++;roundCorrect++;playTone(640,0.12)}else{playTone(240,0.15)}
+  saveProgress(p);recordDailyActivity();
+  $("feedback").textContent=correct?"✓ +10 XP":`✗ → “${q.answer}”`;
+  $("feedback").style.color=correct?"#39764a":"#a33d2b";
+  if(correct)addXP(10);
+  document.querySelectorAll("#quizArea .option").forEach(b=>{b.disabled=true;if(b.textContent===q.answer)b.classList.add("correct");else if(b===button)b.classList.add("wrong")});
+  $("nextQuestion").classList.remove("hide");stats();
+}
+function timeExpired(){
+  if(answered)return;answered=true;
+  const q=quiz[qIndex],p=getProgress();p.answered++;saveProgress(p);recordDailyActivity();
+  $("feedback").textContent=`⏰ → “${q.answer}”`;
+  $("feedback").style.color="#a33d2b";
+  document.querySelectorAll("#quizArea .option").forEach(b=>{b.disabled=true;if(b.textContent===q.answer)b.classList.add("correct")});
+  $("nextQuestion").classList.remove("hide");stats();
+}
+$("quizArea").addEventListener("click",e=>{if(e.target.id==="nextQuestion"){qIndex++;renderQuestion()}});
+function resetProgress(){if(confirm("Reset progress?")){localStorage.removeItem("bhashasetu-progress");stats()}}
+
+/* --- Profile, Streaks, XP & Achievements --- */
+function getMeta(){try{return JSON.parse(localStorage.getItem("bhashasetu-meta"))||{name:"Learner",xp:0,days:[],profiles:[]}}catch(e){return {name:"Learner",xp:0,days:[],profiles:[]}}}
+function saveMeta(m){localStorage.setItem("bhashasetu-meta",JSON.stringify(m))}
+function localDateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
+function recordDailyActivity(){
+  const m=getMeta(),today=localDateKey();if(!m.days.includes(today))m.days.push(today);m.days=m.days.slice(-400);saveMeta(m);
+}
+function currentStreak(){
+  const days=getMeta().days.slice().sort().reverse();if(!days.length)return 0;
+  const today=localDateKey(),yesterday=localDateKey(new Date(Date.now()-86400000));
+  if(days[0]!==today&&days[0]!==yesterday)return 0;
+  let streak=0,expected=new Date(days[0]+"T12:00:00");
+  for(const day of days){if(localDateKey(expected)!==day)break;streak++;expected.setDate(expected.getDate()-1)}
+  return streak;
+}
+function addXP(amount){
+  const m=getMeta(),d=localDateKey();
+  if(!m.daily||m.daily.date!==d)m.daily={date:d,xp:0};
+  const before=m.daily.xp;
+  m.xp=(m.xp||0)+amount;m.daily.xp+=amount;saveMeta(m);stats();
+  if(typeof renderGoal==="function"){
+    renderGoal();
+    if(before<goalTarget()&&m.daily.xp>=goalTarget()){showToast("🎉 Daily goal reached!");celebrate()}
+  }
+}
+function levelInfo(xp){const levels=["Beginner","Explorer","Word Collector","Conversation Builder","Language Champion"];const level=Math.min(5,Math.floor(xp/100)+1);return {level,name:levels[level-1],progress:xp%100}}
+const achievementDefs=[
+  {id:"first",icon:"🌱",name:"First step",desc:"1 quiz answer",test:p=>p.answered>=1},
+  {id:"ten",icon:"📘",name:"Getting started",desc:"10 quiz answers",test:p=>p.answered>=10},
+  {id:"accurate",icon:"🎯",name:"Sharp learner",desc:"80%+ accuracy",test:p=>p.answered>=10&&p.correct/p.answered>=.8},
+  {id:"streak3",icon:"🔥",name:"3-day streak",desc:"3 days in a row",test:p=>currentStreak()>=3},
+  {id:"streak7",icon:"🏅",name:"Weekly learner",desc:"7 days in a row",test:p=>currentStreak()>=7},
+  {id:"saved5",icon:"💛",name:"Word keeper",desc:"5 saved words",test:p=>savedList().length>=5},
+  {id:"xp500",icon:"⭐",name:"500 XP club",desc:"500 XP earned",test:p=>(getMeta().xp||0)>=500}
+];
+function stats(){
+  let p=getProgress(),pct=p.answered?Math.round(p.correct/p.answered*100):0,m=getMeta(),lvl=levelInfo(m.xp||0);
+  $("homeLessons").textContent=p.answered;$("homeScore").textContent=pct+"%";
+  $("totalAnswered").textContent=p.answered;$("totalCorrect").textContent=p.correct;$("accuracy").textContent=pct+"%";
+  if($("streakCount"))$("streakCount").textContent=currentStreak()+" d";
+  if($("xpCount"))$("xpCount").textContent=(m.xp||0)+" XP";
+  if($("savedCount"))$("savedCount").textContent=savedList().length;
+  if($("levelPill"))$("levelPill").textContent="Level "+lvl.level+" · "+lvl.name;
+  if($("profileName")&&document.activeElement!==$("profileName"))$("profileName").value=m.name||"Learner";
+  if($("badgeGrid"))renderAchievements();
+  if($("leaderboard"))renderLeaderboard();
+}
+function renderAchievements(){
+  const p=getProgress();
+  $("badgeGrid").innerHTML=achievementDefs.map(b=>{const unlocked=b.test(p);return `<div class="achievement ${unlocked?"":"locked"}"><span>${b.icon}</span><b>${b.name}</b><small>${b.desc}</small></div>`}).join("");
+}
+function renderLeaderboard(){
+  const m=getMeta(),rows=[{name:m.name||"Learner",xp:m.xp||0}];
+  (m.profiles||[]).forEach(x=>{if(x.name!==m.name)rows.push(x)});
+  rows.sort((a,b)=>b.xp-a.xp);
+  $("leaderboard").innerHTML=rows.slice(0,8).map((r,i)=>`<div class="leader-row"><span>${i+1}. ${r.name}</span><b>${r.xp} XP</b></div>`).join("");
+}
+function saveLocalProfile(){
+  const m=getMeta(),name=$("profileName").value.trim().slice(0,22)||"Learner";
+  if(m.name&&m.name!==name){m.profiles=m.profiles||[];m.profiles.push({name:m.name,xp:m.xp||0})}
+  m.name=name;saveMeta(m);showToast("✓ Saved");stats();
+}
+function exportBackup(){
+  const payload={progress:getProgress(),meta:getMeta(),saved:savedList()};
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+  const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="bhashasetu-backup.json";a.click();URL.revokeObjectURL(url);
+}
+function importBackup(file){
+  const reader=new FileReader();reader.onload=()=>{try{const data=JSON.parse(reader.result);if(!data.progress||!data.meta)throw new Error("Invalid");saveProgress(data.progress);saveMeta(data.meta);localStorage.setItem("bhashasetu-saved",JSON.stringify(data.saved||[]));stats();renderSaved();showToast("✓ Restored")}catch(e){alert("Invalid backup file")}};reader.readAsText(file);
+}
+
+/* --- Speaking Studio --- */
+const scenarioPrompts={
+  greeting:["You meet someone for the first time. Greet them.","Try a friendly greeting."],
+  shop:["You are in a shop. Ask how much an item costs.","Use the phrase for asking the price."],
+  help:["You need assistance. Ask someone politely for help.","Use a polite request."],
+  water:["You are at a café. Ask for water.","Ask for water in a simple sentence."]
+};
+function updatePractice(){
+  const lang=$("practiceLanguage").value||"hi",scenario=$("practiceScenario").value,l=languages[lang];
+  const phraseIndex={greeting:0,shop:3,help:2,water:4}[scenario],p=l.phrases[phraseIndex];
+  $("practicePrompt").textContent=scenarioPrompts[scenario][0];$("practiceHint").textContent=scenarioPrompts[scenario][1];
+  $("practiceNative").textContent=p[0];$("practiceRoman").textContent=p[1];$("practiceMeaning").textContent=p[2];
+  $("practiceNative").setAttribute("lang",lang);
+  $("practiceListen").onclick=()=>speak(p[0],lang,p[1]);
+}
+let speechRecognition=null;
+function beginSpeechPractice(){
+  const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SpeechRecognition){$("speechStatus").textContent="Speech recognition not supported in this browser.";return}
+  if(speechRecognition){try{speechRecognition.stop()}catch(e){}}
+  const lang=$("practiceLanguage").value;
+  speechRecognition=new SpeechRecognition();
+  speechRecognition.lang=localeMap[lang]||"hi-IN";
+  speechRecognition.interimResults=false;speechRecognition.maxAlternatives=1;
+  $("speechStatus").textContent="🎙 Listening…";
+  speechRecognition.onresult=e=>{
+    $("speechResult").textContent="🎙 "+e.results[0][0].transcript;
+    $("speechStatus").textContent="+5 XP!";
+    addXP(5);recordDailyActivity();
+  };
+  speechRecognition.onerror=e=>{$("speechStatus").textContent="Mic error: "+e.error};
+  try{speechRecognition.start()}catch(e){}
+}
+function initAdvanced(){
+  const opts=ids.map(id=>`<option value="${id}">${languages[id].native} · ${languages[id].name}</option>`).join("");
+  $("practiceLanguage").innerHTML=opts;$("practiceLanguage").value=current;
+  $("practiceLanguage").onchange=updatePractice;$("practiceScenario").onchange=updatePractice;
+  $("startSpeech").onclick=beginSpeechPractice;
+  $("nextPrompt").onclick=()=>{const s=$("practiceScenario"),items=[...s.options].map(o=>o.value);s.selectedIndex=(s.selectedIndex+1)%items.length;updatePractice()};
+  $("saveProfile").onclick=saveLocalProfile;$("exportProgress").onclick=exportBackup;
+  $("importProgress").onchange=e=>{if(e.target.files[0])importBackup(e.target.files[0])};
+  updatePractice();stats();
+}
+
+/* --- Flashcards & Saved Words --- */
+let flashDeck=[],flashAt=0;
+function loadFlash(){
+  const lang=$("flashLang").value||current;
+  const cat=$("flashCat").value||"all";
+  flashDeck=languages[lang].words.filter(w=>cat==="all"||w[3]===cat);
+  flashAt=0;drawFlash();
+}
+function drawFlash(){
+  if(!flashDeck.length)return;
+  const w=flashDeck[flashAt];
+  const lang=$("flashLang").value;
+  $("flashCard").classList.remove("flipped");
+  $("flashWord").textContent=w[0];$("flashMeaning").textContent=w[2];$("flashRoman").textContent=w[1];
+  $("flashPosition").textContent=(flashAt+1)+" / "+flashDeck.length;
+  $("flashSave").textContent=savedHas(lang,w[0])?t("btn_saved"):t("btn_save");
+  $("flashSpeakFront").onclick=e=>{e.stopPropagation();speak(w[0],lang,w[1])};
+  $("flashSpeakBack").onclick=e=>{e.stopPropagation();speak(w[0],lang,w[1])};
+}
+function flipFlash(){$("flashCard").classList.toggle("flipped")}
+function stepFlash(n){if(!flashDeck.length)return;flashAt=(flashAt+n+flashDeck.length)%flashDeck.length;drawFlash()}
+function savedList(){try{return JSON.parse(localStorage.getItem("bhashasetu-saved")||"[]")}catch(e){return []}}
+function savedHas(lang,word){return savedList().some(x=>x.lang===lang&&x.word===word)}
+function toggleWord(lang,word){
+  let a=savedList(),i=a.findIndex(x=>x.lang===lang&&x.word===word);
+  if(i>=0){a.splice(i,1);showToast(t("btn_remove"))}
+  else{a.push({lang,word});showToast(t("btn_saved"))}
+  localStorage.setItem("bhashasetu-saved",JSON.stringify(a));
+  renderSaved();drawFlash();if(tab==="vocabulary")renderWords();stats();
+}
+function renderSaved(){
+  let a=savedList(),f=$("savedLang").value||"all",q=$("savedQuery").value.toLowerCase(),items=[];
+  a.forEach(x=>{if(f!=="all"&&x.lang!==f)return;let l=languages[x.lang],w=l&&l.words.find(v=>v[0]===x.word);if(w)items.push({lang:x.lang,w})});
+  items=items.filter(x=>(x.w.join(" ")+languages[x.lang].name).toLowerCase().includes(q));
+  $("savedTotal").textContent=a.length;
+  $("savedCards").innerHTML=items.length?items.map(x=>`
+    <article class="word-card">
+      <div>
+        <span class="pill">${languages[x.lang].native}</span>
+        <div class="native" style="margin-top:8px">${x.w[0]}</div>
+        <div class="trans">${x.w[1]}</div>
+        <p><b>${x.w[2]}</b></p>
+      </div>
+      <div class="action-row">
+        <button class="sound" onclick="speak('${escapeText(x.w[0])}','${x.lang}','${escapeText(x.w[1])}')">${t("btn_listen")}</button>
+        <button class="mini-btn" onclick="toggleWord('${x.lang}','${escapeText(x.w[0])}')">${t("btn_remove")}</button>
+      </div>
+    </article>`).join(""):'<div class="empty">—</div>';
+}
+function initExtra(){
+  let opts=Object.keys(languages).map(id=>'<option value="'+id+'">'+languages[id].native+' · '+languages[id].name+'</option>').join("");
+  $("flashLang").innerHTML=opts;
+  $("savedLang").innerHTML=`<option value="all" data-i18n="all_langs">${t("all_langs")}</option>`+opts;
+  $("flashLang").value=current;loadFlash();renderSaved();
+  $("flashCard").addEventListener("click",flipFlash);
+  $("flashCard").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flipFlash()}});
+  $("flashFlip").onclick=flipFlash;$("flashPrev").onclick=()=>stepFlash(-1);$("flashNext").onclick=()=>stepFlash(1);
+  $("flashShuffle").onclick=()=>{flashDeck.sort(()=>Math.random()-.5);flashAt=0;drawFlash()};
+  $("flashLang").onchange=loadFlash;$("flashCat").onchange=loadFlash;
+  $("flashSave").onclick=()=>{let w=flashDeck[flashAt];if(w)toggleWord($("flashLang").value,w[0])};
+  $("savedLang").onchange=renderSaved;$("savedQuery").oninput=renderSaved;
+  document.addEventListener("keydown",e=>{
+    if(!$("flashcardsPage").classList.contains("hide")){
+      if(e.key==="ArrowLeft")stepFlash(-1);
+      if(e.key==="ArrowRight")stepFlash(1);
+      if(e.code==="Space"&&e.target.tagName!=="BUTTON"){e.preventDefault();flipFlash()}
+      if(e.key.toLowerCase()==="a"){let w=flashDeck[flashAt];if(w)speak(w[0],$("flashLang").value,w[1])}
+    }
+  });
+}
+
+/* --- Initialize Interface Language Selector --- */
+$("uiLangSelect").value = uiLang;
+$("uiLangSelect").addEventListener("change", e => {
+  uiLang = e.target.value;
+  localStorage.setItem("bhashasetu-uilang", uiLang);
+  applyUILanguage();
+});
+
+
+/* =====================================================================
+   BhashaSetu+ : greeting splash, dark mode, translator, daily goal, facts
+   ===================================================================== */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function lsGet(k,d=null){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+
+/* --- Extra interface strings (English + Hindi; other languages fall back to English) --- */
+Object.assign(uiTranslations.en,{
+  nav_translate:"Translate",
+  tr_title:"Translator",tr_sub:"Translate between English and 10 Indian languages. Listen, copy and revisit your history.",
+  tr_ph:"Type or speak something…",tr_btn:"Translate →",tr_copy:"⧉ Copy",tr_out_ph:"Your translation will appear here",
+  tr_hist:"Recent translations",tr_hist_clear:"Clear history",tr_quick:"Quick phrases",tr_empty:"Type something to translate first",tr_copied:"Copied!",
+  goal_title:"Daily goal",goal_hint:"Earn XP from quizzes, games, speaking and translating.",
+  fact_title:"Did you know?",fact_next:"Another fact",
+  hello_title:"Say hello across India",hello_sub:"Tap a greeting to hear it.",
+  splash_enter:"Enter BhashaSetu →",splash_skip:"Skip",splash_tag:"The bridge of languages"
+});
+Object.assign(uiTranslations.hi,{
+  nav_translate:"अनुवाद",
+  tr_title:"अनुवादक",tr_sub:"अंग्रेज़ी और 10 भारतीय भाषाओं के बीच अनुवाद करें। सुनें, कॉपी करें और इतिहास देखें।",
+  tr_ph:"कुछ लिखें या बोलें…",tr_btn:"अनुवाद करें →",tr_copy:"⧉ कॉपी",tr_out_ph:"आपका अनुवाद यहाँ दिखेगा",
+  tr_hist:"हाल के अनुवाद",tr_hist_clear:"इतिहास साफ़ करें",tr_quick:"त्वरित वाक्य",tr_empty:"पहले अनुवाद के लिए कुछ लिखें",tr_copied:"कॉपी हो गया!",
+  goal_title:"दैनिक लक्ष्य",goal_hint:"क्विज़, खेल, बोलने और अनुवाद से XP कमाएँ।",
+  fact_title:"क्या आप जानते हैं?",fact_next:"एक और तथ्य",
+  hello_title:"पूरे भारत में नमस्ते कहें",hello_sub:"सुनने के लिए किसी अभिवादन पर टैप करें।",
+  splash_enter:"भाषासेतु में प्रवेश करें →",splash_skip:"छोड़ें",splash_tag:"भाषाओं का सेतु"
+});
+const navTranslate={mr:"भाषांतर",gu:"અનુવાદ",bn:"অনুবাদ",ta:"மொழிபெயர்ப்பு",te:"అనువాదం",pa:"ਅਨੁਵਾਦ",kn:"ಅನುವಾದ",ml:"വിവർത്തനം",or:"ଅନୁବାଦ"};
+Object.keys(navTranslate).forEach(k=>{if(uiTranslations[k])uiTranslations[k].nav_translate=navTranslate[k]});
+
+/* --- Greetings --- */
+const greetings=[
+  ["hi","नमस्ते","namaste"],["mr","नमस्कार","namaskar"],["gu","નમસ્તે","namaste"],["bn","নমস্কার","nomoshkar"],
+  ["ta","வணக்கம்","vanakkam"],["te","నమస్కారం","namaskaram"],["pa","ਸਤ ਸ੍ਰੀ ਅਕਾਲ","sat sri akal"],
+  ["kn","ನಮಸ್ಕಾರ","namaskara"],["ml","നമസ്കാരം","namaskaram"],["or","ନମସ୍କାର","namaskar"]
+];
+function timeGreeting(){
+  const h=new Date().getHours();
+  if(h>=5&&h<12)return{icon:"🌅",hi:"सुप्रभात",en:"Good morning"};
+  if(h>=12&&h<17)return{icon:"☀️",hi:"शुभ दोपहर",en:"Good afternoon"};
+  if(h>=17&&h<21)return{icon:"🌇",hi:"शुभ संध्या",en:"Good evening"};
+  return{icon:"🌙",hi:"शुभ रात्रि",en:"Good night"};
+}
+function displayName(){const n=(getMeta().name||"").trim();return n&&n!=="Learner"?n:""}
+function greetingFor(lang){return greetings.find(g=>g[0]===lang)||greetings[0]}
+
+/* --- Theme (dark mode) --- */
+function applyTheme(mode){
+  document.documentElement.setAttribute("data-theme",mode);
+  const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",mode==="dark"?"#171210":"#7c2d12");
+  const b=$("themeToggle");
+  if(b){const dark=mode==="dark";b.textContent=dark?"☀️":"🌙";b.title=dark?"Switch to light mode":"Switch to dark mode";b.setAttribute("aria-label",b.title)}
+}
+function initTheme(){
+  const mq=window.matchMedia?matchMedia("(prefers-color-scheme: dark)"):null;
+  applyTheme(document.documentElement.getAttribute("data-theme")||(mq&&mq.matches?"dark":"light"));
+  $("themeToggle").onclick=()=>{
+    const next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+    lsSet("bhashasetu-theme",next);applyTheme(next);playTone(next==="dark"?330:520,.1);
+  };
+  if(mq&&mq.addEventListener)mq.addEventListener("change",e=>{if(!lsGet("bhashasetu-theme"))applyTheme(e.matches?"dark":"light")});
+}
+
+/* --- Text size --- */
+const fontScales=[0.9,1,1.12,1.25];
+function applyFontScale(i){
+  i=Math.max(0,Math.min(fontScales.length-1,i));lsSet("bhashasetu-fs",String(i));
+  document.documentElement.style.fontSize=(16*fontScales[i])+"px";
+}
+function initFontScale(){
+  let i=Number(lsGet("bhashasetu-fs","1"));if(!(i>=0&&i<fontScales.length))i=1;applyFontScale(i);
+  $("fsDown").onclick=()=>{i=Math.max(0,i-1);applyFontScale(i)};
+  $("fsUp").onclick=()=>{i=Math.min(fontScales.length-1,i+1);applyFontScale(i)};
+}
+
+/* --- Splash greeting (once per browser session) --- */
+function initSplash(){
+  const s=$("splash");if(!s)return;
+  if(lsSessionSeen()){s.remove();return}
+  const tg=timeGreeting(),name=displayName();
+  $("splashSub").textContent=tg.icon+" "+tg.hi+" · "+tg.en+(name?", "+name:"");
+  const word=$("splashWord"),rom=$("splashRoman"),lab=$("splashLang");
+  let i=0,closed=false,timer=null,auto=null;
+  function show(){
+    const g=greetings[i%greetings.length];i++;
+    word.classList.remove("in");void word.offsetWidth;
+    word.textContent=g[1];word.setAttribute("lang",g[0]);rom.textContent=g[2];lab.textContent=languages[g[0]].name;
+    word.classList.add("in");
+  }
+  function close(withVoice){
+    if(closed)return;closed=true;clearInterval(timer);clearTimeout(auto);
+    try{sessionStorage.setItem("bhashasetu-splash","1")}catch(e){}
+    document.removeEventListener("keydown",onKey);
+    if(withVoice){const g=greetingFor("hi");speak(g[1],"hi",g[2])}
+    s.classList.add("out");setTimeout(()=>s.remove(),650);
+  }
+  function onKey(e){if(e.key==="Enter"||e.key==="Escape")close(e.key==="Enter")}
+  show();timer=setInterval(show,1150);
+  $("splashEnter").onclick=()=>close(true);
+  $("splashSkip").onclick=()=>close(false);
+  document.addEventListener("keydown",onKey);
+  auto=setTimeout(()=>close(false),9000);
+  $("splashEnter").focus();
+}
+function lsSessionSeen(){try{return sessionStorage.getItem("bhashasetu-splash")==="1"}catch(e){return false}}
+
+/* --- Home: greeting card, hello strip, goal, fact --- */
+function renderGreetCard(){
+  const tg=timeGreeting(),name=displayName(),g=greetingFor(uiLang),streak=currentStreak();
+  const date=new Date().toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long"});
+  $("greetCard").innerHTML=`
+    <div class="greet-emoji">${tg.icon}</div>
+    <div class="greet-main">
+      <div class="greet-title">🙏 ${esc(g[1])}${name?", "+esc(name):""}!</div>
+      <div class="muted">${esc(tg.hi)} · ${esc(tg.en)} — ${esc(date)}${streak>0?" · 🔥 "+streak+"-day streak":""}</div>
+    </div>
+    <button class="sound" id="greetHear">${t("btn_listen")}</button>`;
+  $("greetHear").onclick=()=>speak(g[1],g[0],g[2]);
+}
+function renderHelloStrip(){
+  $("helloStrip").innerHTML=greetings.map((g,i)=>`<button class="hello-chip" data-i="${i}" lang="${g[0]}"><b>${esc(g[1])}</b><small>${esc(languages[g[0]].name)} · ${esc(g[2])}</small></button>`).join("");
+  $("helloStrip").querySelectorAll(".hello-chip").forEach(b=>b.onclick=()=>{
+    const g=greetings[Number(b.dataset.i)];
+    document.querySelectorAll(".hello-chip.playing").forEach(x=>x.classList.remove("playing"));
+    b.classList.add("playing");setTimeout(()=>b.classList.remove("playing"),1600);
+    speak(g[1],g[0],g[2]);
+  });
+}
+function goalTarget(){const v=Number(lsGet("bhashasetu-goal","30"));return[20,30,50,100].includes(v)?v:30}
+function todayXP(){const m=getMeta();return m.daily&&m.daily.date===localDateKey()?m.daily.xp:0}
+function renderGoal(){
+  if(!$("goalRing"))return;
+  const xp=todayXP(),g=goalTarget(),pct=Math.min(100,Math.round(xp/g*100)),C=2*Math.PI*29;
+  $("goalFg").style.strokeDasharray=C.toFixed(1);
+  $("goalFg").style.strokeDashoffset=(C*(1-pct/100)).toFixed(1);
+  $("goalRing").classList.toggle("done",pct>=100);
+  $("goalPct").textContent=pct>=100?"✓":pct+"%";
+  $("goalXP").textContent=xp+" / "+g+" XP";
+  $("goalSelect").value=String(g);
+}
+function celebrate(){
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const items=["🎉","✨","🪔","🌸","⭐"];
+  for(let i=0;i<26;i++){
+    const c=document.createElement("span");c.className="confetti";c.textContent=items[i%items.length];
+    c.style.left=Math.random()*100+"vw";c.style.animationDelay=(Math.random()*.6)+"s";
+    document.body.appendChild(c);setTimeout(()=>c.remove(),3400);
+  }
+}
+const funFacts=[
+  "“Namaste” comes from Sanskrit and literally means “I bow to you”.",
+  "India’s Constitution lists 22 scheduled languages in its Eighth Schedule.",
+  "The 2011 Census recorded 121 languages spoken by 10,000 or more people each.",
+  "Tamil was the first language to be given classical-language status in India, in 2004.",
+  "Telugu, Kannada, Malayalam and Odia have also been declared classical languages.",
+  "Hindi, Marathi and Sanskrit are all written in the Devanagari script.",
+  "Gujarati script drops the horizontal top line (shirorekha) that Devanagari letters carry.",
+  "In India, Punjabi is written in the Gurmukhi script; in Pakistan it is mostly written in Shahmukhi.",
+  "Rabindranath Tagore wrote the national anthems of both India and Bangladesh in Bengali.",
+  "Telugu is often called the “Italian of the East” because of its soft, vowel-ending words.",
+  "Kannada and Telugu scripts grew from a common ancestor and look very similar.",
+  "Many Indian scripts are abugidas: each consonant carries a built-in vowel that marks can change."
+];
+let factIndex=Math.floor(Date.now()/86400000)%funFacts.length;
+function renderFact(){$("factText").textContent=funFacts[factIndex]}
+
+/* --- Translator --- */
+const MAX_TR=500;
+let lastTr=null,trRecog=null;
+const quickPhrases=["Hello","Thank you","How are you?","Where is the bathroom?","How much is this?","I need help","Water, please","Good morning"];
+function trOptions(){return`<option value="en">English</option>`+ids.map(id=>`<option value="${id}">${languages[id].native} · ${languages[id].name}</option>`).join("")}
+function normTxt(s){return s.toLowerCase().replace(/[.,!?;:।'"“”‘’()]/g,"").replace(/\s+/g," ").trim()}
+const hinglishBank={"aap kaise hain":"How are you?","kaise ho aap":"How are you?","aap kaise hai":"How are you?","kaise hain aap":"How are you?","aap kaisi hain":"How are you?","aap kaise ho":"How are you?","kaise ho":"How are you?","tum kaise ho":"How are you?","kya haal hai":"How are you?","aapka naam kya hai":"What is your name?","tumhara naam kya hai":"What is your name?","tera naam kya hai":"What is your name?","dhanyavad":"thank you","shukriya":"thank you","dhanyawad":"thank you","namaste":"hello","namaskar":"hello","kitne ka hai":"How much is this?","ye kitne ka hai":"How much is this?","yeh kitne ka hai":"How much is this?","iska daam kya hai":"How much is this?","kitna hua":"How much is this?","mujhe paani chahiye":"I would like water.","mujhe pani chahiye":"I would like water.","meri madad karo":"Please help me.","meri madad kijiye":"Please help me.","madad karo":"Please help me.","haan":"Yes","ji haan":"Yes","nahi":"No","nahin":"No","maaf kijiye":"Sorry","maaf karna":"Sorry","sorry":"Sorry","suprabhat":"Good morning","shubh prabhat":"Good morning","alvida":"Goodbye","swagat hai":"Welcome","aapse milkar khushi hui":"Nice to meet you","bathroom kahan hai":"Where is the bathroom?","washroom kahan hai":"Where is the bathroom?","paani":"water","pani":"water","ghar":"home","maa":"mother","pita":"father","kitab":"book"};
+function toEnglish(txt,from){
+  if(from==="en")return txt;
+  const n=normTxt(txt),L=from==="hr"?"hi":from;
+  if(from==="hr"&&hinglishBank[n])return hinglishBank[n];
+  const e=dictOf(L).find(x=>normTxt(x.native)===n||normTxt(x.roman)===n);
+  return e?e.en:null;
+}
+function fromEnglish(en,to){
+  if(to==="en")return{text:en,roman:""};
+  const n=normTxt(en);
+  const e=dictOf(to).find(x=>normTxt(x.en)===n);
+  return e?{text:e.native,roman:e.roman}:null;
+}
+function decodeEntities(s){const ta=document.createElement("textarea");ta.innerHTML=s;return ta.value}
+function setTrResult(text,roman,srcLabel,to){
+  const out=$("trOutput");out.textContent=text;out.classList.remove("placeholder");out.setAttribute("lang",to);
+  $("trRoman").textContent=roman||"";$("trSource").textContent=srcLabel;
+  lastTr={text,roman,to};
+}
+function trHistory(){try{return JSON.parse(lsGet("bhashasetu-trhistory","[]"))||[]}catch(e){return[]}}
+function pushHistory(entry){
+  let h=trHistory();
+  const dup=h.findIndex(x=>x.from===entry.from&&x.to===entry.to&&x.q===entry.q);
+  const isNew=dup<0;if(!isNew)h.splice(dup,1);
+  h.unshift(entry);h=h.slice(0,10);lsSet("bhashasetu-trhistory",JSON.stringify(h));
+  renderHistory();return isNew;
+}
+function langLabel(id){return id==="en"?"English":id==="hr"?"Hinglish":(languages[id]?languages[id].name:id)}
+function renderHistory(){
+  const h=trHistory(),box=$("trHistory");
+  $("trHistClear").classList.toggle("hide",!h.length);
+  box.innerHTML=h.length?h.map((x,i)=>`<button class="hist-row" data-i="${i}"><span>${esc(x.q)} → <b>${esc(x.text)}</b></span><small>${esc(langLabel(x.from))} → ${esc(langLabel(x.to))}</small></button>`).join(""):'<div class="empty">—</div>';
+  box.querySelectorAll(".hist-row").forEach(b=>b.onclick=()=>{
+    const x=trHistory()[Number(b.dataset.i)];if(!x)return;
+    $("trFrom").value=x.from;$("trTo").value=x.to;$("trInput").value=x.q;updateTrCount();
+    setTrResult(x.text,x.roman,srcLabelOf(x),x.to);
+  });
+}
+function updateTrCount(){$("trCount").textContent=$("trInput").value.length+" / "+MAX_TR}
+function updateNetPill(){$("trNet").textContent=navigator.onLine===false?"📴 Offline · phrasebook only":"🌐 Online · full translation"}
+function stopTrMic(){if(trRecog){try{trRecog.stop()}catch(e){}trRecog=null}$("trMic").textContent="🎙"}
+function startTrMic(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){showToast("Speech recognition isn’t supported in this browser.");return}
+  if(trRecog){stopTrMic();return}
+  trRecog=new SR();trRecog.lang=localeMap[$("trFrom").value]||"en-IN";trRecog.interimResults=false;trRecog.maxAlternatives=1;
+  $("trMic").textContent="⏺ …";
+  trRecog.onresult=e=>{$("trInput").value=e.results[0][0].transcript.slice(0,MAX_TR);updateTrCount();doTranslate()};
+  trRecog.onerror=e=>showToast("Mic error: "+e.error);
+  trRecog.onend=()=>{trRecog=null;$("trMic").textContent="🎙"};
+  try{trRecog.start()}catch(e){stopTrMic()}
+}
+function initTranslator(){
+  $("trFrom").innerHTML=trOptions();$("trTo").innerHTML=trOptions();
+  $("trFrom").value="en";$("trTo").value="hi";
+  $("trGo").onclick=doTranslate;
+  $("trInput").addEventListener("input",updateTrCount);
+  $("trInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault();doTranslate()}});
+  $("trSwap").onclick=()=>{
+    const f=$("trFrom").value;$("trFrom").value=$("trTo").value;$("trTo").value=f;
+    if(lastTr){$("trInput").value=lastTr.text;updateTrCount();doTranslate()}
+  };
+  $("trClear").onclick=()=>{
+    $("trInput").value="";updateTrCount();lastTr=null;
+    $("trOutput").textContent=t("tr_out_ph");$("trOutput").classList.add("placeholder");$("trRoman").textContent="";$("trSource").textContent="";
+    $("trInput").focus();
+  };
+  $("trListen").onclick=()=>{if(lastTr)speak(lastTr.text,lastTr.to,lastTr.roman||lastTr.text)};
+  $("trCopy").onclick=()=>{
+    if(!lastTr)return;
+    const done=()=>showToast(t("tr_copied"));
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(lastTr.text).then(done,done);
+    else{const ta=document.createElement("textarea");ta.value=lastTr.text;document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}ta.remove();done()}
+  };
+  $("trMic").onclick=startTrMic;
+  $("trChips").innerHTML=quickPhrases.map(p=>`<button class="chip">${esc(p)}</button>`).join("");
+  $("trChips").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{
+    if($("trFrom").value!=="en"){$("trFrom").value="en";if($("trTo").value==="en")$("trTo").value="hi"}
+    $("trInput").value=b.textContent;updateTrCount();doTranslate();
+  });
+  $("trHistClear").onclick=()=>{lsSet("bhashasetu-trhistory","[]");renderHistory()};
+  window.addEventListener("online",updateNetPill);window.addEventListener("offline",updateNetPill);
+  initTranslatorPlus();
+  updateNetPill();updateTrCount();renderHistory();
+  $("trOutput").textContent=t("tr_out_ph");$("trOutput").classList.add("placeholder");
+}
+
+/* ===== Advanced translator engine ===== */
+Object.assign(uiTranslations.en,{tr_all:"🌍 All languages",tr_auto:"🔍 Detect language",nm_title:"Name & word transliterator",nm_sub:"Type a name to see it written in every Indian script. Works offline. Spelling is approximate: double a long vowel (Raahul, Meenaakshi) for a better result.",nm_ph:"Type a name, e.g. Yug"});
+Object.assign(uiTranslations.hi,{tr_all:"🌍 सभी भाषाएँ",tr_auto:"🔍 भाषा पहचानें",nm_title:"नाम और शब्द लिप्यंतरण",nm_sub:"कोई नाम लिखें और उसे हर भारतीय लिपि में देखें। ऑफ़लाइन भी काम करता है। वर्तनी अनुमानित है: लंबे स्वर के लिए अक्षर दोहराएँ (Raahul, Meenaakshi)।",nm_ph:"नाम लिखें, जैसे Yug"});
+
+/* --- Roman -> Indic transliteration (names / unknown words) --- */
+const rdCons=[["ksh","क्ष"],["chh","छ"],["shr","श्र"],["gy","ज्ञ"],["kh","ख"],["gh","घ"],["ch","च"],["jh","झ"],["th","थ"],["dh","ध"],["ph","फ"],["bh","भ"],["sh","श"],["k","क"],["g","ग"],["c","क"],["j","ज"],["t","त"],["d","द"],["n","न"],["p","प"],["f","फ"],["b","ब"],["m","म"],["y","य"],["r","र"],["l","ल"],["v","व"],["w","व"],["s","स"],["h","ह"],["z","ज"],["q","क"],["x","क्स"]];
+const rdVow=[["aa",["आ","ा"]],["ai",["ऐ","ै"]],["au",["औ","ौ"]],["ee",["ई","ी"]],["ii",["ई","ी"]],["oo",["ऊ","ू"]],["uu",["ऊ","ू"]],["a",["अ",""]],["e",["ए","े"]],["i",["इ","ि"]],["o",["ओ","ो"]],["u",["उ","ु"]]];
+const scriptOff={hi:0,mr:0,gu:0x180,bn:0x80,pa:0x100,or:0x200,te:0x300,kn:0x380,ml:0x400};
+const taC={"क":"க","ख":"க","ग":"க","घ":"க","च":"ச","छ":"ச","ज":"ஜ","झ":"ஜ","ञ":"ஞ","त":"த","थ":"த","द":"த","ध":"த","न":"ந","प":"ப","फ":"ப","ब":"ப","भ":"ப","म":"ம","य":"ய","र":"ர","ल":"ல","व":"வ","श":"ஷ","ष":"ஷ","स":"ஸ","ह":"ஹ"};
+const taV={"अ":"அ","आ":"ஆ","इ":"இ","ई":"ஈ","उ":"உ","ऊ":"ஊ","ए":"ஏ","ऐ":"ஐ","ओ":"ஓ","औ":"ஔ"};
+const taM={"ं":"ம்","ृ":"ிரு","ा":"ா","ि":"ி","ी":"ீ","ु":"ு","ू":"ூ","े":"ே","ै":"ை","ो":"ோ","ौ":"ௌ","्":"்"};
+const nameDict={"yug": "युग", "rahul": "राहुल", "amit": "अमित", "priya": "प्रिया", "aarav": "आरव", "arav": "आरव", "rohit": "रोहित", "neha": "नेहा", "sneha": "स्नेहा", "riya": "रिया", "meenakshi": "मीनाक्षी", "sharma": "शर्मा", "jain": "जैन", "gupta": "गुप्ता", "singh": "सिंह", "verma": "वर्मा", "patel": "पटेल", "kumar": "कुमार", "parmar": "परमार", "aditya": "आदित्य", "ankit": "अंकित", "ananya": "अनन्या", "arjun": "अर्जुन", "deepak": "दीपक", "divya": "दिव्या", "ishaan": "ईशान", "kavya": "काव्या", "krishna": "कृष्ण", "mohit": "मोहित", "nikhil": "निखिल", "pooja": "पूजा", "puja": "पूजा", "rajesh": "राजेश", "ravi": "रवि", "sachin": "सचिन", "sandeep": "संदीप", "shivam": "शिवम", "suresh": "सुरेश", "vikas": "विकास", "vishal": "विशाल", "anjali": "अंजलि", "aman": "अमन", "akash": "आकाश", "ayush": "आयुष", "harsh": "हर्ष", "gaurav": "गौरव", "manish": "मनीष", "mahesh": "महेश", "nitin": "नितिन", "prateek": "प्रतीक", "rakesh": "राकेश", "rohan": "रोहन", "sakshi": "साक्षी", "shreya": "श्रेया", "simran": "सिमरन", "tanvi": "तन्वी", "varun": "वरुण", "vivek": "विवेक", "yash": "यश", "siddharth": "सिद्धार्थ", "abhishek": "अभिषेक", "aishwarya": "ऐश्वर्या", "lakshmi": "लक्ष्मी", "anil": "अनिल", "sunil": "सुनील", "sanjay": "संजय", "ajay": "अजय", "vijay": "विजय", "mukesh": "मुकेश", "ramesh": "रमेश", "dinesh": "दिनेश", "ganesh": "गणेश", "sita": "सीता", "gita": "गीता", "ram": "राम", "shyam": "श्याम", "mohan": "मोहन", "sohan": "सोहन", "kunal": "कुणाल", "tushar": "तुषार", "pankaj": "पंकज", "naveen": "नवीन", "praveen": "प्रवीण", "manoj": "मनोज", "ashok": "अशोक", "anand": "आनंद", "ritu": "ऋतु", "nisha": "निशा", "kajal": "काजल", "payal": "पायल", "komal": "कोमल", "megha": "मेघा", "swati": "स्वाति", "shruti": "श्रुति", "anushka": "अनुष्का", "khushi": "खुशी", "mitali": "मिताली", "ritika": "रितिका", "tripti": "तृप्ति", "nidhi": "निधि", "sarthak": "सार्थक", "lakshya": "लक्ष्य", "dev": "देव", "raj": "राज", "om": "ओम", "tiwari": "तिवारी", "mishra": "मिश्रा", "pandey": "पांडे", "yadav": "यादव", "chauhan": "चौहान", "rathore": "राठौर", "joshi": "जोशी", "agarwal": "अग्रवाल", "bansal": "बंसल", "mehta": "मेहता", "shah": "शाह", "reddy": "रेड्डी", "nair": "नायर", "iyer": "अय्यर", "rao": "राव"};
+function romanToDeva(word,lang){
+  let w=word.toLowerCase();if(w.length>=3&&/[^aeiou]a$/.test(w))w+="a";let i=0,out="",pending=false,prevVowel=false;
+  while(i<w.length){
+    let hit=null;
+    for(const v of rdVow){if(w.startsWith(v[0],i)){hit=v;break}}
+    if(hit){
+      out+=pending?hit[1][1]:hit[1][0];
+      pending=false;prevVowel=true;i+=hit[0].length;continue;
+    }
+    let c=null;
+    for(const k of rdCons){if(w.startsWith(k[0],i)){c=k;break}}
+    if(c){if(pending)out+="्";out+=c[1];pending=true;prevVowel=false;i+=c[0].length;continue}
+    out+=w[i];pending=false;prevVowel=false;i++;
+  }
+  if(pending&&["ta","te","kn","ml"].includes(lang))out+="्";
+  return out;
+}
+function devaTo(str,lang){
+  if(lang==="ta"){let o="";for(const ch of str)o+=taC[ch]||taV[ch]||taM[ch]||ch;return o}
+  const off=scriptOff[lang]||0;let o="";
+  for(const ch of str){
+    let c=ch.codePointAt(0);
+    if(c>=0x0900&&c<=0x097F){if(lang==="bn"&&c===0x0935)c=0x092C;o+=String.fromCodePoint(c+off)}else o+=ch;
+  }
+  return o;
+}
+function translitWord(word,lang){
+  if(!/^[A-Za-z][A-Za-z'’-]*$/.test(word))return word;
+  const k=word.toLowerCase().replace(/['’-]/g,"");
+  const south=["ta","te","kn","ml"].includes(lang);
+  if(nameDict[k]){let d=nameDict[k];if(south&&/[\u0915-\u0939]$/.test(d)&&!/a$/.test(k))d+="्";return devaTo(d,lang)}
+  return devaTo(romanToDeva(k,lang),lang);
+}
+function translitText(text,lang){return text.split(/(\s+)/).map(p=>/\s/.test(p)?p:translitWord(p,lang)).join("")}
+
+/* --- Extra built-in sentences for offline use --- */
+const sentenceBank=[
+ {en:"What is your name?",tr:{hi:["आपका नाम क्या है?","aapka naam kya hai?"],mr:["तुमचे नाव काय आहे?","tumche naav kaay aahe?"],gu:["તમારું નામ શું છે?","tamaaru naam shu chhe?"],bn:["আপনার নাম কী?","aapnar naam ki?"],ta:["உங்கள் பெயர் என்ன?","ungal peyar enna?"],te:["మీ పేరు ఏమిటి?","mee peru emiti?"],pa:["ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?","tuhaadaa naam ki hai?"],kn:["ನಿಮ್ಮ ಹೆಸರೇನು?","nimma hesarenu?"],ml:["നിങ്ങളുടെ പേര് എന്താണ്?","ningalude peru enthaanu?"],or:["ଆପଣଙ୍କ ନାମ କଣ?","aapananka naama kana?"]}},
+ {en:"Nice to meet you",tr:{hi:["आपसे मिलकर खुशी हुई","aapse milkar khushi hui"],mr:["तुम्हाला भेटून आनंद झाला","tumhala bhetun aanand zaala"],gu:["તમને મળીને આનંદ થયો","tamane maline aanand thayo"],bn:["আপনার সাথে দেখা হয়ে ভালো লাগলো","aapnar shathe dekha hoye bhalo laglo"],ta:["உங்களை சந்தித்ததில் மகிழ்ச்சி","ungalai sandhithathil magizhchi"],te:["మిమ్మల్ని కలవడం సంతోషం","mimmalni kalavadam santosham"],pa:["ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖੁਸ਼ੀ ਹੋਈ","tuhanu mil ke khushi hoi"],kn:["ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿ ಸಂತೋಷವಾಯಿತು","nimmannu bhetiyagi santoshavayitu"],ml:["നിങ്ങളെ കണ്ടതിൽ സന്തോഷം","ningale kandathil santhosham"],or:["ଆପଣଙ୍କୁ ଭେଟି ଖୁସି ଲାଗିଲା","aapananku bheti khusi lagila"]}},
+ {en:"Good morning",tr:{hi:["सुप्रभात"],mr:["शुभ सकाळ"],gu:["સુપ્રભાત"],bn:["শুভ সকাল"],ta:["காலை வணக்கம்"],te:["శుభోదయం"],pa:["ਸ਼ੁਭ ਸਵੇਰ"],kn:["ಶುಭೋದಯ"],ml:["സുപ്രഭാതം"],or:["ଶୁଭ ସକାଳ"]}},
+ {en:"Yes",tr:{hi:["हाँ"],mr:["हो"],gu:["હા"],bn:["হ্যাঁ"],ta:["ஆம்"],te:["అవును"],pa:["ਹਾਂ"],kn:["ಹೌದು"],ml:["അതെ"],or:["ହଁ"]}},
+ {en:"No",tr:{hi:["नहीं"],mr:["नाही"],gu:["ના"],bn:["না"],ta:["இல்லை"],te:["లేదు"],pa:["ਨਹੀਂ"],kn:["ಇಲ್ಲ"],ml:["ഇല്ല"],or:["ନା"]}},
+ {en:"Sorry",tr:{hi:["माफ़ कीजिए"],mr:["माफ करा"],gu:["માફ કરજો"],bn:["দুঃখিত"],ta:["மன்னிக்கவும்"],te:["క్షమించండి"],pa:["ਮਾਫ਼ ਕਰਨਾ"],kn:["ಕ್ಷಮಿಸಿ"],ml:["ക്ഷമിക്കണം"],or:["କ୍ଷମା କରନ୍ତୁ"]}},
+ {en:"Welcome",tr:{hi:["स्वागत है"],mr:["स्वागत आहे"],gu:["સ્વાગત છે"],bn:["স্বাগতম"],ta:["வரவேற்கிறோம்"],te:["స్వాగతం"],pa:["ਜੀ ਆਇਆਂ ਨੂੰ"],kn:["ಸ್ವಾಗತ"],ml:["സ്വാഗതം"],or:["ସ୍ୱାଗତ"]}},
+ {en:"Goodbye",tr:{hi:["अलविदा"],mr:["निरोप"],gu:["આવજો"],bn:["বিদায়"],ta:["போய் வருகிறேன்"],te:["వెళ్ళొస్తాను"],pa:["ਅਲਵਿਦਾ"],kn:["ಹೋಗಿ ಬರುತ್ತೇನೆ"],ml:["വിട"],or:["ବିଦାୟ"]}},
+ {en:"Where is the bathroom?",tr:{hi:["शौचालय कहाँ है?"],mr:["स्वच्छतागृह कुठे आहे?"],gu:["શૌચાલય ક્યાં છે?"],bn:["বাথরুম কোথায়?"],ta:["கழிவறை எங்கே?"],te:["బాత్‌రూమ్ ఎక్కడ ఉంది?"],pa:["ਬਾਥਰੂਮ ਕਿੱਥੇ ਹੈ?"],kn:["ಶೌಚಾಲಯ ಎಲ್ಲಿದೆ?"],ml:["ശുചിമുറി എവിടെയാണ്?"],or:["ଶୌଚାଳୟ କେଉଁଠି?"]}}
+];
+function dictOf(L){
+  if(L==="en"||!languages[L])return[];
+  return languages[L].words.map(w=>({native:w[0],roman:w[1],en:w[2]}))
+   .concat(languages[L].phrases.map(p=>({native:p[0],roman:p[1],en:p[2]})))
+   .concat(sentenceBank.filter(b=>b.tr[L]).map(b=>({native:b.tr[L][0],roman:b.tr[L][1]||"",en:b.en})));
+}
+
+/* --- Name-aware sentence templates ("My name is Yug") --- */
+const namePatterns=[/^(?:my name is|my name's|i am called|i'm called|i am named|call me)\s+([\p{L}][\p{L}'’\- ]*?)\s*[.!]?$/iu];
+function nameFromSentence(q,from){
+  q=q.trim();let m=null;
+  if(from==="en"){for(const r of namePatterns){m=q.match(r);if(m)return m[1].trim().replace(/\s+/g," ")}}
+  if(from==="hr"){
+    m=q.match(/^(?:mera|mera)\s+(?:naam|nam|name)\s+(.+?)\s+(?:hai|he|h)\s*[.!]?$/i)||q.match(/^(?:main|mai|mein|me)\s+(.+?)\s+(?:hoon|hu|hun|hoon)\s*[.!]?$/i)||q.match(/^(?:mera|mera)\s+(?:naam|nam|name)\s+(.+?)\s*[.!]?$/i);
+    if(m)return m[1].trim().replace(/\s+/g," ");
+  }
+  if(from==="hi"||from==="mr"){
+    m=q.match(/^मेरा नाम\s+(.+?)\s+है\s*[।.!]?$/)||q.match(/^माझे नाव\s+(.+?)\s+आहे\s*[।.!]?$/);
+    if(m)return m[1].trim();
+  }
+  return null;
+}
+function nameTemplate(q,from,to){
+  if(from===to)return null;
+  const name=nameFromSentence(q,from);if(!name)return null;
+  if(to==="en"){return{text:"My name is "+name+".",roman:"",src:"name"}}
+  const tpl=dictOf(to).find(x=>x.en==="My name is ___.");if(!tpl)return null;
+  const south=["ta","te","kn","ml"].includes(to);
+  const conv=w=>{
+    if(/^[A-Za-z]/.test(w))return translitWord(w,to);
+    if(/^[\u0900-\u097F]+$/.test(w)){let d=w;if(south&&/[\u0915-\u0939]$/.test(d))d+="्";return devaTo(d,to)}
+    return w;
+  };
+  const tr=name.split(" ").map(conv).join(" ");
+  return{text:tpl.native.replace("___",tr),roman:tpl.roman.replace("___",/^[A-Za-z]/.test(name)?name:tr),src:"name"};
+}
+/* --- Offline engine --- */
+function offlineTranslate(q,from,to){
+  const whole=toEnglish(q,from);
+  if(whole!==null){const r=fromEnglish(whole,to);if(r)return r}
+  const tokens=q.split(/\s+/).filter(Boolean);
+  const canName=from==="en"&&to!=="en";
+  if(tokens.length===1&&canName&&/^[A-Za-z][A-Za-z'’-]*$/.test(tokens[0])){
+    return{text:translitWord(tokens[0],to),roman:tokens[0],names:true};
+  }
+  let hits=0,names=0;const out=[],rom=[];
+  tokens.forEach(tok=>{
+    const en=toEnglish(tok,from),r=en!==null?fromEnglish(en,to):null;
+    if(r){hits++;out.push(r.text);rom.push(r.roman||r.text)}
+    else if(canName&&(tokens.length===1||/^[A-Z]/.test(tok))&&tok!=="I"&&/^[A-Za-z][A-Za-z'’-]*$/.test(tok)){names++;out.push(translitWord(tok,to));rom.push(tok)}
+    else{out.push(tok);rom.push(tok)}
+  });
+  if(!hits&&!names)return null;
+  return{text:out.join(" "),roman:rom.join(" "),partial:hits+names<tokens.length,names:names>0};
+}
+
+/* --- Language detection + online providers --- */
+function detectLang(q){
+  const ranges=[["hi",0x0900,0x097F],["bn",0x0980,0x09FF],["pa",0x0A00,0x0A7F],["gu",0x0A80,0x0AFF],["or",0x0B00,0x0B7F],["ta",0x0B80,0x0BFF],["te",0x0C00,0x0C7F],["kn",0x0C80,0x0CFF],["ml",0x0D00,0x0D7F]];
+  const cnt={};
+  for(const ch of q){const c=ch.codePointAt(0);for(const r of ranges)if(c>=r[1]&&c<=r[2])cnt[r[0]]=(cnt[r[0]]||0)+1}
+  let best="",n=0;for(const k in cnt)if(cnt[k]>n){n=cnt[k];best=k}
+  if(best)return best;
+  const hw=new Set(["mera","meri","mere","naam","nam","hai","hain","hoon","hun","kya","kaise","kaisa","kaisi","aap","aapka","aapki","tum","tumhara","tera","teri","main","mai","hum","nahi","nahin","haan","accha","achha","theek","thik","shukriya","dhanyavad","namaste","kahan","kab","kyun","kyu","kitna","kitne","paani","pani","khana","ghar","bhai","dost","yaar","mujhe","tumhe","karo","karna","chahiye","bahut","abhi","kal","aaj","mein","se","ko","ka","ki","ke","ho","hoga","raha","rahi"]);
+  const toks=q.toLowerCase().replace(/[^a-z\s]/g,"").split(/\s+/).filter(Boolean);
+  const hits=toks.filter(w=>hw.has(w)).length;
+  const strong=toks.filter(w=>["mera","meri","naam","hai","hoon","kya","kaise","aap","nahi","nahin","haan","shukriya","dhanyavad","kahan","kitna","mujhe","yaar","bhai","accha","theek"].includes(w)).length;
+  if(strong>=1&&hits>=2)return"hr";
+  return"en";
+}
+async function fetchJSON(url,ms=8000){
+  const c=new AbortController(),tm=setTimeout(()=>c.abort(),ms);
+  try{const r=await fetch(url,{signal:c.signal});if(!r.ok)return null;return await r.json()}catch(e){return null}finally{clearTimeout(tm)}
+}
+async function googleTr(q,fromSel,from,to){
+  const sl=fromSel==="auto"?"auto":(from==="hr"?"hi":from);
+  const j=await fetchJSON("https://translate.googleapis.com/translate_a/single?client=gtx&sl="+sl+"&tl="+to+"&dt=t&dt=rm&q="+encodeURIComponent(q));
+  if(!j||!Array.isArray(j[0]))return null;
+  let text="",roman="";
+  j[0].forEach(seg=>{if(!seg)return;if(typeof seg[0]==="string")text+=seg[0];else if(seg[0]===null&&typeof seg[2]==="string")roman+=seg[2]});
+  text=text.trim();if(!text)return null;
+  return{text,roman:roman.trim(),src:"google",detected:typeof j[2]==="string"?j[2]:""};
+}
+async function google2Tr(q,fromSel,from,to){
+  const sl=fromSel==="auto"?"auto":(from==="hr"?"hi":from);
+  const j=await fetchJSON("https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl="+sl+"&tl="+to+"&q="+encodeURIComponent(q));
+  if(!j)return null;
+  let text="";
+  if(j.sentences)text=j.sentences.map(x=>x.trans||"").join("");
+  else if(Array.isArray(j))text=(Array.isArray(j[0])?j[0][0]:j[0])||"";
+  text=String(text).trim();if(!text)return null;
+  return{text,roman:"",src:"google2",detected:j.src||""};
+}
+async function lingvaTr(q,fromSel,from,to){
+  const sl=fromSel==="auto"?"auto":(from==="hr"?"hi":from);
+  const j=await fetchJSON("https://lingva.ml/api/v1/"+sl+"/"+to+"/"+encodeURIComponent(q));
+  if(!j||!j.translation)return null;
+  return{text:String(j.translation).trim(),roman:"",src:"lingva"};
+}
+async function myMemoryTr(q,fromSel,from,to){
+  const sl=from==="hr"?"hi":from;
+  const j=await fetchJSON("https://api.mymemory.translated.net/get?q="+encodeURIComponent(q)+"&langpair="+sl+"|"+to);
+  const txt=j&&j.responseData&&j.responseData.translatedText;
+  if(!j||Number(j.responseStatus)!==200||!txt||/MYMEMORY WARNING|INVALID|PLEASE SELECT/i.test(txt))return null;
+  return{text:decodeEntities(txt),roman:"",src:"mymemory"};
+}
+const trCache=new Map();
+const engineFns={google:googleTr,google2:google2Tr,lingva:lingvaTr,mymemory:myMemoryTr};
+function engineOrder(){
+  const all=["google","google2","lingva","mymemory"],pick=$("trEngine")?$("trEngine").value:"auto";
+  return pick==="auto"?all:[pick].concat(all.filter(x=>x!==pick));
+}
+function plausible(res,q,from,to){
+  if(!res||!res.text)return false;
+  if(to!=="en"&&from!==to&&/[A-Za-z]{3,}/.test(q)&&normTxt(res.text)===normTxt(q))return false;
+  if(/^(?:invalid|error|too many requests|query length limit)/i.test(res.text))return false;
+  return true;
+}
+async function translateCore(q,fromSel,to,from){
+  const pick=$("trEngine")?$("trEngine").value:"auto";
+  const key=pick+"|"+fromSel+"|"+from+"|"+to+"|"+q;if(trCache.has(key))return trCache.get(key);
+  let res=nameTemplate(q,from,to),netTried=false;
+  if(!res&&navigator.onLine!==false){
+    netTried=true;
+    for(const e of engineOrder()){
+      let r=null;
+      try{r=await engineFns[e](q,fromSel,from,to)}catch(x){}
+      if(plausible(r,q,from,to)){res=r;break}
+    }
+  }
+  if(!res){
+    const off=offlineTranslate(q,from==="hr"?"hr":from,to);
+    if(off)res=Object.assign({src:"offline",netFail:netTried},off);
+  }
+  if(res)trCache.set(key,res);
+  return res;
+}
+function srcLabelOf(r){
+  const names={google:"Google",google2:"Google (alt)",lingva:"Lingva",mymemory:"MyMemory"};
+  if(names[r.src])return"🌐 "+names[r.src];
+  if(r.src==="name")return"✍️ Name-aware";
+  if(r.netFail)return"📴 Offline fallback · internet engines unreachable";
+  return r.names?"📴 Offline · names transliterated":(r.partial?"📴 Partial phrasebook match":"📴 Phrasebook");
+}
+async function doTranslate(){
+  const q=$("trInput").value.trim(),fromSel=$("trFrom").value,to=$("trTo").value;
+  if(!q){showToast(t("tr_empty"));return}
+  const from=fromSel==="auto"?detectLang(q):fromSel;
+  $("trDetected").textContent=fromSel==="auto"?"🔍 "+langLabel(from):"";
+  if(from===to){setTrResult(q,"","= Same language",to);return}
+  const btn=$("trGo"),label=btn.textContent;btn.disabled=true;btn.textContent="…";
+  const res=await translateCore(q,fromSel,to,from);
+  btn.disabled=false;btn.textContent=label;
+  if(!res){
+    $("trOutput").textContent="Couldn’t translate this. Check your internet connection, or try a name, a common phrase, or the Name transliterator below.";
+    $("trOutput").classList.add("placeholder");$("trRoman").textContent="";$("trSource").textContent="⚠️";lastTr=null;return;
+  }
+  if(fromSel==="auto"&&res.detected&&res.detected!=="auto"&&languages[res.detected])$("trDetected").textContent="🔍 "+langLabel(res.detected);
+  setTrResult(res.text,res.roman,srcLabelOf(res),to);
+  if(pushHistory({from,to,q,text:res.text,roman:res.roman||"",src:res.src})){addXP(2);recordDailyActivity()}
+}
+
+/* --- Translate to all languages --- */
+async function translateAll(){
+  const q=$("trInput").value.trim(),fromSel=$("trFrom").value;
+  if(!q){showToast(t("tr_empty"));return}
+  const from=fromSel==="auto"?detectLang(q):fromSel;
+  const targets=["en"].concat(ids).filter(x=>x!==from);
+  const box=$("trAllBox");box.classList.remove("hide");
+  box.innerHTML='<div class="empty">…</div>';
+  const results={};let idx=0;
+  async function worker(){while(idx<targets.length){const to=targets[idx++];results[to]=await translateCore(q,fromSel,to,from)}}
+  await Promise.all([worker(),worker(),worker(),worker()]);
+  box.innerHTML='<h2 style="font-size:1.25rem;margin:0 0 4px">🌍 '+esc(q)+'</h2><div class="cards-grid">'+targets.map(to=>{
+    const r=results[to];
+    return`<article class="word-card"><div><span class="pill">${esc(langLabel(to))}</span><div class="native" lang="${to}" style="margin-top:8px">${r?esc(r.text):"—"}</div>${r&&r.roman?`<div class="trans">${esc(r.roman)}</div>`:""}</div><div class="action-row"><button class="sound" data-to="${to}"${r?"":" disabled"}>${t("btn_listen")}</button></div></article>`;
+  }).join("")+"</div>";
+  box.querySelectorAll("button.sound").forEach(b=>b.onclick=()=>{const r=results[b.dataset.to];if(r)speak(r.text,b.dataset.to,r.roman||r.text)});
+  recordDailyActivity();
+}
+
+/* --- Name transliterator panel --- */
+function renderNames(){
+  const v=$("nmInput").value.trim(),box=$("nmOut");
+  if(!v){box.innerHTML='<div class="empty">—</div>';return}
+  box.innerHTML=ids.map(id=>{const s=translitText(v,id);return`<article class="word-card"><div><span class="pill">${esc(languages[id].native)} · ${esc(languages[id].name)}</span><div class="native" lang="${id}" style="margin-top:8px">${esc(s)}</div></div><div class="action-row"><button class="sound" data-id="${id}" data-s="${esc(s)}">${t("btn_listen")}</button><button class="mini-btn" data-copy="${esc(s)}">⧉</button></div></article>`}).join("");
+  box.querySelectorAll("button.sound").forEach(b=>b.onclick=()=>speak(b.dataset.s,b.dataset.id,v));
+  box.querySelectorAll("button[data-copy]").forEach(b=>b.onclick=()=>{const s=b.dataset.copy;if(navigator.clipboard)navigator.clipboard.writeText(s).catch(()=>{});showToast(t("tr_copied"))});
+}
+function initTranslatorPlus(){
+  $("trFrom").innerHTML='<option value="auto">'+t("tr_auto")+'</option><option value="hr">Hinglish (Roman Hindi)</option>'+trOptions();$("trFrom").value="en";
+  $("trRetry").onclick=()=>{
+    const order=["auto","google","google2","lingva","mymemory"],sel=$("trEngine");
+    const cur=order.indexOf(sel.value);sel.value=order[(cur+1)%order.length];
+    trCache.clear();doTranslate();
+  };
+  $("trEngine").onchange=()=>{trCache.clear();if($("trInput").value.trim())doTranslate()};
+  $("trAll").onclick=translateAll;
+  $("trSwap").onclick=()=>{
+    let f=$("trFrom").value;if(f==="auto")f=detectLang($("trInput").value||"");
+    $("trFrom").value=$("trTo").value;$("trTo").value=f;
+    if(lastTr){$("trInput").value=lastTr.text;updateTrCount();doTranslate()}
+  };
+  $("nmInput").value=displayName();
+  $("nmInput").addEventListener("input",renderNames);
+  renderNames();
+}
+
+/* --- Re-render dynamic pieces when the interface language changes --- */
+function renderPlus(){
+  if(!$("greetCard"))return;
+  renderGreetCard();renderGoal();
+  if(lastTr===null&&$("trOutput")&&$("trOutput").classList.contains("placeholder"))$("trOutput").textContent=t("tr_out_ph");
+}
+
+function initPlus(){
+  initTheme();initFontScale();
+  renderGreetCard();renderHelloStrip();renderGoal();renderFact();
+  $("goalSelect").onchange=e=>{lsSet("bhashasetu-goal",e.target.value);renderGoal()};
+  $("factNext").onclick=()=>{factIndex=(factIndex+1)%funFacts.length;renderFact()};
+  initTranslator();
+  initSplash();
+}
+
+renderWOTD();makeLanguageCards();fillSelects();renderLearn();stats();initExtra();initAdvanced();initGamesRound();
+$("quizLanguage").value=current;
+applyUILanguage();
+initPlus();
+</script>
+</body>
+</html>
